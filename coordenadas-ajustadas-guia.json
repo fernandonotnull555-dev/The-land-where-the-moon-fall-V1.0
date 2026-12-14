@@ -1,0 +1,5468 @@
+{
+  "zona": "Termina",
+  "lugares": [
+    {
+      "id": "ciudad_reloj",
+      "nombre": "Ciudad Reloj",
+      "x": 50.2,
+      "y": 53
+    },
+    {
+      "id": "torre_reloj",
+      "nombre": "Torre del Reloj",
+      "x": 52.04,
+      "y": 46.67
+    },
+    {
+      "id": "plataforma_torre_reloj",
+      "nombre": "Plataforma de la Torre del Reloj",
+      "x": 52,
+      "y": 48.72
+    },
+    {
+      "id": "reloj_norte",
+      "nombre": "Ciudad Reloj · Norte",
+      "x": 50.45,
+      "y": 48.24
+    },
+    {
+      "id": "reloj_sur",
+      "nombre": "Ciudad Reloj · Sur",
+      "x": 51.22,
+      "y": 51.42
+    },
+    {
+      "id": "reloj_oeste",
+      "nombre": "Ciudad Reloj · Oeste",
+      "x": 46.5,
+      "y": 51.7
+    },
+    {
+      "id": "reloj_este",
+      "nombre": "Ciudad Reloj · Este",
+      "x": 54,
+      "y": 51.5
+    },
+    {
+      "id": "piscina_lavanderia",
+      "nombre": "Piscina de lavandería",
+      "x": 48.97,
+      "y": 52.76
+    },
+    {
+      "id": "escondite_bomberos",
+      "nombre": "Escondite de los Bomberos",
+      "x": 49.4,
+      "y": 49.2
+    },
+    {
+      "id": "fuente_gran_hada",
+      "nombre": "Fuente de la Gran Hada",
+      "x": 48.8,
+      "y": 46.6
+    },
+    {
+      "id": "tienda_bombas",
+      "nombre": "Tienda de bombas",
+      "x": 48.92,
+      "y": 51.3
+    },
+    {
+      "id": "puesto_comercial",
+      "nombre": "Puesto comercial",
+      "x": 46,
+      "y": 52
+    },
+    {
+      "id": "tienda_curiosidades",
+      "nombre": "Tienda de curiosidades",
+      "x": 51.48,
+      "y": 49.85
+    },
+    {
+      "id": "oficina_postal",
+      "nombre": "Oficina postal",
+      "x": 47.4,
+      "y": 55
+    },
+    {
+      "id": "buzon_norte",
+      "nombre": "Buzón · norte",
+      "x": 48.7,
+      "y": 47.2
+    },
+    {
+      "id": "buzon_sur",
+      "nombre": "Buzón · sur",
+      "x": 50.6,
+      "y": 53.52
+    },
+    {
+      "id": "buzon_este",
+      "nombre": "Buzón · este",
+      "x": 55,
+      "y": 52.2
+    },
+    {
+      "id": "escuela_espadachin",
+      "nombre": "Escuela de esgrima",
+      "x": 45,
+      "y": 52
+    },
+    {
+      "id": "banco",
+      "nombre": "Banco",
+      "x": 47.2,
+      "y": 53
+    },
+    {
+      "id": "loteria",
+      "nombre": "Tienda de lotería",
+      "x": 48.5,
+      "y": 50
+    },
+    {
+      "id": "residencia_alcalde",
+      "nombre": "Residencia del alcalde",
+      "x": 54.6,
+      "y": 48.6
+    },
+    {
+      "id": "bar_leche",
+      "nombre": "Bar de leche",
+      "x": 56,
+      "y": 51.5
+    },
+    {
+      "id": "galeria_arqueria",
+      "nombre": "Galería de tiro",
+      "x": 55,
+      "y": 50
+    },
+    {
+      "id": "juego_cofres",
+      "nombre": "Tienda del juego de cofres",
+      "x": 54.5,
+      "y": 53
+    },
+    {
+      "id": "juego_honey_darling",
+      "nombre": "Juego de Honey y Darling",
+      "x": 56,
+      "y": 53
+    },
+    {
+      "id": "posada_olla",
+      "nombre": "Posada Olla",
+      "x": 54,
+      "y": 55
+    },
+    {
+      "id": "habitacion_abuela",
+      "nombre": "Habitación de la abuela",
+      "x": 55,
+      "y": 56
+    },
+    {
+      "id": "parque_deku",
+      "nombre": "Parque deku",
+      "x": 49,
+      "y": 47.5
+    },
+    {
+      "id": "puesto_tingle",
+      "nombre": "Puesto de Tingle",
+      "x": 51,
+      "y": 46.5
+    },
+    {
+      "id": "escondite_kafei",
+      "nombre": "Escondite de Kafei",
+      "x": 50.01,
+      "y": 54.94
+    },
+    {
+      "id": "estatua_buho",
+      "nombre": "Estatua del búho",
+      "x": 50.5,
+      "y": 56
+    }
+  ],
+  "referencias": [
+    {
+      "id": "campo_termina",
+      "nombre": "Campo de Termina",
+      "x": 47.7,
+      "y": 45.81
+    },
+    {
+      "id": "observatorio",
+      "nombre": "Observatorio Astral",
+      "x": 60.61,
+      "y": 55.54
+    },
+    {
+      "id": "camino_leche",
+      "nombre": "Camino de la Leche",
+      "x": 29,
+      "y": 49
+    },
+    {
+      "id": "rancho_romani",
+      "nombre": "Rancho Romani",
+      "x": 39.93,
+      "y": 58.85
+    },
+    {
+      "id": "pista_gorman",
+      "nombre": "Pista de los Gorman",
+      "x": 44.91,
+      "y": 65.78
+    },
+    {
+      "id": "pantano_sur",
+      "nombre": "Pantano del Sur",
+      "x": 60.58,
+      "y": 90.21
+    },
+    {
+      "id": "centro_turistico",
+      "nombre": "Centro turístico del pantano",
+      "x": 43.5,
+      "y": 68.5
+    },
+    {
+      "id": "bosque_misterioso",
+      "nombre": "Bosque Misterioso",
+      "x": 58.69,
+      "y": 67.81
+    },
+    {
+      "id": "palacio_deku",
+      "nombre": "Palacio Deku",
+      "x": 46.05,
+      "y": 92.17
+    },
+    {
+      "id": "santuario_deku",
+      "nombre": "Santuario Deku",
+      "x": 50.25,
+      "y": 95.18
+    },
+    {
+      "id": "bosque_caida",
+      "nombre": "Bosque Catarata",
+      "x": 50.5,
+      "y": 83
+    },
+    {
+      "id": "templo_bosque_caida",
+      "nombre": "Templo del Bosque Catarata",
+      "x": 48.5,
+      "y": 86
+    },
+    {
+      "id": "pueblo_montana",
+      "nombre": "Pueblo de la Montaña",
+      "x": 52.83,
+      "y": 30.09
+    },
+    {
+      "id": "camino_pueblo_montana",
+      "nombre": "Camino al Pueblo de la Montaña",
+      "x": 51.85,
+      "y": 38.25
+    },
+    {
+      "id": "pico_nieve",
+      "nombre": "Pico Nevado",
+      "x": 52.15,
+      "y": 10.88
+    },
+    {
+      "id": "aldea_goron",
+      "nombre": "Aldea Goron",
+      "x": 76.13,
+      "y": 13.15
+    },
+    {
+      "id": "islas_gemelas",
+      "nombre": "Islas Gemelas",
+      "x": 67.12,
+      "y": 21.61
+    },
+    {
+      "id": "camino_pico_nieve",
+      "nombre": "Camino al Pico Nevado",
+      "x": 65.5,
+      "y": 25
+    },
+    {
+      "id": "costa_gran_bahia",
+      "nombre": "Costa de la Gran Bahía",
+      "x": 26.33,
+      "y": 56.05
+    },
+    {
+      "id": "cabo_zora",
+      "nombre": "Cabo Zora",
+      "x": 18.71,
+      "y": 72.27
+    },
+    {
+      "id": "sala_zora",
+      "nombre": "Sala Zora",
+      "x": 13,
+      "y": 65
+    },
+    {
+      "id": "roca_pinnacle",
+      "nombre": "Roca Pinnacle",
+      "x": 10.26,
+      "y": 45.07
+    },
+    {
+      "id": "templo_gran_bahia",
+      "nombre": "Templo de la Gran Bahía",
+      "x": 7.98,
+      "y": 58.63
+    },
+    {
+      "id": "camino_ikana",
+      "nombre": "Camino a Ikana",
+      "x": 65.12,
+      "y": 49.89
+    },
+    {
+      "id": "cementerio_ikana",
+      "nombre": "Cementerio de Ikana",
+      "x": 67.75,
+      "y": 44.56
+    },
+    {
+      "id": "valle_ikana",
+      "nombre": "Valle de Ikana",
+      "x": 81.54,
+      "y": 47.36
+    },
+    {
+      "id": "castillo_ikana",
+      "nombre": "Castillo Antiguo de Ikana",
+      "x": 80.65,
+      "y": 53.04
+    },
+    {
+      "id": "torre_piedra",
+      "nombre": "Torre de Piedra",
+      "x": 89,
+      "y": 56
+    },
+    {
+      "id": "templo_torre_piedra",
+      "nombre": "Templo de la Torre de Piedra",
+      "x": 92.76,
+      "y": 47.53
+    },
+    {
+      "id": "fortaleza_pirata",
+      "nombre": "Fortaleza Pirata",
+      "x": 27.79,
+      "y": 34.26
+    },
+    {
+      "id": "casa_arana_oceano",
+      "nombre": "Casa de las Arañas del Océano",
+      "x": 29.89,
+      "y": 55.63
+    },
+    {
+      "id": "pozo_bajo",
+      "nombre": "Pozo de Ikana",
+      "x": 78.95,
+      "y": 43.67
+    },
+    {
+      "id": "santuario_secreto",
+      "nombre": "Santuario Secreto",
+      "x": 81.44,
+      "y": 43.2
+    }
+  ],
+  "regionales": [
+    {
+      "indice": 0,
+      "mapa": "beneath_the_well",
+      "nombre": "Vaca",
+      "x": 1044,
+      "y": 995
+    },
+    {
+      "indice": 1,
+      "mapa": "beneath_the_well",
+      "nombre": "Cofre",
+      "x": 545,
+      "y": 496
+    },
+    {
+      "indice": 2,
+      "mapa": "beneath_the_well",
+      "nombre": "Cofre",
+      "x": 433,
+      "y": 784
+    },
+    {
+      "indice": 3,
+      "mapa": "beneath_the_well",
+      "nombre": "Encender las antorchas",
+      "x": 830,
+      "y": 480
+    },
+    {
+      "indice": 4,
+      "mapa": "clock_town",
+      "nombre": "Cofre",
+      "x": 553,
+      "y": 497
+    },
+    {
+      "indice": 5,
+      "mapa": "clock_town",
+      "nombre": "Pieza de corazón libre",
+      "x": 553,
+      "y": 536
+    },
+    {
+      "indice": 6,
+      "mapa": "clock_town",
+      "nombre": "Intercambio con la Lágrima Lunar",
+      "x": 437,
+      "y": 639
+    },
+    {
+      "indice": 7,
+      "mapa": "clock_town",
+      "nombre": "Cofre (Final Día)",
+      "x": 551,
+      "y": 749
+    },
+    {
+      "indice": 8,
+      "mapa": "clock_town",
+      "nombre": "Cofre",
+      "x": 687,
+      "y": 857
+    },
+    {
+      "indice": 9,
+      "mapa": "clock_town",
+      "nombre": "Interactuar with Postman's Hat equipped",
+      "x": 480,
+      "y": 785
+    },
+    {
+      "indice": 10,
+      "mapa": "clock_town",
+      "nombre": "Interactuar with Postman's Hat equipped",
+      "x": 657,
+      "y": 483
+    },
+    {
+      "indice": 11,
+      "mapa": "clock_town",
+      "nombre": "Interactuar with Postman's Hat equipped",
+      "x": 928,
+      "y": 687
+    },
+    {
+      "indice": 12,
+      "mapa": "clock_town",
+      "nombre": "Interactuar with Postman's Hat equipped",
+      "x": 903,
+      "y": 356
+    },
+    {
+      "indice": 13,
+      "mapa": "clock_town",
+      "nombre": "Interactuar with Postman's Hat equipped",
+      "x": 599,
+      "y": 239
+    },
+    {
+      "indice": 14,
+      "mapa": "clock_town",
+      "nombre": "Escondidas",
+      "x": 495,
+      "y": 233
+    },
+    {
+      "indice": 15,
+      "mapa": "clock_town",
+      "nombre": "Árbol Pieza de corazón",
+      "x": 593,
+      "y": 151
+    },
+    {
+      "indice": 16,
+      "mapa": "clock_town",
+      "nombre": "Ganarlo cualquier día",
+      "x": 372,
+      "y": 311
+    },
+    {
+      "indice": 17,
+      "mapa": "clock_town",
+      "nombre": "Ganar todos los días",
+      "x": 372,
+      "y": 311
+    },
+    {
+      "indice": 18,
+      "mapa": "clock_town",
+      "nombre": "Great Hada Recompensa",
+      "x": 257,
+      "y": 225
+    },
+    {
+      "indice": 19,
+      "mapa": "clock_town",
+      "nombre": "Great Hada Recompensa (Transformation Mask)",
+      "x": 257,
+      "y": 225
+    },
+    {
+      "indice": 20,
+      "mapa": "clock_town",
+      "nombre": "Keaton Quiz",
+      "x": 595,
+      "y": 102
+    },
+    {
+      "indice": 21,
+      "mapa": "clock_town",
+      "nombre": "North Clock Ciudad Salvar Old Lady (Noche 1 - 12 AM)",
+      "x": 657,
+      "y": 277
+    },
+    {
+      "indice": 22,
+      "mapa": "clock_town",
+      "nombre": "Cofre",
+      "x": 730,
+      "y": 834
+    },
+    {
+      "indice": 23,
+      "mapa": "clock_town",
+      "nombre": "Mayor's Wife",
+      "x": 908.05,
+      "y": 176.89
+    },
+    {
+      "indice": 24,
+      "mapa": "clock_town",
+      "nombre": "Couple's Mask on Mayor",
+      "x": 908.05,
+      "y": 176.89
+    },
+    {
+      "indice": 25,
+      "mapa": "clock_town",
+      "nombre": "Ganarlo cualquier día",
+      "x": 1008,
+      "y": 649
+    },
+    {
+      "indice": 26,
+      "mapa": "clock_town",
+      "nombre": "Ganar todos los días",
+      "x": 1008,
+      "y": 649
+    },
+    {
+      "indice": 27,
+      "mapa": "clock_town",
+      "nombre": "Puntuación 40-49 Points",
+      "x": 885.34,
+      "y": 774.02
+    },
+    {
+      "indice": 28,
+      "mapa": "clock_town",
+      "nombre": "Puntuación Perfect 50 Points",
+      "x": 885.34,
+      "y": 774.02
+    },
+    {
+      "indice": 29,
+      "mapa": "clock_town",
+      "nombre": "Cofre (Humano)",
+      "x": 730,
+      "y": 710
+    },
+    {
+      "indice": 30,
+      "mapa": "clock_town",
+      "nombre": "Cofre (Deku)",
+      "x": 730,
+      "y": 710
+    },
+    {
+      "indice": 31,
+      "mapa": "clock_town",
+      "nombre": "Cofre (Goron)",
+      "x": 730,
+      "y": 710
+    },
+    {
+      "indice": 32,
+      "mapa": "clock_town",
+      "nombre": "Cofre (Zora)",
+      "x": 730,
+      "y": 710
+    },
+    {
+      "indice": 33,
+      "mapa": "clock_town",
+      "nombre": "Cofre oculto",
+      "x": 1120.62,
+      "y": 256.4
+    },
+    {
+      "indice": 34,
+      "mapa": "clock_town",
+      "nombre": "Reserva (Día 1: 1 to 4 PM)",
+      "x": 760.39,
+      "y": 446.25
+    },
+    {
+      "indice": 35,
+      "mapa": "clock_town",
+      "nombre": "Empleado Sala Cofre (Última noche)",
+      "x": 760.39,
+      "y": 446.25
+    },
+    {
+      "indice": 36,
+      "mapa": "clock_town",
+      "nombre": "Bloqueado Sala Cofre",
+      "x": 760.39,
+      "y": 446.25
+    },
+    {
+      "indice": 37,
+      "mapa": "clock_town",
+      "nombre": "Medianoche Meeting (Noche 1: 12 to 6 AM)",
+      "x": 760.39,
+      "y": 446.25
+    },
+    {
+      "indice": 38,
+      "mapa": "clock_town",
+      "nombre": "Medianoche Baño Hand",
+      "x": 760.39,
+      "y": 446.25
+    },
+    {
+      "indice": 39,
+      "mapa": "clock_town",
+      "nombre": "Abuela Historia #1",
+      "x": 760.39,
+      "y": 446.25
+    },
+    {
+      "indice": 40,
+      "mapa": "clock_town",
+      "nombre": "Abuela Historia #2",
+      "x": 760.39,
+      "y": 446.25
+    },
+    {
+      "indice": 41,
+      "mapa": "clock_town",
+      "nombre": "Anju and Kafei (Última noche: 4:30 AM)",
+      "x": 760.39,
+      "y": 446.25
+    },
+    {
+      "indice": 42,
+      "mapa": "clock_town",
+      "nombre": "Milk Bar Show (Noche 1 - 2)",
+      "x": 903.19,
+      "y": 457.61
+    },
+    {
+      "indice": 43,
+      "mapa": "clock_town",
+      "nombre": "Priority Mail to Aroma (Última noche)",
+      "x": 903.19,
+      "y": 457.61
+    },
+    {
+      "indice": 44,
+      "mapa": "clock_town",
+      "nombre": "Compra de leche",
+      "x": 903.19,
+      "y": 457.61
+    },
+    {
+      "indice": 45,
+      "mapa": "clock_town",
+      "nombre": "Compra del Château Romani",
+      "x": 903.19,
+      "y": 457.61
+    },
+    {
+      "indice": 46,
+      "mapa": "clock_town",
+      "nombre": "Rosa Sisters (Noche 1 - 2)",
+      "x": 249,
+      "y": 489
+    },
+    {
+      "indice": 47,
+      "mapa": "clock_town",
+      "nombre": "Deposit 200 Rupias",
+      "x": 274,
+      "y": 579
+    },
+    {
+      "indice": 48,
+      "mapa": "clock_town",
+      "nombre": "Deposit 500 Rupias",
+      "x": 274,
+      "y": 579
+    },
+    {
+      "indice": 49,
+      "mapa": "clock_town",
+      "nombre": "Deposit 1000 Rupias",
+      "x": 274,
+      "y": 579
+    },
+    {
+      "indice": 50,
+      "mapa": "clock_town",
+      "nombre": "Expert Course",
+      "x": 174,
+      "y": 334
+    },
+    {
+      "indice": 51,
+      "mapa": "clock_town",
+      "nombre": "Postman Counting (Día 1: 3 PM - Medianoche)",
+      "x": 234,
+      "y": 334
+    },
+    {
+      "indice": 52,
+      "mapa": "clock_town",
+      "nombre": "Priority Mail to Postman (Última noche)",
+      "x": 234,
+      "y": 334
+    },
+    {
+      "indice": 53,
+      "mapa": "clock_town",
+      "nombre": "Musician (Noche 1 - 2)",
+      "x": 263,
+      "y": 894
+    },
+    {
+      "indice": 54,
+      "mapa": "clock_town",
+      "nombre": "Rana",
+      "x": 235,
+      "y": 807
+    },
+    {
+      "indice": 55,
+      "mapa": "clock_town",
+      "nombre": "Hada perdida (Clock Ciudad)",
+      "x": 179,
+      "y": 863
+    },
+    {
+      "indice": 56,
+      "mapa": "clock_town",
+      "nombre": "Hada perdida (Clock Ciudad)",
+      "x": 758,
+      "y": 633
+    },
+    {
+      "indice": 57,
+      "mapa": "clock_town",
+      "nombre": "Kafei's Request (Día 2, 4:30 PM)",
+      "x": 152,
+      "y": 708
+    },
+    {
+      "indice": 58,
+      "mapa": "clock_town",
+      "nombre": "Curiosity Tienda Salesman #1 (Final Día, 1 PM - 9 PM)",
+      "x": 152,
+      "y": 708
+    },
+    {
+      "indice": 59,
+      "mapa": "clock_town",
+      "nombre": "Curiosity Tienda Salesman #2 (Final Día, 1 PM - 9 PM)",
+      "x": 152,
+      "y": 708
+    },
+    {
+      "indice": 60,
+      "mapa": "clock_town",
+      "nombre": "Superior of Clock Tower (Ocarina of Time)",
+      "x": 553,
+      "y": 440
+    },
+    {
+      "indice": 61,
+      "mapa": "clock_town",
+      "nombre": "Superior of Clock Tower (Song of Time)",
+      "x": 553,
+      "y": 440
+    },
+    {
+      "indice": 62,
+      "mapa": "clock_town",
+      "nombre": "Happy Mask Salesman #1",
+      "x": 553,
+      "y": 440
+    },
+    {
+      "indice": 63,
+      "mapa": "clock_town",
+      "nombre": "Happy Mask Salesman #2",
+      "x": 553,
+      "y": 440
+    },
+    {
+      "indice": 64,
+      "mapa": "clock_town",
+      "nombre": "Tienda Objeto 1",
+      "x": 186,
+      "y": 683
+    },
+    {
+      "indice": 65,
+      "mapa": "clock_town",
+      "nombre": "Tienda Objeto 2",
+      "x": 186,
+      "y": 683
+    },
+    {
+      "indice": 66,
+      "mapa": "clock_town",
+      "nombre": "Tienda Objeto 3",
+      "x": 186,
+      "y": 683
+    },
+    {
+      "indice": 67,
+      "mapa": "clock_town",
+      "nombre": "Tienda Objeto 4",
+      "x": 186,
+      "y": 683
+    },
+    {
+      "indice": 68,
+      "mapa": "clock_town",
+      "nombre": "Tienda Objeto 5",
+      "x": 186,
+      "y": 683
+    },
+    {
+      "indice": 69,
+      "mapa": "clock_town",
+      "nombre": "Tienda Objeto 6",
+      "x": 186,
+      "y": 683
+    },
+    {
+      "indice": 70,
+      "mapa": "clock_town",
+      "nombre": "Tienda Objeto 7",
+      "x": 186,
+      "y": 683
+    },
+    {
+      "indice": 71,
+      "mapa": "clock_town",
+      "nombre": "Tienda Objeto 8",
+      "x": 186,
+      "y": 683
+    },
+    {
+      "indice": 72,
+      "mapa": "clock_town",
+      "nombre": "Tienda (Noche) Objeto 1",
+      "x": 186,
+      "y": 683
+    },
+    {
+      "indice": 73,
+      "mapa": "clock_town",
+      "nombre": "Tienda (Noche) Objeto 2",
+      "x": 186,
+      "y": 683
+    },
+    {
+      "indice": 74,
+      "mapa": "clock_town",
+      "nombre": "Tienda (Noche) Objeto 3",
+      "x": 186,
+      "y": 683
+    },
+    {
+      "indice": 75,
+      "mapa": "clock_town",
+      "nombre": "Tienda (Noche) Objeto 4",
+      "x": 186,
+      "y": 683
+    },
+    {
+      "indice": 76,
+      "mapa": "clock_town",
+      "nombre": "Tienda (Noche) Objeto 5",
+      "x": 186,
+      "y": 683
+    },
+    {
+      "indice": 77,
+      "mapa": "clock_town",
+      "nombre": "Tienda (Noche) Objeto 6",
+      "x": 186,
+      "y": 683
+    },
+    {
+      "indice": 78,
+      "mapa": "clock_town",
+      "nombre": "Tienda (Noche) Objeto 7",
+      "x": 186,
+      "y": 683
+    },
+    {
+      "indice": 79,
+      "mapa": "clock_town",
+      "nombre": "Tienda (Noche) Objeto 8",
+      "x": 186,
+      "y": 683
+    },
+    {
+      "indice": 80,
+      "mapa": "clock_town",
+      "nombre": "Objeto 1",
+      "x": 129.18,
+      "y": 606.89
+    },
+    {
+      "indice": 81,
+      "mapa": "clock_town",
+      "nombre": "Objeto 2",
+      "x": 129.18,
+      "y": 606.89
+    },
+    {
+      "indice": 82,
+      "mapa": "clock_town",
+      "nombre": "Objeto 3",
+      "x": 129.18,
+      "y": 606.89
+    },
+    {
+      "indice": 83,
+      "mapa": "clock_town",
+      "nombre": "Objeto 3 (Stop Thief)",
+      "x": 129.18,
+      "y": 606.89
+    },
+    {
+      "indice": 84,
+      "mapa": "clock_town",
+      "nombre": "Powder Keg Goron",
+      "x": 129.18,
+      "y": 606.89
+    },
+    {
+      "indice": 85,
+      "mapa": "clock_town",
+      "nombre": "Noche 3 (Stop Thief)",
+      "x": 255,
+      "y": 725
+    },
+    {
+      "indice": 86,
+      "mapa": "clock_town",
+      "nombre": "Noche 3 Thief Stolen Objeto",
+      "x": 255,
+      "y": 725
+    },
+    {
+      "indice": 87,
+      "mapa": "clock_town",
+      "nombre": "Blue Rupia Intercambio (Half Milk, Magic Mushroom)",
+      "x": 255,
+      "y": 725
+    },
+    {
+      "indice": 88,
+      "mapa": "clock_town",
+      "nombre": "Red Rupia Intercambio (Fish, Bug, Hada, Milk, Potions, Water, Zora Egg)",
+      "x": 255,
+      "y": 725
+    },
+    {
+      "indice": 89,
+      "mapa": "clock_town",
+      "nombre": "Purple Rupia Intercambio (Poe)",
+      "x": 255,
+      "y": 725
+    },
+    {
+      "indice": 90,
+      "mapa": "clock_town",
+      "nombre": "Gold Rupia Intercambio (Big Poe, Chateau, Gold Dust)",
+      "x": 255,
+      "y": 725
+    },
+    {
+      "indice": 91,
+      "mapa": "clock_town",
+      "nombre": "Compra del mapa de Ciudad Reloj",
+      "x": 537,
+      "y": 141
+    },
+    {
+      "indice": 92,
+      "mapa": "clock_town",
+      "nombre": "Woodfall Mapa Compra",
+      "x": 537,
+      "y": 141
+    },
+    {
+      "indice": 93,
+      "mapa": "clock_town",
+      "nombre": "Ganarlo cualquier día",
+      "x": 303,
+      "y": 541
+    },
+    {
+      "indice": 94,
+      "mapa": "overworld",
+      "nombre": "Cofre",
+      "x": 957,
+      "y": 561
+    },
+    {
+      "indice": 95,
+      "mapa": "overworld",
+      "nombre": "Pieza de corazón libre",
+      "x": 957,
+      "y": 578
+    },
+    {
+      "indice": 96,
+      "mapa": "overworld",
+      "nombre": "Business Scrub Moon's Tear Intercambio",
+      "x": 957,
+      "y": 578
+    },
+    {
+      "indice": 97,
+      "mapa": "overworld",
+      "nombre": "Ciudad Tower Cofre (Final Día)",
+      "x": 957,
+      "y": 578
+    },
+    {
+      "indice": 98,
+      "mapa": "overworld",
+      "nombre": "Corner Cofre",
+      "x": 957,
+      "y": 578
+    },
+    {
+      "indice": 99,
+      "mapa": "overworld",
+      "nombre": "Escondidas de los Bombers",
+      "x": 934,
+      "y": 513
+    },
+    {
+      "indice": 100,
+      "mapa": "overworld",
+      "nombre": "Árbol Pieza de corazón",
+      "x": 934,
+      "y": 513
+    },
+    {
+      "indice": 101,
+      "mapa": "overworld",
+      "nombre": "Keaton Quiz",
+      "x": 934,
+      "y": 513
+    },
+    {
+      "indice": 102,
+      "mapa": "overworld",
+      "nombre": "Salvar a la anciana",
+      "x": 934,
+      "y": 513
+    },
+    {
+      "indice": 103,
+      "mapa": "overworld",
+      "nombre": "Tingle Clock Ciudad Mapa Compra",
+      "x": 934,
+      "y": 513
+    },
+    {
+      "indice": 104,
+      "mapa": "overworld",
+      "nombre": "Tingle Woodfall Mapa Compra",
+      "x": 934,
+      "y": 513
+    },
+    {
+      "indice": 105,
+      "mapa": "overworld",
+      "nombre": "Deku Playground Ganar Any Día",
+      "x": 934,
+      "y": 513
+    },
+    {
+      "indice": 106,
+      "mapa": "overworld",
+      "nombre": "Deku Playground Ganar All Días",
+      "x": 934,
+      "y": 513
+    },
+    {
+      "indice": 107,
+      "mapa": "overworld",
+      "nombre": "Clock Ciudad Great Hada Recompensa",
+      "x": 934,
+      "y": 513
+    },
+    {
+      "indice": 108,
+      "mapa": "overworld",
+      "nombre": "Clock Ciudad Great Hada Recompensa (Transformation Mask)",
+      "x": 934,
+      "y": 513
+    },
+    {
+      "indice": 109,
+      "mapa": "overworld",
+      "nombre": "Archery Roof Cofre",
+      "x": 999,
+      "y": 544
+    },
+    {
+      "indice": 110,
+      "mapa": "overworld",
+      "nombre": "Mayor's Wife",
+      "x": 999,
+      "y": 544
+    },
+    {
+      "indice": 111,
+      "mapa": "overworld",
+      "nombre": "Couple's Mask on Mayor",
+      "x": 999,
+      "y": 544
+    },
+    {
+      "indice": 112,
+      "mapa": "overworld",
+      "nombre": "Honey and Darling Ganar Any Día",
+      "x": 999,
+      "y": 544
+    },
+    {
+      "indice": 113,
+      "mapa": "overworld",
+      "nombre": "Honey and Darling Ganar All Días",
+      "x": 999,
+      "y": 544
+    },
+    {
+      "indice": 114,
+      "mapa": "overworld",
+      "nombre": "Shooting Gallery Puntuación 40-49 Points",
+      "x": 999,
+      "y": 544
+    },
+    {
+      "indice": 115,
+      "mapa": "overworld",
+      "nombre": "Shooting Gallery Puntuación 50 Points",
+      "x": 999,
+      "y": 544
+    },
+    {
+      "indice": 116,
+      "mapa": "overworld",
+      "nombre": "Tesoro Juego (Humano)",
+      "x": 999,
+      "y": 544
+    },
+    {
+      "indice": 117,
+      "mapa": "overworld",
+      "nombre": "Tesoro Juego (Deku)",
+      "x": 999,
+      "y": 544
+    },
+    {
+      "indice": 118,
+      "mapa": "overworld",
+      "nombre": "Tesoro Juego (Goron)",
+      "x": 999,
+      "y": 544
+    },
+    {
+      "indice": 119,
+      "mapa": "overworld",
+      "nombre": "Tesoro Juego (Zora)",
+      "x": 999,
+      "y": 544
+    },
+    {
+      "indice": 120,
+      "mapa": "overworld",
+      "nombre": "Bomber's Hideout Cofre",
+      "x": 999,
+      "y": 544
+    },
+    {
+      "indice": 121,
+      "mapa": "overworld",
+      "nombre": "Stock Pot Inn Reserva",
+      "x": 999,
+      "y": 544
+    },
+    {
+      "indice": 122,
+      "mapa": "overworld",
+      "nombre": "Stock Pot Inn Última noche Cofre",
+      "x": 999,
+      "y": 544
+    },
+    {
+      "indice": 123,
+      "mapa": "overworld",
+      "nombre": "Stock Pot Inn Bloqueado Sala Cofre",
+      "x": 999,
+      "y": 544
+    },
+    {
+      "indice": 124,
+      "mapa": "overworld",
+      "nombre": "Stock Pot Inn Medianoche Meeting",
+      "x": 999,
+      "y": 544
+    },
+    {
+      "indice": 125,
+      "mapa": "overworld",
+      "nombre": "Stock Pot Inn Baño Hand",
+      "x": 999,
+      "y": 544
+    },
+    {
+      "indice": 126,
+      "mapa": "overworld",
+      "nombre": "Stock Pot Inn Abuela Historia #1",
+      "x": 999,
+      "y": 544
+    },
+    {
+      "indice": 127,
+      "mapa": "overworld",
+      "nombre": "Stock Pot Inn Abuela Historia #2",
+      "x": 999,
+      "y": 544
+    },
+    {
+      "indice": 128,
+      "mapa": "overworld",
+      "nombre": "Stock Pot Inn Anju and Kafei Quest Recompensa",
+      "x": 999,
+      "y": 544
+    },
+    {
+      "indice": 129,
+      "mapa": "overworld",
+      "nombre": "Milk Bar Show",
+      "x": 999,
+      "y": 544
+    },
+    {
+      "indice": 130,
+      "mapa": "overworld",
+      "nombre": "Priority Mail to Aroma",
+      "x": 999,
+      "y": 544
+    },
+    {
+      "indice": 131,
+      "mapa": "overworld",
+      "nombre": "Milk Bar Milk Compra",
+      "x": 999,
+      "y": 544
+    },
+    {
+      "indice": 132,
+      "mapa": "overworld",
+      "nombre": "Milk Bar Chateau Romani Compra",
+      "x": 999,
+      "y": 544
+    },
+    {
+      "indice": 133,
+      "mapa": "overworld",
+      "nombre": "Swordsman School Expert Course",
+      "x": 910,
+      "y": 540
+    },
+    {
+      "indice": 134,
+      "mapa": "overworld",
+      "nombre": "Postman Counting",
+      "x": 910,
+      "y": 540
+    },
+    {
+      "indice": 135,
+      "mapa": "overworld",
+      "nombre": "Priority Mail to Postman",
+      "x": 910,
+      "y": 540
+    },
+    {
+      "indice": 136,
+      "mapa": "overworld",
+      "nombre": "Rosa Sisters Recompensa",
+      "x": 910,
+      "y": 540
+    },
+    {
+      "indice": 137,
+      "mapa": "overworld",
+      "nombre": "Depósito bancario 200 Rupias",
+      "x": 910,
+      "y": 540
+    },
+    {
+      "indice": 138,
+      "mapa": "overworld",
+      "nombre": "Depósito bancario 500 Rupias",
+      "x": 910,
+      "y": 540
+    },
+    {
+      "indice": 139,
+      "mapa": "overworld",
+      "nombre": "Depósito bancario 1000 Rupias",
+      "x": 910,
+      "y": 540
+    },
+    {
+      "indice": 140,
+      "mapa": "overworld",
+      "nombre": "Bomb Tienda Objeto 1",
+      "x": 910,
+      "y": 540
+    },
+    {
+      "indice": 141,
+      "mapa": "overworld",
+      "nombre": "Bomb Tienda Objeto 2",
+      "x": 910,
+      "y": 540
+    },
+    {
+      "indice": 142,
+      "mapa": "overworld",
+      "nombre": "Bomb Tienda Objeto 3",
+      "x": 910,
+      "y": 540
+    },
+    {
+      "indice": 143,
+      "mapa": "overworld",
+      "nombre": "Bomb Tienda Objeto 3 (Stop Thief)",
+      "x": 910,
+      "y": 540
+    },
+    {
+      "indice": 144,
+      "mapa": "overworld",
+      "nombre": "Bomb Tienda Powder Keg Goron",
+      "x": 910,
+      "y": 540
+    },
+    {
+      "indice": 145,
+      "mapa": "overworld",
+      "nombre": "Trading Post Tienda Objeto 1",
+      "x": 910,
+      "y": 540
+    },
+    {
+      "indice": 146,
+      "mapa": "overworld",
+      "nombre": "Trading Post Tienda Objeto 2",
+      "x": 910,
+      "y": 540
+    },
+    {
+      "indice": 147,
+      "mapa": "overworld",
+      "nombre": "Trading Post Tienda Objeto 3",
+      "x": 910,
+      "y": 540
+    },
+    {
+      "indice": 148,
+      "mapa": "overworld",
+      "nombre": "Trading Post Tienda Objeto 4",
+      "x": 910,
+      "y": 540
+    },
+    {
+      "indice": 149,
+      "mapa": "overworld",
+      "nombre": "Trading Post Tienda Objeto 5",
+      "x": 910,
+      "y": 540
+    },
+    {
+      "indice": 150,
+      "mapa": "overworld",
+      "nombre": "Trading Post Tienda Objeto 6",
+      "x": 910,
+      "y": 540
+    },
+    {
+      "indice": 151,
+      "mapa": "overworld",
+      "nombre": "Trading Post Tienda Objeto 7",
+      "x": 910,
+      "y": 540
+    },
+    {
+      "indice": 152,
+      "mapa": "overworld",
+      "nombre": "Trading Post Tienda Objeto 8",
+      "x": 910,
+      "y": 540
+    },
+    {
+      "indice": 153,
+      "mapa": "overworld",
+      "nombre": "Trading Post Tienda (Noche) Objeto 1",
+      "x": 910,
+      "y": 540
+    },
+    {
+      "indice": 154,
+      "mapa": "overworld",
+      "nombre": "Trading Post Tienda (Noche) Objeto 2",
+      "x": 910,
+      "y": 540
+    },
+    {
+      "indice": 155,
+      "mapa": "overworld",
+      "nombre": "Trading Post Tienda (Noche) Objeto 3",
+      "x": 910,
+      "y": 540
+    },
+    {
+      "indice": 156,
+      "mapa": "overworld",
+      "nombre": "Trading Post Tienda (Noche) Objeto 4",
+      "x": 910,
+      "y": 540
+    },
+    {
+      "indice": 157,
+      "mapa": "overworld",
+      "nombre": "Trading Post Tienda (Noche) Objeto 5",
+      "x": 910,
+      "y": 540
+    },
+    {
+      "indice": 158,
+      "mapa": "overworld",
+      "nombre": "Trading Post Tienda (Noche) Objeto 6",
+      "x": 910,
+      "y": 540
+    },
+    {
+      "indice": 159,
+      "mapa": "overworld",
+      "nombre": "Trading Post Tienda (Noche) Objeto 7",
+      "x": 910,
+      "y": 540
+    },
+    {
+      "indice": 160,
+      "mapa": "overworld",
+      "nombre": "Trading Post Tienda (Noche) Objeto 8",
+      "x": 910,
+      "y": 540
+    },
+    {
+      "indice": 161,
+      "mapa": "overworld",
+      "nombre": "Curiosity Tienda Noche 3 (Stop Thief)",
+      "x": 910,
+      "y": 540
+    },
+    {
+      "indice": 162,
+      "mapa": "overworld",
+      "nombre": "Curiosity Tienda Noche 3 Thief Stolen Objeto",
+      "x": 910,
+      "y": 540
+    },
+    {
+      "indice": 163,
+      "mapa": "overworld",
+      "nombre": "Blue Rupia Intercambio",
+      "x": 910,
+      "y": 540
+    },
+    {
+      "indice": 164,
+      "mapa": "overworld",
+      "nombre": "Red Rupia Intercambio",
+      "x": 910,
+      "y": 540
+    },
+    {
+      "indice": 165,
+      "mapa": "overworld",
+      "nombre": "Purple Rupia Intercambio",
+      "x": 910,
+      "y": 540
+    },
+    {
+      "indice": 166,
+      "mapa": "overworld",
+      "nombre": "Gold Rupia Intercambio",
+      "x": 910,
+      "y": 540
+    },
+    {
+      "indice": 167,
+      "mapa": "overworld",
+      "nombre": "Lottery Recompensa",
+      "x": 910,
+      "y": 540
+    },
+    {
+      "indice": 168,
+      "mapa": "overworld",
+      "nombre": "Hada perdida",
+      "x": 912,
+      "y": 571
+    },
+    {
+      "indice": 169,
+      "mapa": "overworld",
+      "nombre": "Musician",
+      "x": 912,
+      "y": 571
+    },
+    {
+      "indice": 170,
+      "mapa": "overworld",
+      "nombre": "Rana",
+      "x": 912,
+      "y": 571
+    },
+    {
+      "indice": 171,
+      "mapa": "overworld",
+      "nombre": "Kafei's Request",
+      "x": 912,
+      "y": 571
+    },
+    {
+      "indice": 172,
+      "mapa": "overworld",
+      "nombre": "Curiosity Tienda Salesman #1",
+      "x": 912,
+      "y": 571
+    },
+    {
+      "indice": 173,
+      "mapa": "overworld",
+      "nombre": "Curiosity Tienda Salesman #2",
+      "x": 912,
+      "y": 571
+    },
+    {
+      "indice": 174,
+      "mapa": "overworld",
+      "nombre": "Happy Mask Salesman #1",
+      "x": 957,
+      "y": 530
+    },
+    {
+      "indice": 175,
+      "mapa": "overworld",
+      "nombre": "Happy Mask Salesman #2",
+      "x": 957,
+      "y": 530
+    },
+    {
+      "indice": 176,
+      "mapa": "overworld",
+      "nombre": "Superior of Clock Tower (Ocarina of Time)",
+      "x": 957,
+      "y": 530
+    },
+    {
+      "indice": 177,
+      "mapa": "overworld",
+      "nombre": "Superior of Clock Tower (Song of Time)",
+      "x": 957,
+      "y": 530
+    },
+    {
+      "indice": 178,
+      "mapa": "overworld",
+      "nombre": "Entrada Cofre SF",
+      "x": 1052,
+      "y": 784
+    },
+    {
+      "indice": 179,
+      "mapa": "overworld",
+      "nombre": "Switch Cofre SF",
+      "x": 1052,
+      "y": 784
+    },
+    {
+      "indice": 180,
+      "mapa": "overworld",
+      "nombre": "Ledge Cofre",
+      "x": 1052,
+      "y": 784
+    },
+    {
+      "indice": 181,
+      "mapa": "overworld",
+      "nombre": "Turtle Chestt",
+      "x": 1052,
+      "y": 784
+    },
+    {
+      "indice": 182,
+      "mapa": "overworld",
+      "nombre": "Dinolfos Cofre",
+      "x": 1052,
+      "y": 784
+    },
+    {
+      "indice": 183,
+      "mapa": "overworld",
+      "nombre": "Gekko Cofre",
+      "x": 1052,
+      "y": 784
+    },
+    {
+      "indice": 184,
+      "mapa": "overworld",
+      "nombre": "Dragonfly Cofre",
+      "x": 1052,
+      "y": 784
+    },
+    {
+      "indice": 185,
+      "mapa": "overworld",
+      "nombre": "Dark Sala Cofre SF",
+      "x": 1052,
+      "y": 784
+    },
+    {
+      "indice": 186,
+      "mapa": "overworld",
+      "nombre": "Entrada Libre SF",
+      "x": 1052,
+      "y": 784
+    },
+    {
+      "indice": 187,
+      "mapa": "overworld",
+      "nombre": "Deku Baba SF",
+      "x": 1052,
+      "y": 784
+    },
+    {
+      "indice": 188,
+      "mapa": "overworld",
+      "nombre": "Main Sala Bubble SF",
+      "x": 1052,
+      "y": 784
+    },
+    {
+      "indice": 189,
+      "mapa": "overworld",
+      "nombre": "Pot SF",
+      "x": 1052,
+      "y": 784
+    },
+    {
+      "indice": 190,
+      "mapa": "overworld",
+      "nombre": "Platform Hive SF",
+      "x": 1052,
+      "y": 784
+    },
+    {
+      "indice": 191,
+      "mapa": "overworld",
+      "nombre": "Skulltula SF",
+      "x": 1052,
+      "y": 784
+    },
+    {
+      "indice": 192,
+      "mapa": "overworld",
+      "nombre": "Puente Sala Bubble SF",
+      "x": 1052,
+      "y": 784
+    },
+    {
+      "indice": 193,
+      "mapa": "overworld",
+      "nombre": "Puente Sala Hive SF",
+      "x": 1052,
+      "y": 784
+    },
+    {
+      "indice": 194,
+      "mapa": "overworld",
+      "nombre": "Pre-Boss Superior Derecha Bubble SF",
+      "x": 1052,
+      "y": 784
+    },
+    {
+      "indice": 195,
+      "mapa": "overworld",
+      "nombre": "Pre-Boss Inferior Derecha Bubble SF",
+      "x": 1052,
+      "y": 784
+    },
+    {
+      "indice": 196,
+      "mapa": "overworld",
+      "nombre": "Pre-Boss Superior Izquierda Bubble SF",
+      "x": 1052,
+      "y": 784
+    },
+    {
+      "indice": 197,
+      "mapa": "overworld",
+      "nombre": "Pre-Boss Pilar Bubble SF",
+      "x": 1052,
+      "y": 784
+    },
+    {
+      "indice": 198,
+      "mapa": "overworld",
+      "nombre": "Miniboss Frog",
+      "x": 1052,
+      "y": 784
+    },
+    {
+      "indice": 199,
+      "mapa": "overworld",
+      "nombre": "Contenedor de corazón",
+      "x": 1052,
+      "y": 784
+    },
+    {
+      "indice": 200,
+      "mapa": "overworld",
+      "nombre": "Odolwa's Remains",
+      "x": 1052,
+      "y": 784
+    },
+    {
+      "indice": 201,
+      "mapa": "overworld",
+      "nombre": "Oath to Order",
+      "x": 1052,
+      "y": 784
+    },
+    {
+      "indice": 202,
+      "mapa": "overworld",
+      "nombre": "Puente Sala Freezard Cofre",
+      "x": 959,
+      "y": 136
+    },
+    {
+      "indice": 203,
+      "mapa": "overworld",
+      "nombre": "Puente Sala Debajo Platform Bubble SF",
+      "x": 959,
+      "y": 136
+    },
+    {
+      "indice": 204,
+      "mapa": "overworld",
+      "nombre": "Puente Sala Pilar Bubble SF",
+      "x": 959,
+      "y": 136
+    },
+    {
+      "indice": 205,
+      "mapa": "overworld",
+      "nombre": "Frozen Block Cofre",
+      "x": 959,
+      "y": 136
+    },
+    {
+      "indice": 206,
+      "mapa": "overworld",
+      "nombre": "Frozen Block Superior Cofre SF",
+      "x": 959,
+      "y": 136
+    },
+    {
+      "indice": 207,
+      "mapa": "overworld",
+      "nombre": "Bombable Stairs Crate SF",
+      "x": 959,
+      "y": 136
+    },
+    {
+      "indice": 208,
+      "mapa": "overworld",
+      "nombre": "Stacked Block Superior Cofre SF",
+      "x": 959,
+      "y": 136
+    },
+    {
+      "indice": 209,
+      "mapa": "overworld",
+      "nombre": "Detrás Stacked Block Cofre",
+      "x": 959,
+      "y": 136
+    },
+    {
+      "indice": 210,
+      "mapa": "overworld",
+      "nombre": "Freezard Torch Sala Cofre SF",
+      "x": 959,
+      "y": 136
+    },
+    {
+      "indice": 211,
+      "mapa": "overworld",
+      "nombre": "Basement Switch Cofre SF",
+      "x": 959,
+      "y": 136
+    },
+    {
+      "indice": 212,
+      "mapa": "overworld",
+      "nombre": "Main Sala Wall Cofre SF",
+      "x": 959,
+      "y": 136
+    },
+    {
+      "indice": 213,
+      "mapa": "overworld",
+      "nombre": "Elevator Sala Inferior Cofre",
+      "x": 959,
+      "y": 136
+    },
+    {
+      "indice": 214,
+      "mapa": "overworld",
+      "nombre": "Elevator Sala Invisible Platform Cofre SF",
+      "x": 959,
+      "y": 136
+    },
+    {
+      "indice": 215,
+      "mapa": "overworld",
+      "nombre": "Elevator Libre SF",
+      "x": 959,
+      "y": 136
+    },
+    {
+      "indice": 216,
+      "mapa": "overworld",
+      "nombre": "Icicle Sala Snowball Cofre",
+      "x": 959,
+      "y": 136
+    },
+    {
+      "indice": 217,
+      "mapa": "overworld",
+      "nombre": "Icicle Sala Oculto Cofre SF",
+      "x": 959,
+      "y": 136
+    },
+    {
+      "indice": 218,
+      "mapa": "overworld",
+      "nombre": "Timed Switch Sala Bubble SF",
+      "x": 959,
+      "y": 136
+    },
+    {
+      "indice": 219,
+      "mapa": "overworld",
+      "nombre": "Inferior Wizzrobe Cofre",
+      "x": 959,
+      "y": 136
+    },
+    {
+      "indice": 220,
+      "mapa": "overworld",
+      "nombre": "Snowmen Bubble SF",
+      "x": 959,
+      "y": 136
+    },
+    {
+      "indice": 221,
+      "mapa": "overworld",
+      "nombre": "Dinolfos Sala Primero SF",
+      "x": 959,
+      "y": 136
+    },
+    {
+      "indice": 222,
+      "mapa": "overworld",
+      "nombre": "Dinolfos Sala Segundo SF",
+      "x": 959,
+      "y": 136
+    },
+    {
+      "indice": 223,
+      "mapa": "overworld",
+      "nombre": "Superior Wizzrobe Cofre",
+      "x": 959,
+      "y": 136
+    },
+    {
+      "indice": 224,
+      "mapa": "overworld",
+      "nombre": "Contenedor de corazón",
+      "x": 959,
+      "y": 136
+    },
+    {
+      "indice": 225,
+      "mapa": "overworld",
+      "nombre": "Goht's Remains",
+      "x": 959,
+      "y": 136
+    },
+    {
+      "indice": 226,
+      "mapa": "overworld",
+      "nombre": "Oath to Order",
+      "x": 959,
+      "y": 136
+    },
+    {
+      "indice": 227,
+      "mapa": "overworld",
+      "nombre": "Entrada Torches Cofre SF",
+      "x": 162,
+      "y": 639
+    },
+    {
+      "indice": 228,
+      "mapa": "overworld",
+      "nombre": "Waterwheel Sala Skulltula SF",
+      "x": 162,
+      "y": 639
+    },
+    {
+      "indice": 229,
+      "mapa": "overworld",
+      "nombre": "Waterwheel Sala Bubble SF",
+      "x": 162,
+      "y": 639
+    },
+    {
+      "indice": 230,
+      "mapa": "overworld",
+      "nombre": "Blender Sala Barrel SF",
+      "x": 162,
+      "y": 639
+    },
+    {
+      "indice": 231,
+      "mapa": "overworld",
+      "nombre": "Blender Pot SF",
+      "x": 162,
+      "y": 639
+    },
+    {
+      "indice": 232,
+      "mapa": "overworld",
+      "nombre": "Antes Red Valve Sala Cofre",
+      "x": 162,
+      "y": 639
+    },
+    {
+      "indice": 233,
+      "mapa": "overworld",
+      "nombre": "Antes Red Valve Sala Pot SF",
+      "x": 162,
+      "y": 639
+    },
+    {
+      "indice": 234,
+      "mapa": "overworld",
+      "nombre": "Bio-Baba Pasillo Cofre SF",
+      "x": 162,
+      "y": 639
+    },
+    {
+      "indice": 235,
+      "mapa": "overworld",
+      "nombre": "Caged Cofre Sala Superior Cofre",
+      "x": 162,
+      "y": 639
+    },
+    {
+      "indice": 236,
+      "mapa": "overworld",
+      "nombre": "Caged Cofre Sala Subacuático Cofre",
+      "x": 162,
+      "y": 639
+    },
+    {
+      "indice": 237,
+      "mapa": "overworld",
+      "nombre": "Miniboss Frog",
+      "x": 162,
+      "y": 639
+    },
+    {
+      "indice": 238,
+      "mapa": "overworld",
+      "nombre": "Mad Jellied Gekko Cofre",
+      "x": 162,
+      "y": 639
+    },
+    {
+      "indice": 239,
+      "mapa": "overworld",
+      "nombre": "Caged Cofre Sala Pot SF",
+      "x": 162,
+      "y": 639
+    },
+    {
+      "indice": 240,
+      "mapa": "overworld",
+      "nombre": "Detrás Bloqueado Door Cofre",
+      "x": 162,
+      "y": 639
+    },
+    {
+      "indice": 241,
+      "mapa": "overworld",
+      "nombre": "Sala Detrás Waterfall Ceiling Cofre SF",
+      "x": 162,
+      "y": 639
+    },
+    {
+      "indice": 242,
+      "mapa": "overworld",
+      "nombre": "Freezable Waterwheel Superior Cofre SF",
+      "x": 162,
+      "y": 639
+    },
+    {
+      "indice": 243,
+      "mapa": "overworld",
+      "nombre": "Freezable Waterwheel Inferior Cofre SF",
+      "x": 162,
+      "y": 639
+    },
+    {
+      "indice": 244,
+      "mapa": "overworld",
+      "nombre": "Seesaw Sala Subacuático Barrel SF",
+      "x": 162,
+      "y": 639
+    },
+    {
+      "indice": 245,
+      "mapa": "overworld",
+      "nombre": "Seesaw Sala Cofre SF",
+      "x": 162,
+      "y": 639
+    },
+    {
+      "indice": 246,
+      "mapa": "overworld",
+      "nombre": "Pre-Boss Sala Platform Bubble SF",
+      "x": 162,
+      "y": 639
+    },
+    {
+      "indice": 247,
+      "mapa": "overworld",
+      "nombre": "Pre-Boss Sala Tunnel Bubble SF",
+      "x": 162,
+      "y": 639
+    },
+    {
+      "indice": 248,
+      "mapa": "overworld",
+      "nombre": "Contenedor de corazón",
+      "x": 162,
+      "y": 639
+    },
+    {
+      "indice": 249,
+      "mapa": "overworld",
+      "nombre": "Gyorg's Remains",
+      "x": 162,
+      "y": 639
+    },
+    {
+      "indice": 250,
+      "mapa": "overworld",
+      "nombre": "Oath to Order",
+      "x": 162,
+      "y": 639
+    },
+    {
+      "indice": 251,
+      "mapa": "overworld",
+      "nombre": "Subacuático Log Cofre",
+      "x": 484,
+      "y": 424
+    },
+    {
+      "indice": 252,
+      "mapa": "overworld",
+      "nombre": "Subacuático Near Entrada Cofre",
+      "x": 484,
+      "y": 424
+    },
+    {
+      "indice": 253,
+      "mapa": "overworld",
+      "nombre": "Subacuático Corner Cofre",
+      "x": 484,
+      "y": 424
+    },
+    {
+      "indice": 254,
+      "mapa": "overworld",
+      "nombre": "Maze Cofre",
+      "x": 521,
+      "y": 423
+    },
+    {
+      "indice": 255,
+      "mapa": "overworld",
+      "nombre": "Cage Pieza de corazón",
+      "x": 521,
+      "y": 423
+    },
+    {
+      "indice": 256,
+      "mapa": "overworld",
+      "nombre": "Subacuático Inferior Cofre",
+      "x": 521,
+      "y": 423
+    },
+    {
+      "indice": 257,
+      "mapa": "overworld",
+      "nombre": "Subacuático Superior Cofre",
+      "x": 521,
+      "y": 423
+    },
+    {
+      "indice": 258,
+      "mapa": "overworld",
+      "nombre": "Tank Cofre",
+      "x": 522,
+      "y": 376
+    },
+    {
+      "indice": 259,
+      "mapa": "overworld",
+      "nombre": "Guarded Cofre",
+      "x": 522,
+      "y": 376
+    },
+    {
+      "indice": 260,
+      "mapa": "overworld",
+      "nombre": "Hub Inferior Cofre",
+      "x": 522,
+      "y": 376
+    },
+    {
+      "indice": 261,
+      "mapa": "overworld",
+      "nombre": "Hub Superior Cofre",
+      "x": 522,
+      "y": 376
+    },
+    {
+      "indice": 262,
+      "mapa": "overworld",
+      "nombre": "Leader's Sala Cofre",
+      "x": 522,
+      "y": 376
+    },
+    {
+      "indice": 263,
+      "mapa": "overworld",
+      "nombre": "Swamp Spider Casa Recompensa",
+      "x": 921,
+      "y": 827
+    },
+    {
+      "indice": 264,
+      "mapa": "overworld",
+      "nombre": "Primero Sala Pot Near Entrada Token",
+      "x": 921,
+      "y": 827
+    },
+    {
+      "indice": 265,
+      "mapa": "overworld",
+      "nombre": "Primero Sala Crawling In Water Token",
+      "x": 921,
+      "y": 827
+    },
+    {
+      "indice": 266,
+      "mapa": "overworld",
+      "nombre": "Primero Sala Crawling Derecha Column Token",
+      "x": 921,
+      "y": 827
+    },
+    {
+      "indice": 267,
+      "mapa": "overworld",
+      "nombre": "Primero Sala Crawling Izquierda Column Token",
+      "x": 921,
+      "y": 827
+    },
+    {
+      "indice": 268,
+      "mapa": "overworld",
+      "nombre": "Primero Sala Against Far Wall Token",
+      "x": 921,
+      "y": 827
+    },
+    {
+      "indice": 269,
+      "mapa": "overworld",
+      "nombre": "Primero Sala Izquierda Bugpatch Token",
+      "x": 921,
+      "y": 827
+    },
+    {
+      "indice": 270,
+      "mapa": "overworld",
+      "nombre": "Primero Sala Derecha Bugpatch Token",
+      "x": 921,
+      "y": 827
+    },
+    {
+      "indice": 271,
+      "mapa": "overworld",
+      "nombre": "Primero Sala Superior Derecha Bugpatch Token",
+      "x": 921,
+      "y": 827
+    },
+    {
+      "indice": 272,
+      "mapa": "overworld",
+      "nombre": "Monument Sala Izquierda Crate Token",
+      "x": 921,
+      "y": 827
+    },
+    {
+      "indice": 273,
+      "mapa": "overworld",
+      "nombre": "Monument Sala Derecha Crate Token",
+      "x": 921,
+      "y": 827
+    },
+    {
+      "indice": 274,
+      "mapa": "overworld",
+      "nombre": "Monument Sala Crawling Wall Token",
+      "x": 921,
+      "y": 827
+    },
+    {
+      "indice": 275,
+      "mapa": "overworld",
+      "nombre": "Monument Sala Crawling On Monument Token",
+      "x": 921,
+      "y": 827
+    },
+    {
+      "indice": 276,
+      "mapa": "overworld",
+      "nombre": "Monument Sala Detrás Torch Token",
+      "x": 921,
+      "y": 827
+    },
+    {
+      "indice": 277,
+      "mapa": "overworld",
+      "nombre": "Pottery Sala Beehive #1 Token",
+      "x": 921,
+      "y": 827
+    },
+    {
+      "indice": 278,
+      "mapa": "overworld",
+      "nombre": "Pottery Sala Beehive #2 Token",
+      "x": 921,
+      "y": 827
+    },
+    {
+      "indice": 279,
+      "mapa": "overworld",
+      "nombre": "Pottery Sala Small Pot Token",
+      "x": 921,
+      "y": 827
+    },
+    {
+      "indice": 280,
+      "mapa": "overworld",
+      "nombre": "Pottery Sala Izquierda Large Pot Token",
+      "x": 921,
+      "y": 827
+    },
+    {
+      "indice": 281,
+      "mapa": "overworld",
+      "nombre": "Pottery Sala Derecha Large Pot Token",
+      "x": 921,
+      "y": 827
+    },
+    {
+      "indice": 282,
+      "mapa": "overworld",
+      "nombre": "Pottery Sala Detrás Vines Token",
+      "x": 921,
+      "y": 827
+    },
+    {
+      "indice": 283,
+      "mapa": "overworld",
+      "nombre": "Pottery Sala Superior Wall Token",
+      "x": 921,
+      "y": 827
+    },
+    {
+      "indice": 284,
+      "mapa": "overworld",
+      "nombre": "Golden Sala Crawling Izquierda Wall Token",
+      "x": 921,
+      "y": 827
+    },
+    {
+      "indice": 285,
+      "mapa": "overworld",
+      "nombre": "Golden Sala Crawling Derecha Column Token",
+      "x": 921,
+      "y": 827
+    },
+    {
+      "indice": 286,
+      "mapa": "overworld",
+      "nombre": "Golden Sala Against Far Wall Token",
+      "x": 921,
+      "y": 827
+    },
+    {
+      "indice": 287,
+      "mapa": "overworld",
+      "nombre": "Golden Sala Beehive Token",
+      "x": 921,
+      "y": 827
+    },
+    {
+      "indice": 288,
+      "mapa": "overworld",
+      "nombre": "Árbol Sala Tall Grass #1 Token",
+      "x": 921,
+      "y": 827
+    },
+    {
+      "indice": 289,
+      "mapa": "overworld",
+      "nombre": "Árbol Sala Tall Grass #2 Token",
+      "x": 921,
+      "y": 827
+    },
+    {
+      "indice": 290,
+      "mapa": "overworld",
+      "nombre": "Árbol Sala Árbol #1 Token",
+      "x": 921,
+      "y": 827
+    },
+    {
+      "indice": 291,
+      "mapa": "overworld",
+      "nombre": "Árbol Sala Árbol #2 Token",
+      "x": 921,
+      "y": 827
+    },
+    {
+      "indice": 292,
+      "mapa": "overworld",
+      "nombre": "Árbol Sala Árbol #3 Token",
+      "x": 921,
+      "y": 827
+    },
+    {
+      "indice": 293,
+      "mapa": "overworld",
+      "nombre": "Árbol Sala Beehive Token",
+      "x": 921,
+      "y": 827
+    },
+    {
+      "indice": 294,
+      "mapa": "overworld",
+      "nombre": "Ramp Superior Token",
+      "x": 554,
+      "y": 599
+    },
+    {
+      "indice": 295,
+      "mapa": "overworld",
+      "nombre": "Ramp Inferior Token",
+      "x": 554,
+      "y": 599
+    },
+    {
+      "indice": 296,
+      "mapa": "overworld",
+      "nombre": "Lobby Ceiling Token",
+      "x": 554,
+      "y": 599
+    },
+    {
+      "indice": 297,
+      "mapa": "overworld",
+      "nombre": "Primero Sala Rafter Token",
+      "x": 554,
+      "y": 599
+    },
+    {
+      "indice": 298,
+      "mapa": "overworld",
+      "nombre": "Primero Sala Open Pot #1 Token",
+      "x": 554,
+      "y": 599
+    },
+    {
+      "indice": 299,
+      "mapa": "overworld",
+      "nombre": "Primero Sala Open Pot #2 Token",
+      "x": 554,
+      "y": 599
+    },
+    {
+      "indice": 300,
+      "mapa": "overworld",
+      "nombre": "Primero Sala Wall Token",
+      "x": 554,
+      "y": 599
+    },
+    {
+      "indice": 301,
+      "mapa": "overworld",
+      "nombre": "Library Superior Bookcase Token",
+      "x": 554,
+      "y": 599
+    },
+    {
+      "indice": 302,
+      "mapa": "overworld",
+      "nombre": "Library Passage Detrás Bookcase Frontal Token",
+      "x": 554,
+      "y": 599
+    },
+    {
+      "indice": 303,
+      "mapa": "overworld",
+      "nombre": "Library Passage Detrás Bookcase Rear Token",
+      "x": 554,
+      "y": 599
+    },
+    {
+      "indice": 304,
+      "mapa": "overworld",
+      "nombre": "Library Painting #1 Token",
+      "x": 554,
+      "y": 599
+    },
+    {
+      "indice": 305,
+      "mapa": "overworld",
+      "nombre": "Library Painting #2 Token",
+      "x": 554,
+      "y": 599
+    },
+    {
+      "indice": 306,
+      "mapa": "overworld",
+      "nombre": "Library Rafter Token",
+      "x": 554,
+      "y": 599
+    },
+    {
+      "indice": 307,
+      "mapa": "overworld",
+      "nombre": "Library Bookshelf Hole Token",
+      "x": 554,
+      "y": 599
+    },
+    {
+      "indice": 308,
+      "mapa": "overworld",
+      "nombre": "Primero Sala Downstairs Rafter Token",
+      "x": 554,
+      "y": 599
+    },
+    {
+      "indice": 309,
+      "mapa": "overworld",
+      "nombre": "Primero Sala Downstairs Open Pot Token",
+      "x": 554,
+      "y": 599
+    },
+    {
+      "indice": 310,
+      "mapa": "overworld",
+      "nombre": "Primero Sala Downstairs Detrás Staircase Token",
+      "x": 554,
+      "y": 599
+    },
+    {
+      "indice": 311,
+      "mapa": "overworld",
+      "nombre": "Primero Sala Downstairs Breakable Pot Token",
+      "x": 554,
+      "y": 599
+    },
+    {
+      "indice": 312,
+      "mapa": "overworld",
+      "nombre": "Primero Sala Downstairs Wall Token",
+      "x": 554,
+      "y": 599
+    },
+    {
+      "indice": 313,
+      "mapa": "overworld",
+      "nombre": "Dining Sala Open Pot Token",
+      "x": 554,
+      "y": 599
+    },
+    {
+      "indice": 314,
+      "mapa": "overworld",
+      "nombre": "Dining Sala Painting Token",
+      "x": 554,
+      "y": 599
+    },
+    {
+      "indice": 315,
+      "mapa": "overworld",
+      "nombre": "Dining Sala Ceiling Token",
+      "x": 554,
+      "y": 599
+    },
+    {
+      "indice": 316,
+      "mapa": "overworld",
+      "nombre": "Dining Sala Chandelier #1 Token",
+      "x": 554,
+      "y": 599
+    },
+    {
+      "indice": 317,
+      "mapa": "overworld",
+      "nombre": "Dining Sala Chandelier #2 Token",
+      "x": 554,
+      "y": 599
+    },
+    {
+      "indice": 318,
+      "mapa": "overworld",
+      "nombre": "Dining Sala Chandelier #3 Token",
+      "x": 554,
+      "y": 599
+    },
+    {
+      "indice": 319,
+      "mapa": "overworld",
+      "nombre": "Storage Sala Web Token",
+      "x": 554,
+      "y": 599
+    },
+    {
+      "indice": 320,
+      "mapa": "overworld",
+      "nombre": "Storage Sala North Wall Token",
+      "x": 554,
+      "y": 599
+    },
+    {
+      "indice": 321,
+      "mapa": "overworld",
+      "nombre": "Storage Sala Crate Token",
+      "x": 554,
+      "y": 599
+    },
+    {
+      "indice": 322,
+      "mapa": "overworld",
+      "nombre": "Storage Sala Oculto Hole Token",
+      "x": 554,
+      "y": 599
+    },
+    {
+      "indice": 323,
+      "mapa": "overworld",
+      "nombre": "Storage Sala Ceiling Pot Token",
+      "x": 554,
+      "y": 599
+    },
+    {
+      "indice": 324,
+      "mapa": "overworld",
+      "nombre": "Coloured Mask Sequence Pieza de corazón",
+      "x": 554,
+      "y": 599
+    },
+    {
+      "indice": 325,
+      "mapa": "overworld",
+      "nombre": "Ocean Spider Casa Recompensa",
+      "x": 554,
+      "y": 599
+    },
+    {
+      "indice": 326,
+      "mapa": "overworld",
+      "nombre": "Dinolfos Cofre",
+      "x": 1387,
+      "y": 473
+    },
+    {
+      "indice": 327,
+      "mapa": "overworld",
+      "nombre": "Wizzrobe Cofre",
+      "x": 1387,
+      "y": 473
+    },
+    {
+      "indice": 328,
+      "mapa": "overworld",
+      "nombre": "Wart Cofre",
+      "x": 1387,
+      "y": 473
+    },
+    {
+      "indice": 329,
+      "mapa": "overworld",
+      "nombre": "Garo Master Cofre",
+      "x": 1387,
+      "y": 473
+    },
+    {
+      "indice": 330,
+      "mapa": "overworld",
+      "nombre": "Completion Cofre",
+      "x": 1387,
+      "y": 473
+    },
+    {
+      "indice": 331,
+      "mapa": "overworld",
+      "nombre": "Vaca",
+      "x": 1443,
+      "y": 471
+    },
+    {
+      "indice": 332,
+      "mapa": "overworld",
+      "nombre": "Invisible Cofre",
+      "x": 1443,
+      "y": 471
+    },
+    {
+      "indice": 333,
+      "mapa": "overworld",
+      "nombre": "Rightside Torch Cofre",
+      "x": 1443,
+      "y": 471
+    },
+    {
+      "indice": 334,
+      "mapa": "overworld",
+      "nombre": "Final Cofre",
+      "x": 1443,
+      "y": 471
+    },
+    {
+      "indice": 335,
+      "mapa": "overworld",
+      "nombre": "Pilar Libre Pieza de corazón",
+      "x": 1472,
+      "y": 564
+    },
+    {
+      "indice": 336,
+      "mapa": "overworld",
+      "nombre": "King Song",
+      "x": 1472,
+      "y": 564
+    },
+    {
+      "indice": 337,
+      "mapa": "overworld",
+      "nombre": "Entrada Sala Eye Switch Cofre",
+      "x": 1680,
+      "y": 500
+    },
+    {
+      "indice": 338,
+      "mapa": "overworld",
+      "nombre": "Entrada Sala Inferior Cofre",
+      "x": 1680,
+      "y": 500
+    },
+    {
+      "indice": 339,
+      "mapa": "overworld",
+      "nombre": "Armos Sala Trasero Cofre",
+      "x": 1680,
+      "y": 500
+    },
+    {
+      "indice": 340,
+      "mapa": "overworld",
+      "nombre": "Armos Sala Superior Cofre",
+      "x": 1680,
+      "y": 500
+    },
+    {
+      "indice": 341,
+      "mapa": "overworld",
+      "nombre": "Armos Sala Lava Cofre",
+      "x": 1680,
+      "y": 500
+    },
+    {
+      "indice": 342,
+      "mapa": "overworld",
+      "nombre": "Eyegore Sala Switch Cofre",
+      "x": 1680,
+      "y": 500
+    },
+    {
+      "indice": 343,
+      "mapa": "overworld",
+      "nombre": "Eyegore Sala Dexi Hand Ledge Cofre",
+      "x": 1680,
+      "y": 500
+    },
+    {
+      "indice": 344,
+      "mapa": "overworld",
+      "nombre": "Eastern Water Sala Subacuático Cofre",
+      "x": 1680,
+      "y": 500
+    },
+    {
+      "indice": 345,
+      "mapa": "overworld",
+      "nombre": "Eastern Water Sala Sun Block Cofre",
+      "x": 1680,
+      "y": 500
+    },
+    {
+      "indice": 346,
+      "mapa": "overworld",
+      "nombre": "Mirror Sala Sun Block Cofre",
+      "x": 1680,
+      "y": 500
+    },
+    {
+      "indice": 347,
+      "mapa": "overworld",
+      "nombre": "Mirror Sala Sun Face Cofre",
+      "x": 1680,
+      "y": 500
+    },
+    {
+      "indice": 348,
+      "mapa": "overworld",
+      "nombre": "Air Gust Sala Lateral Cofre",
+      "x": 1680,
+      "y": 500
+    },
+    {
+      "indice": 349,
+      "mapa": "overworld",
+      "nombre": "Air Gust Sala Goron Switch Cofre",
+      "x": 1680,
+      "y": 500
+    },
+    {
+      "indice": 350,
+      "mapa": "overworld",
+      "nombre": "Garo Master Cofre",
+      "x": 1680,
+      "y": 500
+    },
+    {
+      "indice": 351,
+      "mapa": "overworld",
+      "nombre": "After Garo Upside Down Cofre",
+      "x": 1680,
+      "y": 500
+    },
+    {
+      "indice": 352,
+      "mapa": "overworld",
+      "nombre": "Eyegore Cofre",
+      "x": 1680,
+      "y": 500
+    },
+    {
+      "indice": 353,
+      "mapa": "overworld",
+      "nombre": "Entrada Sala Sun Face Cofre",
+      "x": 1680,
+      "y": 525
+    },
+    {
+      "indice": 354,
+      "mapa": "overworld",
+      "nombre": "Eastern Air Gust Sala Fire Cofre",
+      "x": 1680,
+      "y": 525
+    },
+    {
+      "indice": 355,
+      "mapa": "overworld",
+      "nombre": "Eastern Air Gust Sala Frozen Switch Cofre",
+      "x": 1680,
+      "y": 525
+    },
+    {
+      "indice": 356,
+      "mapa": "overworld",
+      "nombre": "Eastern Air Gust Sala Switch Cofre",
+      "x": 1680,
+      "y": 525
+    },
+    {
+      "indice": 357,
+      "mapa": "overworld",
+      "nombre": "Wizzrobe Cofre",
+      "x": 1680,
+      "y": 525
+    },
+    {
+      "indice": 358,
+      "mapa": "overworld",
+      "nombre": "Death Armos Maze Cofre",
+      "x": 1680,
+      "y": 525
+    },
+    {
+      "indice": 359,
+      "mapa": "overworld",
+      "nombre": "Gomess Cofre",
+      "x": 1680,
+      "y": 525
+    },
+    {
+      "indice": 360,
+      "mapa": "overworld",
+      "nombre": "Eyegore Cofre",
+      "x": 1680,
+      "y": 525
+    },
+    {
+      "indice": 361,
+      "mapa": "overworld",
+      "nombre": "Contenedor de corazón",
+      "x": 1680,
+      "y": 525
+    },
+    {
+      "indice": 362,
+      "mapa": "overworld",
+      "nombre": "Twinmold's Remains",
+      "x": 1680,
+      "y": 525
+    },
+    {
+      "indice": 363,
+      "mapa": "overworld",
+      "nombre": "Oath to Order",
+      "x": 1680,
+      "y": 525
+    },
+    {
+      "indice": 364,
+      "mapa": "overworld",
+      "nombre": "Curar Zora",
+      "x": 501,
+      "y": 594
+    },
+    {
+      "indice": 365,
+      "mapa": "overworld",
+      "nombre": "Fisherman's Grotto Cofre",
+      "x": 544,
+      "y": 616
+    },
+    {
+      "indice": 366,
+      "mapa": "overworld",
+      "nombre": "Compra del mapa de la Gran Bahía",
+      "x": 362,
+      "y": 587
+    },
+    {
+      "indice": 367,
+      "mapa": "overworld",
+      "nombre": "Compra del mapa de la Torre de Piedra",
+      "x": 362,
+      "y": 587
+    },
+    {
+      "indice": 368,
+      "mapa": "overworld",
+      "nombre": "Baby Zora Song",
+      "x": 362,
+      "y": 587
+    },
+    {
+      "indice": 369,
+      "mapa": "overworld",
+      "nombre": "Feeding Lab Fish",
+      "x": 362,
+      "y": 587
+    },
+    {
+      "indice": 370,
+      "mapa": "overworld",
+      "nombre": "Fisherman Juego",
+      "x": 467,
+      "y": 491
+    },
+    {
+      "indice": 371,
+      "mapa": "overworld",
+      "nombre": "Vaca Grotto Izquierda Vaca",
+      "x": 559,
+      "y": 491
+    },
+    {
+      "indice": 372,
+      "mapa": "overworld",
+      "nombre": "Vaca Grotto Derecha Vaca",
+      "x": 559,
+      "y": 491
+    },
+    {
+      "indice": 373,
+      "mapa": "overworld",
+      "nombre": "Scarecrow Ledge Pieza de corazón",
+      "x": 559,
+      "y": 491
+    },
+    {
+      "indice": 374,
+      "mapa": "overworld",
+      "nombre": "Subacuático Pieza de corazón",
+      "x": 715,
+      "y": 740
+    },
+    {
+      "indice": 375,
+      "mapa": "overworld",
+      "nombre": "Cofre",
+      "x": 450,
+      "y": 835
+    },
+    {
+      "indice": 376,
+      "mapa": "overworld",
+      "nombre": "Juego Recompensa",
+      "x": 549,
+      "y": 697
+    },
+    {
+      "indice": 377,
+      "mapa": "overworld",
+      "nombre": "Cofre",
+      "x": 657,
+      "y": 694
+    },
+    {
+      "indice": 378,
+      "mapa": "overworld",
+      "nombre": "Cofre",
+      "x": 654,
+      "y": 741
+    },
+    {
+      "indice": 379,
+      "mapa": "overworld",
+      "nombre": "Cofre",
+      "x": 513,
+      "y": 759
+    },
+    {
+      "indice": 380,
+      "mapa": "overworld",
+      "nombre": "Great Hada Recompensa",
+      "x": 480,
+      "y": 833
+    },
+    {
+      "indice": 381,
+      "mapa": "overworld",
+      "nombre": "Beaver Bros. Race 1",
+      "x": 732,
+      "y": 768
+    },
+    {
+      "indice": 382,
+      "mapa": "overworld",
+      "nombre": "Beaver Bros. Race 2",
+      "x": 732,
+      "y": 768
+    },
+    {
+      "indice": 383,
+      "mapa": "overworld",
+      "nombre": "Tienda 1",
+      "x": 362,
+      "y": 762
+    },
+    {
+      "indice": 384,
+      "mapa": "overworld",
+      "nombre": "Tienda 2",
+      "x": 362,
+      "y": 762
+    },
+    {
+      "indice": 385,
+      "mapa": "overworld",
+      "nombre": "Tienda 3",
+      "x": 362,
+      "y": 762
+    },
+    {
+      "indice": 386,
+      "mapa": "overworld",
+      "nombre": "Deku Scrub Compra",
+      "x": 362,
+      "y": 762
+    },
+    {
+      "indice": 387,
+      "mapa": "overworld",
+      "nombre": "Deed Intercambio (as Goron)",
+      "x": 362,
+      "y": 762
+    },
+    {
+      "indice": 388,
+      "mapa": "overworld",
+      "nombre": "Scrub Intercambio Libre Pieza de corazón",
+      "x": 362,
+      "y": 762
+    },
+    {
+      "indice": 389,
+      "mapa": "overworld",
+      "nombre": "Evan's Song",
+      "x": 362,
+      "y": 762
+    },
+    {
+      "indice": 390,
+      "mapa": "overworld",
+      "nombre": "Torches Recompensa",
+      "x": 362,
+      "y": 762
+    },
+    {
+      "indice": 391,
+      "mapa": "overworld",
+      "nombre": "Buena fotografía of Lulu",
+      "x": 362,
+      "y": 762
+    },
+    {
+      "indice": 392,
+      "mapa": "overworld",
+      "nombre": "Mala fotografía of Lulu",
+      "x": 362,
+      "y": 762
+    },
+    {
+      "indice": 393,
+      "mapa": "overworld",
+      "nombre": "Seahorse Pieza de corazón",
+      "x": 204,
+      "y": 487
+    },
+    {
+      "indice": 394,
+      "mapa": "overworld",
+      "nombre": "Superior Eel Cofre",
+      "x": 204,
+      "y": 487
+    },
+    {
+      "indice": 395,
+      "mapa": "overworld",
+      "nombre": "Inferior Eel Cofre",
+      "x": 204,
+      "y": 487
+    },
+    {
+      "indice": 396,
+      "mapa": "great_bay_temple",
+      "nombre": "Cofre",
+      "x": 373,
+      "y": 966
+    },
+    {
+      "indice": 397,
+      "mapa": "great_bay_temple",
+      "nombre": "Hada perdida",
+      "x": 271,
+      "y": 827
+    },
+    {
+      "indice": 398,
+      "mapa": "great_bay_temple",
+      "nombre": "Hada perdida",
+      "x": 373,
+      "y": 830
+    },
+    {
+      "indice": 399,
+      "mapa": "great_bay_temple",
+      "nombre": "Hada perdida",
+      "x": 272,
+      "y": 475
+    },
+    {
+      "indice": 400,
+      "mapa": "great_bay_temple",
+      "nombre": "Hada perdida",
+      "x": 371,
+      "y": 476
+    },
+    {
+      "indice": 401,
+      "mapa": "great_bay_temple",
+      "nombre": "Cofre",
+      "x": 586,
+      "y": 638
+    },
+    {
+      "indice": 402,
+      "mapa": "great_bay_temple",
+      "nombre": "Hada perdida",
+      "x": 652,
+      "y": 666
+    },
+    {
+      "indice": 403,
+      "mapa": "great_bay_temple",
+      "nombre": "Cofre",
+      "x": 731,
+      "y": 457
+    },
+    {
+      "indice": 404,
+      "mapa": "great_bay_temple",
+      "nombre": "Cofre",
+      "x": 505,
+      "y": 268
+    },
+    {
+      "indice": 405,
+      "mapa": "great_bay_temple",
+      "nombre": "Cofre",
+      "x": 555,
+      "y": 278
+    },
+    {
+      "indice": 406,
+      "mapa": "great_bay_temple",
+      "nombre": "Cofre",
+      "x": 582,
+      "y": 77
+    },
+    {
+      "indice": 407,
+      "mapa": "great_bay_temple",
+      "nombre": "Cofre",
+      "x": 627,
+      "y": 233
+    },
+    {
+      "indice": 408,
+      "mapa": "great_bay_temple",
+      "nombre": "Hada perdida",
+      "x": 633,
+      "y": 312
+    },
+    {
+      "indice": 409,
+      "mapa": "great_bay_temple",
+      "nombre": "Cofre",
+      "x": 81,
+      "y": 115
+    },
+    {
+      "indice": 410,
+      "mapa": "great_bay_temple",
+      "nombre": "Cofre",
+      "x": 371,
+      "y": 237
+    },
+    {
+      "indice": 411,
+      "mapa": "great_bay_temple",
+      "nombre": "Cofre",
+      "x": 891,
+      "y": 234
+    },
+    {
+      "indice": 412,
+      "mapa": "great_bay_temple",
+      "nombre": "Cofre",
+      "x": 977,
+      "y": 374
+    },
+    {
+      "indice": 413,
+      "mapa": "great_bay_temple",
+      "nombre": "Hada perdida",
+      "x": 794,
+      "y": 533
+    },
+    {
+      "indice": 414,
+      "mapa": "great_bay_temple",
+      "nombre": "Cofre",
+      "x": 763,
+      "y": 622
+    },
+    {
+      "indice": 415,
+      "mapa": "great_bay_temple",
+      "nombre": "Hada perdida",
+      "x": 1160,
+      "y": 1172
+    },
+    {
+      "indice": 416,
+      "mapa": "great_bay_temple",
+      "nombre": "Hada perdida",
+      "x": 1045,
+      "y": 1095
+    },
+    {
+      "indice": 417,
+      "mapa": "great_bay_temple",
+      "nombre": "Contenedor de corazón",
+      "x": 994,
+      "y": 1156
+    },
+    {
+      "indice": 418,
+      "mapa": "great_bay_temple",
+      "nombre": "Gyorg's Remains",
+      "x": 994,
+      "y": 1156
+    },
+    {
+      "indice": 419,
+      "mapa": "great_bay_temple",
+      "nombre": "Oath to Order",
+      "x": 994,
+      "y": 1156
+    },
+    {
+      "indice": 420,
+      "mapa": "overworld",
+      "nombre": "Cofre",
+      "x": 1161,
+      "y": 537
+    },
+    {
+      "indice": 421,
+      "mapa": "overworld",
+      "nombre": "Cofre",
+      "x": 1196,
+      "y": 549
+    },
+    {
+      "indice": 422,
+      "mapa": "overworld",
+      "nombre": "Stone Soldier",
+      "x": 1220,
+      "y": 556
+    },
+    {
+      "indice": 423,
+      "mapa": "overworld",
+      "nombre": "Bombable Grotto Cofre",
+      "x": 1264,
+      "y": 433
+    },
+    {
+      "indice": 424,
+      "mapa": "overworld",
+      "nombre": "Captain Keeta Cofre",
+      "x": 1264,
+      "y": 433
+    },
+    {
+      "indice": 425,
+      "mapa": "overworld",
+      "nombre": "Día 1 Bats Cofre",
+      "x": 1239,
+      "y": 479
+    },
+    {
+      "indice": 426,
+      "mapa": "overworld",
+      "nombre": "Día 1 Iron Knuckle Song",
+      "x": 1239,
+      "y": 479
+    },
+    {
+      "indice": 427,
+      "mapa": "overworld",
+      "nombre": "Día 2 Dampe Bats",
+      "x": 1239,
+      "y": 479
+    },
+    {
+      "indice": 428,
+      "mapa": "overworld",
+      "nombre": "Día 2 Iron Knuckle Cofre",
+      "x": 1239,
+      "y": 479
+    },
+    {
+      "indice": 429,
+      "mapa": "overworld",
+      "nombre": "Día 3 Dampe Big Poe Cofre",
+      "x": 1239,
+      "y": 479
+    },
+    {
+      "indice": 430,
+      "mapa": "overworld",
+      "nombre": "Grotto Cofre",
+      "x": 1388,
+      "y": 485
+    },
+    {
+      "indice": 431,
+      "mapa": "overworld",
+      "nombre": "Deed Intercambio (as Zora)",
+      "x": 1405,
+      "y": 637
+    },
+    {
+      "indice": 432,
+      "mapa": "overworld",
+      "nombre": "Scrub Compra",
+      "x": 1405,
+      "y": 637
+    },
+    {
+      "indice": 433,
+      "mapa": "overworld",
+      "nombre": "Scrub Intercambio Libre Pieza de corazón",
+      "x": 1405,
+      "y": 637
+    },
+    {
+      "indice": 434,
+      "mapa": "overworld",
+      "nombre": "Compra del mapa de Ciudad Reloj",
+      "x": 1429,
+      "y": 495
+    },
+    {
+      "indice": 435,
+      "mapa": "overworld",
+      "nombre": "Tingle Ikana Canyon",
+      "x": 1429,
+      "y": 495
+    },
+    {
+      "indice": 436,
+      "mapa": "overworld",
+      "nombre": "Poe Sisters",
+      "x": 1504,
+      "y": 484
+    },
+    {
+      "indice": 437,
+      "mapa": "overworld",
+      "nombre": "Curar Pamela's Father",
+      "x": 1488,
+      "y": 511
+    },
+    {
+      "indice": 438,
+      "mapa": "overworld",
+      "nombre": "Great Hada Recompensa",
+      "x": 1515,
+      "y": 531
+    },
+    {
+      "indice": 439,
+      "mapa": "overworld",
+      "nombre": "Izquierda Cofre",
+      "x": 1630,
+      "y": 525
+    },
+    {
+      "indice": 440,
+      "mapa": "overworld",
+      "nombre": "Medio Cofre",
+      "x": 1630,
+      "y": 525
+    },
+    {
+      "indice": 441,
+      "mapa": "overworld",
+      "nombre": "Derecha Cofre",
+      "x": 1630,
+      "y": 525
+    },
+    {
+      "indice": 442,
+      "mapa": "ikana_castle",
+      "nombre": "Pieza de corazón",
+      "x": 792,
+      "y": 141
+    },
+    {
+      "indice": 443,
+      "mapa": "ikana_castle",
+      "nombre": "Derrotar a Igos",
+      "x": 1962,
+      "y": 365
+    },
+    {
+      "indice": 444,
+      "mapa": "overworld",
+      "nombre": "Pieza de corazón",
+      "x": 260,
+      "y": 240
+    },
+    {
+      "indice": 445,
+      "mapa": "moon",
+      "nombre": "Pieza de corazón",
+      "x": 415,
+      "y": 139
+    },
+    {
+      "indice": 446,
+      "mapa": "overworld",
+      "nombre": "Pieza de corazón",
+      "x": 260,
+      "y": 180
+    },
+    {
+      "indice": 447,
+      "mapa": "moon",
+      "nombre": "Pieza de corazón",
+      "x": 646,
+      "y": 145
+    },
+    {
+      "indice": 448,
+      "mapa": "overworld",
+      "nombre": "Pieza de corazón",
+      "x": 230,
+      "y": 210
+    },
+    {
+      "indice": 449,
+      "mapa": "moon",
+      "nombre": "Pieza de corazón",
+      "x": 1221,
+      "y": 207
+    },
+    {
+      "indice": 450,
+      "mapa": "overworld",
+      "nombre": "Garo Master Cofre",
+      "x": 290,
+      "y": 210
+    },
+    {
+      "indice": 451,
+      "mapa": "overworld",
+      "nombre": "Iron Knuckle Cofre",
+      "x": 290,
+      "y": 210
+    },
+    {
+      "indice": 452,
+      "mapa": "overworld",
+      "nombre": "Pieza de corazón",
+      "x": 290,
+      "y": 210
+    },
+    {
+      "indice": 453,
+      "mapa": "moon",
+      "nombre": "Garo Master Sala",
+      "x": 1560,
+      "y": 487
+    },
+    {
+      "indice": 454,
+      "mapa": "moon",
+      "nombre": "Iron Knuckle Sala",
+      "x": 1560,
+      "y": 338
+    },
+    {
+      "indice": 455,
+      "mapa": "moon",
+      "nombre": "Pieza de corazón Sala",
+      "x": 1560,
+      "y": 201
+    },
+    {
+      "indice": 456,
+      "mapa": "overworld",
+      "nombre": "Intercambio All Masks",
+      "x": 260,
+      "y": 210
+    },
+    {
+      "indice": 457,
+      "mapa": "moon",
+      "nombre": "Intercambio All Masks",
+      "x": 1032,
+      "y": 727
+    },
+    {
+      "indice": 458,
+      "mapa": "ocean_spider_house",
+      "nombre": "Ramp Superior Token",
+      "x": 468,
+      "y": 606
+    },
+    {
+      "indice": 459,
+      "mapa": "ocean_spider_house",
+      "nombre": "Ramp Inferior Token",
+      "x": 468,
+      "y": 606
+    },
+    {
+      "indice": 460,
+      "mapa": "ocean_spider_house",
+      "nombre": "Lobby",
+      "x": 417,
+      "y": 338
+    },
+    {
+      "indice": 461,
+      "mapa": "ocean_spider_house",
+      "nombre": "Token",
+      "x": 427,
+      "y": 223
+    },
+    {
+      "indice": 462,
+      "mapa": "ocean_spider_house",
+      "nombre": "Token",
+      "x": 491,
+      "y": 91
+    },
+    {
+      "indice": 463,
+      "mapa": "ocean_spider_house",
+      "nombre": "Token",
+      "x": 491,
+      "y": 23
+    },
+    {
+      "indice": 464,
+      "mapa": "ocean_spider_house",
+      "nombre": "Token",
+      "x": 363,
+      "y": 150
+    },
+    {
+      "indice": 465,
+      "mapa": "ocean_spider_house",
+      "nombre": "Token",
+      "x": 324,
+      "y": 419
+    },
+    {
+      "indice": 466,
+      "mapa": "ocean_spider_house",
+      "nombre": "Token",
+      "x": 58,
+      "y": 342
+    },
+    {
+      "indice": 467,
+      "mapa": "ocean_spider_house",
+      "nombre": "Token",
+      "x": 13,
+      "y": 381
+    },
+    {
+      "indice": 468,
+      "mapa": "ocean_spider_house",
+      "nombre": "Token",
+      "x": 97,
+      "y": 169
+    },
+    {
+      "indice": 469,
+      "mapa": "ocean_spider_house",
+      "nombre": "Token",
+      "x": 156,
+      "y": 538
+    },
+    {
+      "indice": 470,
+      "mapa": "ocean_spider_house",
+      "nombre": "Token",
+      "x": 224,
+      "y": 145
+    },
+    {
+      "indice": 471,
+      "mapa": "ocean_spider_house",
+      "nombre": "Token",
+      "x": 170,
+      "y": 109
+    },
+    {
+      "indice": 472,
+      "mapa": "ocean_spider_house",
+      "nombre": "Token",
+      "x": 984,
+      "y": 614
+    },
+    {
+      "indice": 473,
+      "mapa": "ocean_spider_house",
+      "nombre": "Token",
+      "x": 1046,
+      "y": 470
+    },
+    {
+      "indice": 474,
+      "mapa": "ocean_spider_house",
+      "nombre": "Token",
+      "x": 950,
+      "y": 395
+    },
+    {
+      "indice": 475,
+      "mapa": "ocean_spider_house",
+      "nombre": "Token",
+      "x": 1047,
+      "y": 339
+    },
+    {
+      "indice": 476,
+      "mapa": "ocean_spider_house",
+      "nombre": "Token",
+      "x": 991,
+      "y": 242
+    },
+    {
+      "indice": 477,
+      "mapa": "ocean_spider_house",
+      "nombre": "Token",
+      "x": 1276,
+      "y": 423
+    },
+    {
+      "indice": 478,
+      "mapa": "ocean_spider_house",
+      "nombre": "Token",
+      "x": 1222,
+      "y": 417
+    },
+    {
+      "indice": 479,
+      "mapa": "ocean_spider_house",
+      "nombre": "Token",
+      "x": 1075,
+      "y": 550
+    },
+    {
+      "indice": 480,
+      "mapa": "ocean_spider_house",
+      "nombre": "Chandelier Token #1",
+      "x": 1183,
+      "y": 516
+    },
+    {
+      "indice": 481,
+      "mapa": "ocean_spider_house",
+      "nombre": "Chandelier Token #2",
+      "x": 1183,
+      "y": 516
+    },
+    {
+      "indice": 482,
+      "mapa": "ocean_spider_house",
+      "nombre": "Chandelier Token #3",
+      "x": 1183,
+      "y": 516
+    },
+    {
+      "indice": 483,
+      "mapa": "ocean_spider_house",
+      "nombre": "Token",
+      "x": 711,
+      "y": 404
+    },
+    {
+      "indice": 484,
+      "mapa": "ocean_spider_house",
+      "nombre": "Token",
+      "x": 682,
+      "y": 391
+    },
+    {
+      "indice": 485,
+      "mapa": "ocean_spider_house",
+      "nombre": "Token",
+      "x": 824,
+      "y": 279
+    },
+    {
+      "indice": 486,
+      "mapa": "ocean_spider_house",
+      "nombre": "Token",
+      "x": 783,
+      "y": 475
+    },
+    {
+      "indice": 487,
+      "mapa": "ocean_spider_house",
+      "nombre": "Token",
+      "x": 749,
+      "y": 388
+    },
+    {
+      "indice": 488,
+      "mapa": "ocean_spider_house",
+      "nombre": "Cofre",
+      "x": 1644,
+      "y": 515
+    },
+    {
+      "indice": 489,
+      "mapa": "ocean_spider_house",
+      "nombre": "Recompensa",
+      "x": 469,
+      "y": 854
+    },
+    {
+      "indice": 490,
+      "mapa": "pirates_fortress",
+      "nombre": "Cofre",
+      "x": 423,
+      "y": 336
+    },
+    {
+      "indice": 491,
+      "mapa": "pirates_fortress",
+      "nombre": "Cofre",
+      "x": 175,
+      "y": 582
+    },
+    {
+      "indice": 492,
+      "mapa": "pirates_fortress",
+      "nombre": "Cofre",
+      "x": 652,
+      "y": 805
+    },
+    {
+      "indice": 493,
+      "mapa": "pirates_fortress",
+      "nombre": "Pieza de corazón",
+      "x": 1753,
+      "y": 243
+    },
+    {
+      "indice": 494,
+      "mapa": "pirates_fortress",
+      "nombre": "Cofre",
+      "x": 1584,
+      "y": 716
+    },
+    {
+      "indice": 495,
+      "mapa": "pirates_fortress",
+      "nombre": "Cofre",
+      "x": 1820,
+      "y": 72
+    },
+    {
+      "indice": 496,
+      "mapa": "pirates_fortress",
+      "nombre": "Cofre",
+      "x": 1717,
+      "y": 104
+    },
+    {
+      "indice": 497,
+      "mapa": "pirates_fortress",
+      "nombre": "Cofre",
+      "x": 875,
+      "y": 1465
+    },
+    {
+      "indice": 498,
+      "mapa": "pirates_fortress",
+      "nombre": "Cofre",
+      "x": 1243,
+      "y": 1129
+    },
+    {
+      "indice": 499,
+      "mapa": "pirates_fortress",
+      "nombre": "Cofre",
+      "x": 1103,
+      "y": 585
+    },
+    {
+      "indice": 500,
+      "mapa": "pirates_fortress",
+      "nombre": "Cofre",
+      "x": 962,
+      "y": 771
+    },
+    {
+      "indice": 501,
+      "mapa": "pirates_fortress",
+      "nombre": "Cofre",
+      "x": 271,
+      "y": 1172
+    },
+    {
+      "indice": 502,
+      "mapa": "overworld",
+      "nombre": "Compra del mapa del Rancho Romani",
+      "x": 818,
+      "y": 670
+    },
+    {
+      "indice": 503,
+      "mapa": "overworld",
+      "nombre": "Compra del mapa de la Gran Bahía",
+      "x": 818,
+      "y": 670
+    },
+    {
+      "indice": 504,
+      "mapa": "overworld",
+      "nombre": "Race",
+      "x": 832,
+      "y": 695
+    },
+    {
+      "indice": 505,
+      "mapa": "overworld",
+      "nombre": "Compra",
+      "x": 832,
+      "y": 695
+    },
+    {
+      "indice": 506,
+      "mapa": "overworld",
+      "nombre": "Baby Cuccos March",
+      "x": 677,
+      "y": 638
+    },
+    {
+      "indice": 507,
+      "mapa": "overworld",
+      "nombre": "Rooftop Cofre",
+      "x": 669,
+      "y": 664
+    },
+    {
+      "indice": 508,
+      "mapa": "overworld",
+      "nombre": "Doggy Race",
+      "x": 669,
+      "y": 664
+    },
+    {
+      "indice": 509,
+      "mapa": "overworld",
+      "nombre": "Free Vaca",
+      "x": 747,
+      "y": 625
+    },
+    {
+      "indice": 510,
+      "mapa": "overworld",
+      "nombre": "Stables Frontal Vaca",
+      "x": 747,
+      "y": 625
+    },
+    {
+      "indice": 511,
+      "mapa": "overworld",
+      "nombre": "Stables Trasero Vaca",
+      "x": 747,
+      "y": 625
+    },
+    {
+      "indice": 512,
+      "mapa": "overworld",
+      "nombre": "Romani Juego",
+      "x": 753,
+      "y": 649
+    },
+    {
+      "indice": 513,
+      "mapa": "overworld",
+      "nombre": "Aliens",
+      "x": 753,
+      "y": 649
+    },
+    {
+      "indice": 514,
+      "mapa": "overworld",
+      "nombre": "Helping Cremia",
+      "x": 753,
+      "y": 649
+    },
+    {
+      "indice": 515,
+      "mapa": "secret_shrine",
+      "nombre": "Derrotar the three Dinolfoses",
+      "x": 49,
+      "y": 405
+    },
+    {
+      "indice": 516,
+      "mapa": "secret_shrine",
+      "nombre": "Derrotar the Wizzrobe",
+      "x": 33,
+      "y": 101
+    },
+    {
+      "indice": 517,
+      "mapa": "secret_shrine",
+      "nombre": "Derrotar a Wart",
+      "x": 595,
+      "y": 106
+    },
+    {
+      "indice": 518,
+      "mapa": "secret_shrine",
+      "nombre": "Derrotar al maestro Garo",
+      "x": 592,
+      "y": 399
+    },
+    {
+      "indice": 519,
+      "mapa": "secret_shrine",
+      "nombre": "Sin nombre",
+      "x": 326,
+      "y": 217
+    },
+    {
+      "indice": 520,
+      "mapa": "overworld",
+      "nombre": "Curar Darmani",
+      "x": 991,
+      "y": 256
+    },
+    {
+      "indice": 521,
+      "mapa": "overworld",
+      "nombre": "Mejora",
+      "x": 983,
+      "y": 332
+    },
+    {
+      "indice": 522,
+      "mapa": "overworld",
+      "nombre": "Gold Dust Upgrade",
+      "x": 983,
+      "y": 332
+    },
+    {
+      "indice": 523,
+      "mapa": "overworld",
+      "nombre": "Hungry Goron",
+      "x": 934,
+      "y": 326
+    },
+    {
+      "indice": 524,
+      "mapa": "overworld",
+      "nombre": "Spring Waterfall Cofre",
+      "x": 962,
+      "y": 344
+    },
+    {
+      "indice": 525,
+      "mapa": "overworld",
+      "nombre": "Spring Ramp Grotto",
+      "x": 962,
+      "y": 344
+    },
+    {
+      "indice": 526,
+      "mapa": "overworld",
+      "nombre": "Spring Frog Choir Pieza de corazón",
+      "x": 962,
+      "y": 344
+    },
+    {
+      "indice": 527,
+      "mapa": "overworld",
+      "nombre": "Compra del mapa de Cabeza Nevada",
+      "x": 1206,
+      "y": 245
+    },
+    {
+      "indice": 528,
+      "mapa": "overworld",
+      "nombre": "Compra del mapa del Rancho Romani",
+      "x": 1206,
+      "y": 245
+    },
+    {
+      "indice": 529,
+      "mapa": "overworld",
+      "nombre": "Ramp Grotto Cofre",
+      "x": 1181,
+      "y": 270
+    },
+    {
+      "indice": 530,
+      "mapa": "overworld",
+      "nombre": "Cofre",
+      "x": 1228,
+      "y": 246
+    },
+    {
+      "indice": 531,
+      "mapa": "overworld",
+      "nombre": "Goron Elder Request",
+      "x": 1212,
+      "y": 215
+    },
+    {
+      "indice": 532,
+      "mapa": "overworld",
+      "nombre": "Spring Subacuático Cave Cofre",
+      "x": 1212,
+      "y": 215
+    },
+    {
+      "indice": 533,
+      "mapa": "overworld",
+      "nombre": "Spring Subacuático Ramp Cofre",
+      "x": 1212,
+      "y": 215
+    },
+    {
+      "indice": 534,
+      "mapa": "overworld",
+      "nombre": "Race Prize",
+      "x": 1157,
+      "y": 215
+    },
+    {
+      "indice": 535,
+      "mapa": "overworld",
+      "nombre": "Centro Cofre",
+      "x": 1511,
+      "y": 169
+    },
+    {
+      "indice": 536,
+      "mapa": "overworld",
+      "nombre": "Invisible Cofre",
+      "x": 1511,
+      "y": 169
+    },
+    {
+      "indice": 537,
+      "mapa": "overworld",
+      "nombre": "Rock Cofre",
+      "x": 1511,
+      "y": 169
+    },
+    {
+      "indice": 538,
+      "mapa": "overworld",
+      "nombre": "Scrub Compra",
+      "x": 1390,
+      "y": 161
+    },
+    {
+      "indice": 539,
+      "mapa": "overworld",
+      "nombre": "Deed Intercambio (as Deku)",
+      "x": 1390,
+      "y": 161
+    },
+    {
+      "indice": 540,
+      "mapa": "overworld",
+      "nombre": "Pieza de corazón libre",
+      "x": 1390,
+      "y": 161
+    },
+    {
+      "indice": 541,
+      "mapa": "overworld",
+      "nombre": "Powder Keg Goron Recompensa",
+      "x": 1342,
+      "y": 121
+    },
+    {
+      "indice": 542,
+      "mapa": "overworld",
+      "nombre": "Baby Goron Lullaby",
+      "x": 1333,
+      "y": 164
+    },
+    {
+      "indice": 543,
+      "mapa": "overworld",
+      "nombre": "Tienda Objeto 1",
+      "x": 1333,
+      "y": 164
+    },
+    {
+      "indice": 544,
+      "mapa": "overworld",
+      "nombre": "Tienda Objeto 2",
+      "x": 1333,
+      "y": 164
+    },
+    {
+      "indice": 545,
+      "mapa": "overworld",
+      "nombre": "Tienda Objeto 3",
+      "x": 1333,
+      "y": 164
+    },
+    {
+      "indice": 546,
+      "mapa": "overworld",
+      "nombre": "Tienda (Spring) Objeto 1",
+      "x": 1333,
+      "y": 164
+    },
+    {
+      "indice": 547,
+      "mapa": "overworld",
+      "nombre": "Tienda (Spring) Objeto 2",
+      "x": 1333,
+      "y": 164
+    },
+    {
+      "indice": 548,
+      "mapa": "overworld",
+      "nombre": "Tienda (Spring) Objeto 3",
+      "x": 1333,
+      "y": 164
+    },
+    {
+      "indice": 549,
+      "mapa": "overworld",
+      "nombre": "Grotto Cofre",
+      "x": 931,
+      "y": 259
+    },
+    {
+      "indice": 550,
+      "mapa": "overworld",
+      "nombre": "Scarecrow Pilar Pieza de corazón",
+      "x": 931,
+      "y": 259
+    },
+    {
+      "indice": 551,
+      "mapa": "overworld",
+      "nombre": "Snowhead Great Hada Recompensa",
+      "x": 956,
+      "y": 167
+    },
+    {
+      "indice": 552,
+      "mapa": "snowhead_temple",
+      "nombre": "Cofre",
+      "x": 484,
+      "y": 402
+    },
+    {
+      "indice": 553,
+      "mapa": "snowhead_temple",
+      "nombre": "Hada perdida",
+      "x": 582,
+      "y": 247
+    },
+    {
+      "indice": 554,
+      "mapa": "snowhead_temple",
+      "nombre": "Hada perdida",
+      "x": 571,
+      "y": 368
+    },
+    {
+      "indice": 555,
+      "mapa": "snowhead_temple",
+      "nombre": "Cofre",
+      "x": 166,
+      "y": 428
+    },
+    {
+      "indice": 556,
+      "mapa": "snowhead_temple",
+      "nombre": "Cofre",
+      "x": 270,
+      "y": 512
+    },
+    {
+      "indice": 557,
+      "mapa": "snowhead_temple",
+      "nombre": "Hada perdida",
+      "x": 94,
+      "y": 441
+    },
+    {
+      "indice": 558,
+      "mapa": "snowhead_temple",
+      "nombre": "Cofre",
+      "x": 158,
+      "y": 259
+    },
+    {
+      "indice": 559,
+      "mapa": "snowhead_temple",
+      "nombre": "Cofre",
+      "x": 217,
+      "y": 383
+    },
+    {
+      "indice": 560,
+      "mapa": "snowhead_temple",
+      "nombre": "Cofre",
+      "x": 190,
+      "y": 20
+    },
+    {
+      "indice": 561,
+      "mapa": "snowhead_temple",
+      "nombre": "Cofre",
+      "x": 479,
+      "y": 1073
+    },
+    {
+      "indice": 562,
+      "mapa": "snowhead_temple",
+      "nombre": "Cofre",
+      "x": 947,
+      "y": 153
+    },
+    {
+      "indice": 563,
+      "mapa": "snowhead_temple",
+      "nombre": "Cofre",
+      "x": 1290,
+      "y": 220
+    },
+    {
+      "indice": 564,
+      "mapa": "snowhead_temple",
+      "nombre": "Cofre",
+      "x": 1251,
+      "y": 199
+    },
+    {
+      "indice": 565,
+      "mapa": "snowhead_temple",
+      "nombre": "Hada perdida",
+      "x": 1208,
+      "y": 228
+    },
+    {
+      "indice": 566,
+      "mapa": "snowhead_temple",
+      "nombre": "Cofre",
+      "x": 812,
+      "y": 364
+    },
+    {
+      "indice": 567,
+      "mapa": "snowhead_temple",
+      "nombre": "Cofre",
+      "x": 872,
+      "y": 498
+    },
+    {
+      "indice": 568,
+      "mapa": "snowhead_temple",
+      "nombre": "Hada perdida",
+      "x": 1011,
+      "y": 473
+    },
+    {
+      "indice": 569,
+      "mapa": "snowhead_temple",
+      "nombre": "Cofre",
+      "x": 845,
+      "y": 258
+    },
+    {
+      "indice": 570,
+      "mapa": "snowhead_temple",
+      "nombre": "Hada perdida",
+      "x": 785,
+      "y": 818
+    },
+    {
+      "indice": 571,
+      "mapa": "snowhead_temple",
+      "nombre": "Hada perdida",
+      "x": 877,
+      "y": 1093
+    },
+    {
+      "indice": 572,
+      "mapa": "snowhead_temple",
+      "nombre": "Hada perdida",
+      "x": 815,
+      "y": 1138
+    },
+    {
+      "indice": 573,
+      "mapa": "snowhead_temple",
+      "nombre": "Cofre",
+      "x": 1163,
+      "y": 1008
+    },
+    {
+      "indice": 574,
+      "mapa": "snowhead_temple",
+      "nombre": "Contenedor de corazón",
+      "x": 1052,
+      "y": 1004
+    },
+    {
+      "indice": 575,
+      "mapa": "snowhead_temple",
+      "nombre": "Goht's Remains",
+      "x": 1052,
+      "y": 1004
+    },
+    {
+      "indice": 576,
+      "mapa": "snowhead_temple",
+      "nombre": "Oath to Order",
+      "x": 1052,
+      "y": 1004
+    },
+    {
+      "indice": 577,
+      "mapa": "overworld",
+      "nombre": "Árbol Pieza de corazón",
+      "x": 976,
+      "y": 695
+    },
+    {
+      "indice": 578,
+      "mapa": "overworld",
+      "nombre": "Cofre",
+      "x": 954,
+      "y": 707
+    },
+    {
+      "indice": 579,
+      "mapa": "overworld",
+      "nombre": "Puntuación 2120 Points",
+      "x": 1068,
+      "y": 702
+    },
+    {
+      "indice": 580,
+      "mapa": "overworld",
+      "nombre": "Puntuación 2180 Points",
+      "x": 1068,
+      "y": 702
+    },
+    {
+      "indice": 581,
+      "mapa": "overworld",
+      "nombre": "Woodfall Mapa Compra",
+      "x": 977,
+      "y": 711
+    },
+    {
+      "indice": 582,
+      "mapa": "overworld",
+      "nombre": "Compra del mapa de Cabeza Nevada",
+      "x": 977,
+      "y": 711
+    },
+    {
+      "indice": 583,
+      "mapa": "overworld",
+      "nombre": "Deed Intercambio (as Humano)",
+      "x": 998,
+      "y": 762
+    },
+    {
+      "indice": 584,
+      "mapa": "overworld",
+      "nombre": "Deku Scrub Compra",
+      "x": 998,
+      "y": 762
+    },
+    {
+      "indice": 585,
+      "mapa": "overworld",
+      "nombre": "Pieza de corazón libre",
+      "x": 998,
+      "y": 762
+    },
+    {
+      "indice": 586,
+      "mapa": "overworld",
+      "nombre": "Curar Koume",
+      "x": 979,
+      "y": 771
+    },
+    {
+      "indice": 587,
+      "mapa": "overworld",
+      "nombre": "Boat Archery",
+      "x": 979,
+      "y": 771
+    },
+    {
+      "indice": 588,
+      "mapa": "overworld",
+      "nombre": "Fotografía vencedora (Tingle or Deku King)",
+      "x": 979,
+      "y": 771
+    },
+    {
+      "indice": 589,
+      "mapa": "overworld",
+      "nombre": "Buena fotografía (Big Octo)",
+      "x": 979,
+      "y": 771
+    },
+    {
+      "indice": 590,
+      "mapa": "overworld",
+      "nombre": "Fotografía aceptable (Anything else)",
+      "x": 979,
+      "y": 771
+    },
+    {
+      "indice": 591,
+      "mapa": "overworld",
+      "nombre": "Kotake Objeto",
+      "x": 1213,
+      "y": 723
+    },
+    {
+      "indice": 592,
+      "mapa": "woods_of_mystery",
+      "nombre": "Kotake Objeto",
+      "x": 374,
+      "y": 198
+    },
+    {
+      "indice": 593,
+      "mapa": "overworld",
+      "nombre": "Objeto 1",
+      "x": 1177,
+      "y": 751
+    },
+    {
+      "indice": 594,
+      "mapa": "overworld",
+      "nombre": "Objeto 2",
+      "x": 1177,
+      "y": 751
+    },
+    {
+      "indice": 595,
+      "mapa": "overworld",
+      "nombre": "Objeto 3",
+      "x": 1177,
+      "y": 751
+    },
+    {
+      "indice": 596,
+      "mapa": "overworld",
+      "nombre": "Cofre",
+      "x": 1172,
+      "y": 717
+    },
+    {
+      "indice": 597,
+      "mapa": "woods_of_mystery",
+      "nombre": "Cofre",
+      "x": 461,
+      "y": 461
+    },
+    {
+      "indice": 598,
+      "mapa": "overworld",
+      "nombre": "Rana",
+      "x": 1118,
+      "y": 924
+    },
+    {
+      "indice": 599,
+      "mapa": "overworld",
+      "nombre": "Monkey Song",
+      "x": 850,
+      "y": 967
+    },
+    {
+      "indice": 600,
+      "mapa": "overworld",
+      "nombre": "Pieza de corazón",
+      "x": 879,
+      "y": 982
+    },
+    {
+      "indice": 601,
+      "mapa": "overworld",
+      "nombre": "Cofre",
+      "x": 831,
+      "y": 943
+    },
+    {
+      "indice": 602,
+      "mapa": "overworld",
+      "nombre": "Bean Seller",
+      "x": 831,
+      "y": 943
+    },
+    {
+      "indice": 603,
+      "mapa": "overworld",
+      "nombre": "Song of Soaring Tablet",
+      "x": 953,
+      "y": 858
+    },
+    {
+      "indice": 604,
+      "mapa": "overworld",
+      "nombre": "Cofre",
+      "x": 889,
+      "y": 814
+    },
+    {
+      "indice": 605,
+      "mapa": "overworld",
+      "nombre": "Cofre junto a la estatua de búho",
+      "x": 1022,
+      "y": 784
+    },
+    {
+      "indice": 606,
+      "mapa": "overworld",
+      "nombre": "Puente Cofre",
+      "x": 1022,
+      "y": 784
+    },
+    {
+      "indice": 607,
+      "mapa": "overworld",
+      "nombre": "Entrada Cofre",
+      "x": 1022,
+      "y": 784
+    },
+    {
+      "indice": 608,
+      "mapa": "overworld",
+      "nombre": "Great Hada Recompensa",
+      "x": 1022,
+      "y": 784
+    },
+    {
+      "indice": 609,
+      "mapa": "overworld",
+      "nombre": "Butler Race",
+      "x": 885,
+      "y": 1018
+    },
+    {
+      "indice": 610,
+      "mapa": "stone_tower_temple",
+      "nombre": "Cofre",
+      "x": 306,
+      "y": 826
+    },
+    {
+      "indice": 611,
+      "mapa": "stone_tower_temple",
+      "nombre": "Cofre",
+      "x": 306,
+      "y": 866
+    },
+    {
+      "indice": 612,
+      "mapa": "stone_tower_temple",
+      "nombre": "Cofre",
+      "x": 58,
+      "y": 1543
+    },
+    {
+      "indice": 613,
+      "mapa": "stone_tower_temple",
+      "nombre": "Cofre",
+      "x": 13,
+      "y": 1397
+    },
+    {
+      "indice": 614,
+      "mapa": "stone_tower_temple",
+      "nombre": "Cofre",
+      "x": 58,
+      "y": 1439
+    },
+    {
+      "indice": 615,
+      "mapa": "stone_tower_temple",
+      "nombre": "Cofre",
+      "x": 277,
+      "y": 564
+    },
+    {
+      "indice": 616,
+      "mapa": "stone_tower_temple",
+      "nombre": "Cofre",
+      "x": 409,
+      "y": 649
+    },
+    {
+      "indice": 617,
+      "mapa": "stone_tower_temple",
+      "nombre": "Cofre",
+      "x": 540,
+      "y": 1520
+    },
+    {
+      "indice": 618,
+      "mapa": "stone_tower_temple",
+      "nombre": "Cofre",
+      "x": 470,
+      "y": 836
+    },
+    {
+      "indice": 619,
+      "mapa": "stone_tower_temple",
+      "nombre": "Cofre",
+      "x": 666,
+      "y": 436
+    },
+    {
+      "indice": 620,
+      "mapa": "stone_tower_temple",
+      "nombre": "Cofre",
+      "x": 554,
+      "y": 414
+    },
+    {
+      "indice": 621,
+      "mapa": "stone_tower_temple",
+      "nombre": "Cofre",
+      "x": 480,
+      "y": 156
+    },
+    {
+      "indice": 622,
+      "mapa": "stone_tower_temple",
+      "nombre": "Cofre",
+      "x": 483,
+      "y": 253
+    },
+    {
+      "indice": 623,
+      "mapa": "stone_tower_temple",
+      "nombre": "Cofre",
+      "x": 305,
+      "y": 253
+    },
+    {
+      "indice": 624,
+      "mapa": "stone_tower_temple",
+      "nombre": "Cofre",
+      "x": 305,
+      "y": 496
+    },
+    {
+      "indice": 625,
+      "mapa": "stone_tower_temple",
+      "nombre": "Cofre",
+      "x": 305,
+      "y": 590
+    },
+    {
+      "indice": 626,
+      "mapa": "stone_tower_temple",
+      "nombre": "Cofre",
+      "x": 1103,
+      "y": 848
+    },
+    {
+      "indice": 627,
+      "mapa": "stone_tower_temple",
+      "nombre": "Cofre",
+      "x": 1337,
+      "y": 1518
+    },
+    {
+      "indice": 628,
+      "mapa": "stone_tower_temple",
+      "nombre": "Cofre",
+      "x": 1337,
+      "y": 649
+    },
+    {
+      "indice": 629,
+      "mapa": "stone_tower_temple",
+      "nombre": "Cofre",
+      "x": 1337,
+      "y": 759
+    },
+    {
+      "indice": 630,
+      "mapa": "stone_tower_temple",
+      "nombre": "Cofre",
+      "x": 811,
+      "y": 1396
+    },
+    {
+      "indice": 631,
+      "mapa": "stone_tower_temple",
+      "nombre": "Cofre",
+      "x": 846,
+      "y": 781
+    },
+    {
+      "indice": 632,
+      "mapa": "stone_tower_temple",
+      "nombre": "Cofre",
+      "x": 1664,
+      "y": 650
+    },
+    {
+      "indice": 633,
+      "mapa": "stone_tower_temple",
+      "nombre": "Cofre",
+      "x": 1103,
+      "y": 692
+    },
+    {
+      "indice": 634,
+      "mapa": "stone_tower_temple",
+      "nombre": "Contenedor de corazón",
+      "x": 1099,
+      "y": 255
+    },
+    {
+      "indice": 635,
+      "mapa": "stone_tower_temple",
+      "nombre": "Twinmold's Remains",
+      "x": 1099,
+      "y": 255
+    },
+    {
+      "indice": 636,
+      "mapa": "stone_tower_temple",
+      "nombre": "Oath to Order",
+      "x": 1099,
+      "y": 255
+    },
+    {
+      "indice": 637,
+      "mapa": "swamp_spider_house",
+      "nombre": "Recompensa",
+      "x": 287,
+      "y": 1010
+    },
+    {
+      "indice": 638,
+      "mapa": "swamp_spider_house",
+      "nombre": "Token",
+      "x": 309,
+      "y": 970
+    },
+    {
+      "indice": 639,
+      "mapa": "swamp_spider_house",
+      "nombre": "Token",
+      "x": 314,
+      "y": 664
+    },
+    {
+      "indice": 640,
+      "mapa": "swamp_spider_house",
+      "nombre": "Token",
+      "x": 418,
+      "y": 724
+    },
+    {
+      "indice": 641,
+      "mapa": "swamp_spider_house",
+      "nombre": "Token",
+      "x": 983,
+      "y": 632
+    },
+    {
+      "indice": 642,
+      "mapa": "swamp_spider_house",
+      "nombre": "Token",
+      "x": 1060,
+      "y": 596
+    },
+    {
+      "indice": 643,
+      "mapa": "swamp_spider_house",
+      "nombre": "Token",
+      "x": 208,
+      "y": 696
+    },
+    {
+      "indice": 644,
+      "mapa": "swamp_spider_house",
+      "nombre": "Token",
+      "x": 472,
+      "y": 784
+    },
+    {
+      "indice": 645,
+      "mapa": "swamp_spider_house",
+      "nombre": "Token",
+      "x": 1173,
+      "y": 974
+    },
+    {
+      "indice": 646,
+      "mapa": "swamp_spider_house",
+      "nombre": "Token",
+      "x": 11,
+      "y": 927
+    },
+    {
+      "indice": 647,
+      "mapa": "swamp_spider_house",
+      "nombre": "Token",
+      "x": 35,
+      "y": 718
+    },
+    {
+      "indice": 648,
+      "mapa": "swamp_spider_house",
+      "nombre": "Token",
+      "x": 9,
+      "y": 811
+    },
+    {
+      "indice": 649,
+      "mapa": "swamp_spider_house",
+      "nombre": "Token",
+      "x": 812,
+      "y": 844
+    },
+    {
+      "indice": 650,
+      "mapa": "swamp_spider_house",
+      "nombre": "Token",
+      "x": 900,
+      "y": 711
+    },
+    {
+      "indice": 651,
+      "mapa": "swamp_spider_house",
+      "nombre": "Token",
+      "x": 1293,
+      "y": 753
+    },
+    {
+      "indice": 652,
+      "mapa": "swamp_spider_house",
+      "nombre": "Token",
+      "x": 1249,
+      "y": 723
+    },
+    {
+      "indice": 653,
+      "mapa": "swamp_spider_house",
+      "nombre": "Token",
+      "x": 531,
+      "y": 826
+    },
+    {
+      "indice": 654,
+      "mapa": "swamp_spider_house",
+      "nombre": "Token",
+      "x": 613,
+      "y": 632
+    },
+    {
+      "indice": 655,
+      "mapa": "swamp_spider_house",
+      "nombre": "Token",
+      "x": 613,
+      "y": 772
+    },
+    {
+      "indice": 656,
+      "mapa": "swamp_spider_house",
+      "nombre": "Token",
+      "x": 633,
+      "y": 545
+    },
+    {
+      "indice": 657,
+      "mapa": "swamp_spider_house",
+      "nombre": "Token",
+      "x": 1262,
+      "y": 479
+    },
+    {
+      "indice": 658,
+      "mapa": "swamp_spider_house",
+      "nombre": "Token",
+      "x": 274,
+      "y": 523
+    },
+    {
+      "indice": 659,
+      "mapa": "swamp_spider_house",
+      "nombre": "Token",
+      "x": 400,
+      "y": 451
+    },
+    {
+      "indice": 660,
+      "mapa": "swamp_spider_house",
+      "nombre": "Token",
+      "x": 1060,
+      "y": 415
+    },
+    {
+      "indice": 661,
+      "mapa": "swamp_spider_house",
+      "nombre": "Token",
+      "x": 1059,
+      "y": 484
+    },
+    {
+      "indice": 662,
+      "mapa": "swamp_spider_house",
+      "nombre": "Token",
+      "x": 969,
+      "y": 103
+    },
+    {
+      "indice": 663,
+      "mapa": "swamp_spider_house",
+      "nombre": "Token",
+      "x": 1109,
+      "y": 201
+    },
+    {
+      "indice": 664,
+      "mapa": "swamp_spider_house",
+      "nombre": "Token #1",
+      "x": 1059,
+      "y": 107
+    },
+    {
+      "indice": 665,
+      "mapa": "swamp_spider_house",
+      "nombre": "Token #2",
+      "x": 1059,
+      "y": 107
+    },
+    {
+      "indice": 666,
+      "mapa": "swamp_spider_house",
+      "nombre": "Token #3",
+      "x": 1059,
+      "y": 107
+    },
+    {
+      "indice": 667,
+      "mapa": "swamp_spider_house",
+      "nombre": "Token",
+      "x": 1115,
+      "y": 42
+    },
+    {
+      "indice": 668,
+      "mapa": "overworld",
+      "nombre": "Grass Cofre",
+      "x": 1065,
+      "y": 653
+    },
+    {
+      "indice": 669,
+      "mapa": "overworld",
+      "nombre": "Stump Cofre",
+      "x": 988,
+      "y": 639
+    },
+    {
+      "indice": 670,
+      "mapa": "overworld",
+      "nombre": "Cofre",
+      "x": 1025,
+      "y": 635
+    },
+    {
+      "indice": 671,
+      "mapa": "overworld",
+      "nombre": "Cofre",
+      "x": 1052,
+      "y": 548
+    },
+    {
+      "indice": 672,
+      "mapa": "overworld",
+      "nombre": "Subacuático Cofre",
+      "x": 808,
+      "y": 606
+    },
+    {
+      "indice": 673,
+      "mapa": "overworld",
+      "nombre": "Derrotar Peahat (Daytime Only)",
+      "x": 857,
+      "y": 629
+    },
+    {
+      "indice": 674,
+      "mapa": "overworld",
+      "nombre": "Dodongo Cofre",
+      "x": 879,
+      "y": 509
+    },
+    {
+      "indice": 675,
+      "mapa": "overworld",
+      "nombre": "Curar Kamaro (Medianoche - 6 AM)",
+      "x": 892,
+      "y": 497
+    },
+    {
+      "indice": 676,
+      "mapa": "overworld",
+      "nombre": "Derecha Beehive Pieza de corazón",
+      "x": 800,
+      "y": 553
+    },
+    {
+      "indice": 677,
+      "mapa": "overworld",
+      "nombre": "Lágrima Lunar",
+      "x": 1117,
+      "y": 594
+    },
+    {
+      "indice": 678,
+      "mapa": "overworld",
+      "nombre": "Compra Pieza de corazón",
+      "x": 1080,
+      "y": 590
+    },
+    {
+      "indice": 679,
+      "mapa": "overworld",
+      "nombre": "Recompensa",
+      "x": 982,
+      "y": 494
+    },
+    {
+      "indice": 680,
+      "mapa": "overworld",
+      "nombre": "Recompensa",
+      "x": 904,
+      "y": 647
+    },
+    {
+      "indice": 681,
+      "mapa": "overworld",
+      "nombre": "Recompensa",
+      "x": 1121,
+      "y": 578
+    },
+    {
+      "indice": 682,
+      "mapa": "overworld",
+      "nombre": "Recompensa",
+      "x": 866,
+      "y": 529
+    },
+    {
+      "indice": 683,
+      "mapa": "overworld",
+      "nombre": "Izquierda Vaca",
+      "x": 956,
+      "y": 655
+    },
+    {
+      "indice": 684,
+      "mapa": "overworld",
+      "nombre": "Derecha Vaca",
+      "x": 956,
+      "y": 655
+    },
+    {
+      "indice": 685,
+      "mapa": "woodfall_temple",
+      "nombre": "Cofre",
+      "x": 826,
+      "y": 1100
+    },
+    {
+      "indice": 686,
+      "mapa": "woodfall_temple",
+      "nombre": "Cofre",
+      "x": 724,
+      "y": 816
+    },
+    {
+      "indice": 687,
+      "mapa": "woodfall_temple",
+      "nombre": "Cofre",
+      "x": 965,
+      "y": 607
+    },
+    {
+      "indice": 688,
+      "mapa": "woodfall_temple",
+      "nombre": "Cofre",
+      "x": 1149,
+      "y": 734
+    },
+    {
+      "indice": 689,
+      "mapa": "woodfall_temple",
+      "nombre": "Cofre",
+      "x": 966,
+      "y": 1018
+    },
+    {
+      "indice": 690,
+      "mapa": "woodfall_temple",
+      "nombre": "Cofre",
+      "x": 966,
+      "y": 351
+    },
+    {
+      "indice": 691,
+      "mapa": "woodfall_temple",
+      "nombre": "Cofre",
+      "x": 507,
+      "y": 973
+    },
+    {
+      "indice": 692,
+      "mapa": "woodfall_temple",
+      "nombre": "Cofre",
+      "x": 69,
+      "y": 291
+    },
+    {
+      "indice": 693,
+      "mapa": "woodfall_temple",
+      "nombre": "Hada perdida",
+      "x": 701,
+      "y": 1123
+    },
+    {
+      "indice": 694,
+      "mapa": "woodfall_temple",
+      "nombre": "Hada perdida",
+      "x": 592,
+      "y": 755
+    },
+    {
+      "indice": 695,
+      "mapa": "woodfall_temple",
+      "nombre": "Hada perdida",
+      "x": 680,
+      "y": 609
+    },
+    {
+      "indice": 696,
+      "mapa": "woodfall_temple",
+      "nombre": "Hada perdida",
+      "x": 854,
+      "y": 867
+    },
+    {
+      "indice": 697,
+      "mapa": "woodfall_temple",
+      "nombre": "Hada perdida",
+      "x": 904,
+      "y": 600
+    },
+    {
+      "indice": 698,
+      "mapa": "woodfall_temple",
+      "nombre": "Hada perdida",
+      "x": 442,
+      "y": 601
+    },
+    {
+      "indice": 699,
+      "mapa": "woodfall_temple",
+      "nombre": "Hada perdida",
+      "x": 508,
+      "y": 736
+    },
+    {
+      "indice": 700,
+      "mapa": "woodfall_temple",
+      "nombre": "Hada perdida",
+      "x": 304,
+      "y": 712
+    },
+    {
+      "indice": 701,
+      "mapa": "woodfall_temple",
+      "nombre": "Hada perdida",
+      "x": 773,
+      "y": 569
+    },
+    {
+      "indice": 702,
+      "mapa": "woodfall_temple",
+      "nombre": "Hada perdida",
+      "x": 835,
+      "y": 540
+    },
+    {
+      "indice": 703,
+      "mapa": "woodfall_temple",
+      "nombre": "Hada perdida",
+      "x": 582,
+      "y": 483
+    },
+    {
+      "indice": 704,
+      "mapa": "woodfall_temple",
+      "nombre": "Hada perdida",
+      "x": 681,
+      "y": 414
+    },
+    {
+      "indice": 705,
+      "mapa": "woodfall_temple",
+      "nombre": "Hada perdida",
+      "x": 965,
+      "y": 491
+    },
+    {
+      "indice": 706,
+      "mapa": "woodfall_temple",
+      "nombre": "Contenedor de corazón",
+      "x": 722,
+      "y": 104
+    },
+    {
+      "indice": 707,
+      "mapa": "woodfall_temple",
+      "nombre": "Odolwa's Remains",
+      "x": 722,
+      "y": 104
+    },
+    {
+      "indice": 708,
+      "mapa": "woodfall_temple",
+      "nombre": "Oath to Order",
+      "x": 722,
+      "y": 104
+    },
+    {
+      "indice": 709,
+      "mapa": "zora_hall",
+      "nombre": "Tienda 1 (Izquierda)",
+      "x": 1088.37,
+      "y": 681.24
+    },
+    {
+      "indice": 710,
+      "mapa": "zora_hall",
+      "nombre": "Tienda 2 (Medio)",
+      "x": 1088.37,
+      "y": 681.24
+    },
+    {
+      "indice": 711,
+      "mapa": "zora_hall",
+      "nombre": "Tienda 3 (Derecha)",
+      "x": 1088.37,
+      "y": 681.24
+    },
+    {
+      "indice": 712,
+      "mapa": "zora_hall",
+      "nombre": "Deku Scrub Compra (as Zora)",
+      "x": 442.04,
+      "y": 114.67
+    },
+    {
+      "indice": 713,
+      "mapa": "zora_hall",
+      "nombre": "Deku Scrub Deed Intercambio (as Goron)",
+      "x": 442.04,
+      "y": 114.67
+    },
+    {
+      "indice": 714,
+      "mapa": "zora_hall",
+      "nombre": "Pieza de corazón libre",
+      "x": 442.04,
+      "y": 114.67
+    },
+    {
+      "indice": 715,
+      "mapa": "zora_hall",
+      "nombre": "Evan's Sala",
+      "x": 589.91,
+      "y": 44.89
+    },
+    {
+      "indice": 716,
+      "mapa": "zora_hall",
+      "nombre": "Pasillo Stage",
+      "x": 668,
+      "y": 356
+    },
+    {
+      "indice": 717,
+      "mapa": "zora_hall",
+      "nombre": "Buena fotografía of Lulu",
+      "x": 691.27,
+      "y": 643.03
+    },
+    {
+      "indice": 718,
+      "mapa": "zora_hall",
+      "nombre": "Mala fotografía of Lulu",
+      "x": 691.27,
+      "y": 643.03
+    }
+  ],
+  "pendientes_sin_posicion": [
+    {
+      "nombre": "Compra del mapa de Ciudad Reloj",
+      "motivo": "Sin coordenadas en el pack"
+    },
+    {
+      "nombre": "Clock Ciudad Mapa Compra",
+      "motivo": "Sin coordenadas en el pack"
+    },
+    {
+      "nombre": "Compra del mapa de Cabeza Nevada",
+      "motivo": "Sin coordenadas en el pack"
+    },
+    {
+      "nombre": "Snowhead Mapa Compra",
+      "motivo": "Sin coordenadas en el pack"
+    },
+    {
+      "nombre": "Compra del mapa del Rancho Romani",
+      "motivo": "Sin coordenadas en el pack"
+    },
+    {
+      "nombre": "Romani Ranch Mapa Compra",
+      "motivo": "Sin coordenadas en el pack"
+    },
+    {
+      "nombre": "Compra del mapa de la Gran Bahía",
+      "motivo": "Sin coordenadas en el pack"
+    },
+    {
+      "nombre": "Great Bay Mapa Compra",
+      "motivo": "Sin coordenadas en el pack"
+    },
+    {
+      "nombre": "Compra del mapa de la Torre de Piedra",
+      "motivo": "Sin coordenadas en el pack"
+    },
+    {
+      "nombre": "Stone Tower Mapa Compra",
+      "motivo": "Sin coordenadas en el pack"
+    }
+  ]
+}

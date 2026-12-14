@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0d0b1a">
+  <meta name="description" content="Mapa interactivo y guía de misiones de The Legend of Zelda: Majora's Mask">
+  <title>The land where the moon fall · Mapa y guía de Termina</title>
+  <link rel="icon" href="./Majoras-Mask-AP-PopTracker-Pack-cube/images/items/moon_tear.png">
+  <link rel="stylesheet" href="./estilos.css?v=3.18">
+  <!-- El mapa de Termina (la imagen más pesada) empieza a descargarse en paralelo a los scripts. -->
+  <link rel="preload" as="image" href="./Majoras-Mask-AP-PopTracker-Pack-cube/images/maps/termina_nerrel.png" fetchpriority="high">
+  <script src="./js/datos/lugares.js?v=3.17" defer></script>
+  <script src="./js/datos/mazmorras.js?v=3.17" defer></script>
+  <script src="./js/datos/elementos.js?v=3.17" defer></script>
+  <script src="./mm/pack_locations.js?v=3.17" defer></script>
+  <script src="./js/motor.js?v=3.17" defer></script>
+  <script src="./js/visor.js?v=3.17" defer></script>
+  <script src="./js/app.js?v=3.17" defer></script>
+</head>
+<body>
+  <a class="saltar" href="#panel">Saltar al panel de la guía</a>
+
+  <header class="barra">
+    <div class="marca">
+      <img class="marca__luna" src="./Majoras-Mask-AP-PopTracker-Pack-cube/images/items/moon_tear.png" alt="" width="34" height="34">
+      <div class="marca__texto">
+        <strong>The land where the moon fall</strong>
+        <span>Termina · mapa y guía de misiones</span>
+      </div>
+    </div>
+
+    <div class="buscador" id="buscador" role="search">
+      <svg class="buscador__lupa" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+      <input id="busqueda" type="search" autocomplete="off" spellcheck="false"
+        placeholder="Busca una máscara, canción, pieza de corazón, lugar…" aria-label="Buscar en Termina"
+        role="combobox" aria-expanded="false" aria-controls="sugerencias" aria-autocomplete="list">
+      <kbd class="buscador__atajo" aria-hidden="true">/</kbd>
+      <div class="sugerencias" id="sugerencias" role="listbox" hidden></div>
+    </div>
+
+    <div class="barra__acciones">
+      <button class="boton-barra" id="abrir-progreso" type="button" title="Progreso de la partida">
+        <span class="anillo" id="anillo-progreso" style="--p:0"><span id="porcentaje-progreso">0%</span></span>
+        <span class="boton-barra__texto">Progreso</span>
+      </button>
+      <button class="boton-barra" id="abrir-ciclo" type="button" title="Qué hacer a cada hora de los 3 días">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+        <span class="boton-barra__texto">3 días</span>
+      </button>
+      <button class="boton-barra" id="abrir-mapas" type="button" title="Mapas de mazmorras y planos" aria-haspopup="true" aria-expanded="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3z"/><path d="M9 3v15M15 6v15"/></svg>
+        <span class="boton-barra__texto">Mapas</span>
+      </button>
+      <button class="boton-barra boton-barra--icono" id="abrir-ajustes" type="button" title="Configuración" aria-label="Configuración">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>
+      </button>
+      <div class="menu-mapas" id="menu-mapas" role="menu" hidden></div>
+    </div>
+
+    <nav class="categorias" id="categorias" aria-label="Filtrar por categoría"></nav>
+  </header>
+
+  <main class="escenario">
+    <section class="mapa" id="mapa" aria-label="Mapa interactivo de Termina">
+      <div class="visor" id="visor-principal" tabindex="0" aria-label="Mapa de Termina. Arrastra para desplazar, rueda para hacer zoom.">
+        <div class="camara">
+          <img class="camara__imagen" alt="Mapa ilustrado de Termina" draggable="false" decoding="async" fetchpriority="high">
+          <svg class="capa-ruta" aria-hidden="true"></svg>
+          <div class="capa-regiones" aria-hidden="true"></div>
+          <div class="capa-marcadores"></div>
+        </div>
+      </div>
+
+      <div class="mapa__herramientas">
+        <div class="segmento" id="filtro-estado" role="radiogroup" aria-label="Filtrar por estado">
+          <button type="button" role="radio" data-estado="todo" aria-checked="true">Todo</button>
+          <button type="button" role="radio" data-estado="pendiente" aria-checked="false">Pendiente</button>
+          <button type="button" role="radio" data-estado="proceso" aria-checked="false">En proceso</button>
+          <button type="button" role="radio" data-estado="conseguido" aria-checked="false">Conseguido</button>
+        </div>
+        <button class="chip-herramienta" id="alternar-marcadores" type="button" aria-pressed="true">Marcadores</button>
+      </div>
+
+      <div class="zoom" role="group" aria-label="Controles del mapa">
+        <button type="button" id="zoom-mas" aria-label="Acercar">+</button>
+        <button type="button" id="zoom-menos" aria-label="Alejar">−</button>
+        <button type="button" id="zoom-encajar" aria-label="Ver todo Termina" title="Ver todo">⤢</button>
+      </div>
+
+      <div class="hud-ruta" id="hud-ruta" hidden>
+        <button type="button" class="hud-ruta__nav" id="hud-anterior" aria-label="Paso anterior">‹</button>
+        <div class="hud-ruta__cuerpo">
+          <span class="hud-ruta__num" id="hud-num"></span>
+          <span class="hud-ruta__texto" id="hud-texto"></span>
+        </div>
+        <button type="button" class="hud-ruta__nav" id="hud-siguiente" aria-label="Paso siguiente">›</button>
+        <button type="button" class="hud-ruta__cerrar" id="hud-cerrar" aria-label="Dejar de seguir esta ruta" title="Dejar de seguir esta ruta">×</button>
+      </div>
+
+      <div class="leyenda" id="leyenda" aria-hidden="true">
+        <span><i class="punto punto--pendiente"></i>Pendiente</span>
+        <span><i class="punto punto--proceso"></i>En proceso</span>
+        <span><i class="punto punto--conseguido"></i>Conseguido</span>
+        <span><i class="punto punto--ruta"></i>Ruta</span>
+        <span><i class="punto punto--destino"></i>Siguiente destino</span>
+        <span><i class="punto punto--pend"></i>Posición sin verificar</span>
+      </div>
+
+      <!-- Visor de planos de detalle (Ciudad Reloj, mazmorras...) sin abandonar el mapa general -->
+      <section class="detalle-mapa" id="detalle-mapa" hidden aria-label="Plano de detalle">
+        <header class="detalle-mapa__cabecera">
+          <nav class="migas" aria-label="Ruta de navegación">
+            <button type="button" id="detalle-volver">Termina</button>
+            <span aria-hidden="true">›</span>
+            <strong id="detalle-titulo"></strong>
+          </nav>
+          <div class="detalle-mapa__acciones">
+            <button type="button" class="chip-herramienta" id="detalle-checks" aria-pressed="true" title="Mostrar u ocultar cofres, hadas y puntos del plano">Puntos</button>
+            <button type="button" class="detalle-mapa__cerrar" id="detalle-cerrar" aria-label="Cerrar plano">×</button>
+          </div>
+        </header>
+        <div class="visor visor--detalle" id="visor-detalle" tabindex="0" aria-label="Plano de detalle">
+          <div class="camara">
+            <img class="camara__imagen" alt="" draggable="false" decoding="async">
+            <svg class="capa-ruta" aria-hidden="true"></svg>
+            <div class="capa-regiones" aria-hidden="true"></div>
+            <div class="capa-marcadores"></div>
+          </div>
+        </div>
+        <div class="zoom zoom--detalle" role="group" aria-label="Controles del plano">
+          <button type="button" id="detalle-mas" aria-label="Acercar">+</button>
+          <button type="button" id="detalle-menos" aria-label="Alejar">−</button>
+          <button type="button" id="detalle-encajar" aria-label="Ver todo el plano">⤢</button>
+        </div>
+      </section>
+    </section>
+
+    <aside class="panel" id="panel" aria-label="Panel de información" tabindex="-1">
+      <button class="panel__asa" id="panel-asa" type="button" aria-label="Expandir o contraer el panel" aria-expanded="true"><span></span></button>
+      <div class="pestanas" role="tablist" aria-label="Secciones del panel">
+        <button type="button" class="pestanas__atras" id="panel-atras" aria-label="Volver" title="Volver" disabled>‹</button>
+        <button role="tab" type="button" data-vista="guia" aria-selected="true" id="tab-guia">Guía</button>
+        <button role="tab" type="button" data-vista="lugar" aria-selected="false" id="tab-lugar">Lugar</button>
+        <button role="tab" type="button" data-vista="progreso" aria-selected="false" id="tab-progreso">Progreso</button>
+        <button role="tab" type="button" data-vista="ciclo" aria-selected="false" id="tab-ciclo">3 días</button>
+      </div>
+      <div class="panel__cuerpo" id="panel-cuerpo">
+        <section class="vista" id="vista-guia" role="tabpanel" aria-labelledby="tab-guia"></section>
+        <section class="vista" id="vista-lugar" role="tabpanel" aria-labelledby="tab-lugar" hidden></section>
+        <section class="vista" id="vista-progreso" role="tabpanel" aria-labelledby="tab-progreso" hidden></section>
+        <section class="vista" id="vista-ciclo" role="tabpanel" aria-labelledby="tab-ciclo" hidden></section>
+      </div>
+    </aside>
+  </main>
+
+  <dialog class="dialogo" id="dialogo-ajustes" aria-labelledby="titulo-ajustes">
+    <form method="dialog" class="dialogo__cerrar-form"><button class="dialogo__cerrar" aria-label="Cerrar">×</button></form>
+    <h2 id="titulo-ajustes">Configuración</h2>
+    <section class="ajustes-grupo">
+      <h3>Mapa</h3>
+      <label class="interruptor"><input type="checkbox" id="ajuste-regiones" checked><span>Mostrar nombres de regiones</span></label>
+      <label class="interruptor"><input type="checkbox" id="ajuste-etiquetas"><span>Mostrar siempre los nombres de los marcadores</span></label>
+      <label class="interruptor"><input type="checkbox" id="ajuste-edicion"><span>Modo ajuste de puntos (arrastra los marcadores para corregir su posición)</span></label>
+      <div class="ajustes-fila">
+        <button type="button" class="boton boton--secundario" id="exportar-coords">Exportar coordenadas</button>
+        <button type="button" class="boton boton--secundario" id="borrar-coords">Restablecer coordenadas</button>
+      </div>
+    </section>
+    <section class="ajustes-grupo">
+      <h3>Progreso</h3>
+      <p class="ajustes-nota">El progreso se guarda en este navegador (localStorage). Puedes llevarlo a otro dispositivo exportándolo.</p>
+      <div class="ajustes-fila">
+        <button type="button" class="boton boton--secundario" id="exportar-progreso">Exportar progreso</button>
+        <button type="button" class="boton boton--secundario" id="importar-progreso">Importar progreso</button>
+        <input type="file" id="archivo-progreso" accept=".json,application/json" hidden>
+      </div>
+      <div class="ajustes-fila">
+        <button type="button" class="boton boton--secundario" id="nuevo-ciclo">Nuevo ciclo (Canción del tiempo)</button>
+        <button type="button" class="boton boton--peligro" id="reiniciar-progreso">Borrar todo el progreso</button>
+      </div>
+      <p class="ajustes-nota">«Nuevo ciclo» borra los pasos de misiones y objetos de intercambio, igual que en el juego. Máscaras, canciones y mejoras se conservan.</p>
+    </section>
+    <section class="ajustes-grupo">
+      <h3>Datos</h3>
+      <p class="ajustes-nota" id="resumen-datos"></p>
+      <p class="ajustes-nota">Los datos marcados como «pendiente de verificación» pueden diferir en tu versión del juego.</p>
+    </section>
+  </dialog>
+
+  <div class="aviso-flotante" id="aviso-flotante" role="status" aria-live="polite"></div>
+</body>
+</html>

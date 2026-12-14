@@ -1,0 +1,38 @@
+{{stub}}
+{{Header Nav|game=The Legend of Zelda: Majora&#39;s Mask}}
+
+== Termina Field ==
+
+{| {{prettytable}}
+! width="20%" | Enemy 
+! Description
+|-
+|Green {{zw|Chuchu}}
+| Immune to concussive attacks.  Drops magic when killed. Respawns after a few moments.
+|-
+|Red Chuchu
+| Immune to concussive attacks.  Drops a heart when killed. Respawns after a few moments.
+|-
+|{{zw|Real Bombchu}}
+| When it sees you, it will light it's bomb and charge.  Use the shield to block the attack, or use a bow.  Explodes when killed, deflected, or when its fuse runs out
+|-
+| {{zw|Dodongo}}
+| Breathes fire.  Can be killed by side-stepping it's fire, circling around it, and chopping its tail. You can also drop bombs in front of it.  
+|-
+| {{zw|Leever}}
+| Pops out of sand, and quickly charges in your direction. 
+|-
+| {{zw|Deku Baba}}
+| Source of Deku Nuts and Deku sticks. Attack when it extends itself. 
+|-
+| {{zw|Takkuri}}
+| Flies around to the south-west of Clock Town, and can steal a bottle or your sword. Takes lots of hits to kill, but drops 200 Rupees on defeat.
+|-
+| {{zw|Blue Bubble}}
+| Floats around.  When it hits you, you cannot draw your sword for some time; block with the shield to prevent this. 
+|-
+| {{zw|Eeno}}
+| Snowy creature, vulnerable to fire attacks. 
+|}
+
+{{Footer Nav|game=The Legend of Zelda: Majora&#39;s Mask|prevpage=Bosses|nextpage=Maps}}

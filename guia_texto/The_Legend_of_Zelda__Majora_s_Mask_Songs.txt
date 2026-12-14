@@ -1,0 +1,95 @@
+{{Header Nav|game=The Legend of Zelda: Majora's Mask}}
+This is a list of songs from the Legend of Zelda: Majora's Mask.
+
+{| {{prettytable}}
+! width=1px | Song name||N64||GameCube||Classic||3DS||Switch
+|-
+!Song of Time
+|{{N64|Right|C}} {{N64|A}} {{N64|Down|C}} {{N64|Right|C}} {{N64|A}} {{N64|Down|C}}
+|{{gc|right|cstick}} {{gc|a}} {{gc|down|cstick}} {{gc|right|cstick}} {{gc|a}} {{gc|down|cstick}}
+|{{wii-cc|right|rstick}} {{wii-cc|a}} {{wii-cc|down|rstick}} {{wii-cc|right|rstick}} {{wii-cc|a}} {{wii-cc|down|rstick}}
+|{{3ds|Y}} {{3ds|L}} {{3ds|R}} {{3ds|Y}} {{3ds|L}} {{3ds|R}}
+|{{Switch|right|rstick}} {{Switch|a}} {{Switch|down|rstick}} {{Switch|right|rstick}} {{Switch|a}} {{Switch|down|rstick}}
+|-
+!Song of Inverted Time
+|{{N64|Down|C}} {{N64|A}} {{N64|Right|C}} {{N64|Down|C}} {{N64|A}} {{N64|Right|C}}
+|{{gc|down|cstick}} {{gc|a}} {{gc|right|cstick}} {{gc|down|cstick}} {{gc|a}} {{gc|right|cstick}}
+|{{wii-cc|down|rstick}} {{wii-cc|a}} {{wii-cc|right|rstick}} {{wii-cc|down|rstick}} {{wii-cc|a}} {{wii-cc|right|rstick}}
+|{{3ds|R}} {{3ds|L}} {{3ds|Y}} {{3ds|R}} {{3ds|L}} {{3ds|Y}}
+|{{Switch|down|rstick}} {{Switch|a}} {{Switch|right|rstick}} {{Switch|down|rstick}} {{Switch|a}} {{Switch|right|rstick}}
+|-
+!Song of Double Time
+|{{N64|Right|C}} {{N64|Right|C}} {{N64|A}} {{N64|A}} {{N64|Down|C}} {{N64|Down|C}}
+|{{gc|right|cstick}} {{gc|right|cstick}} {{gc|a}} {{gc|a}} {{gc|down|cstick}} {{gc|down|cstick}}
+|{{wii-cc|right|rstick}} {{wii-cc|right|rstick}} {{wii-cc|a}} {{wii-cc|a}} {{wii-cc|down|rstick}} {{wii-cc|down|rstick}}
+|{{3ds|Y}} {{3ds|Y}} {{3ds|L}} {{3ds|L}} {{3ds|R}} {{3ds|R}}
+|{{Switch|right|rstick}} {{Switch|right|rstick}} {{Switch|a}} {{Switch|a}} {{Switch|down|rstick}} {{Switch|down|rstick}}
+|-
+!Song of Healing
+|{{N64|Left|C}} {{N64|Right|C}} {{N64|Down|C}} {{N64|Left|C}} {{N64|Right|C}} {{N64|Down|C}}
+|{{gc|left|cstick}} {{gc|right|cstick}} {{gc|down|cstick}} {{gc|left|cstick}} {{gc|right|cstick}} {{gc|down|cstick}}
+|{{wii-cc|left|rstick}} {{wii-cc|right|rstick}} {{wii-cc|down|rstick}} {{wii-cc|left|rstick}} {{wii-cc|right|rstick}} {{wii-cc|down|rstick}}
+|{{3ds|X}} {{3ds|Y}} {{3ds|R}} {{3ds|X}} {{3ds|Y}} {{3ds|R}}
+|{{Switch|left|rstick}} {{Switch|right|rstick}} {{Switch|down|rstick}} {{Switch|left|rstick}} {{Switch|right|rstick}} {{Switch|down|rstick}}
+|-
+!Epona's Song
+|{{N64|Up|C}} {{N64|Left|C}} {{N64|Right|C}} {{N64|Up|C}} {{N64|Left|C}} {{N64|Right|C}}
+|{{gc|up|cstick}} {{gc|left|cstick}} {{gc|right|cstick}} {{gc|up|cstick}} {{gc|left|cstick}} {{gc|right|cstick}}
+|{{wii-cc|up|rstick}} {{wii-cc|left|rstick}} {{wii-cc|right|rstick}} {{wii-cc|up|rstick}} {{wii-cc|left|rstick}} {{wii-cc|right|rstick}}
+|{{3ds|A}} {{3ds|X}} {{3ds|Y}} {{3ds|A}} {{3ds|X}} {{3ds|Y}}
+|{{Switch|up|rstick}} {{Switch|left|rstick}} {{Switch|right|rstick}} {{Switch|up|rstick}} {{Switch|left|rstick}} {{Switch|right|rstick}}
+|-
+!Song of Soaring
+|{{N64|Down|C}} {{N64|Left|C}} {{N64|Up|C}} {{N64|Down|C}} {{N64|Left|C}} {{N64|Up|C}}
+|{{gc|down|cstick}} {{gc|left|cstick}} {{gc|up|cstick}} {{gc|down|cstick}} {{gc|left|cstick}} {{gc|up|cstick}}
+|{{wii-cc|down|rstick}} {{wii-cc|left|rstick}} {{wii-cc|up|rstick}} {{wii-cc|down|rstick}} {{wii-cc|left|rstick}} {{wii-cc|up|rstick}}
+|{{3ds|R}} {{3ds|X}} {{3ds|A}} {{3ds|R}} {{3ds|X}} {{3ds|A}}
+|{{Switch|down|rstick}} {{Switch|left|rstick}} {{Switch|up|rstick}} {{Switch|down|rstick}} {{Switch|left|rstick}} {{Switch|up|rstick}}
+|-
+!Song of Storms
+|{{N64|A}} {{N64|Down|C}} {{N64|Up|C}} {{N64|A}} {{N64|Down|C}} {{N64|Up|C}}
+|{{gc|a}} {{gc|down|cstick}} {{gc|up|cstick}} {{gc|a}} {{gc|down|cstick}} {{gc|up|cstick}}
+|{{wii-cc|a}} {{wii-cc|down|rstick}} {{wii-cc|up|rstick}} {{wii-cc|a}} {{wii-cc|down|rstick}} {{wii-cc|up|rstick}}
+|{{3ds|L}} {{3ds|R}} {{3ds|A}} {{3ds|L}} {{3ds|R}} {{3ds|A}}
+|{{Switch|a}} {{Switch|down|rstick}} {{Switch|up|rstick}} {{Switch|a}} {{Switch|down|rstick}} {{Switch|up|rstick}}
+|-
+!Sonata of Awakening
+|{{N64|Up|C}} {{N64|Left|C}} {{N64|Up|C}} {{N64|Left|C}} {{N64|A}} {{N64|Right|C}} {{N64|A}}
+|{{gc|up|cstick}} {{gc|left|cstick}} {{gc|up|cstick}} {{gc|left|cstick}} {{gc|a}} {{gc|right|cstick}} {{gc|a}}
+|{{wii-cc|up|rstick}} {{wii-cc|left|rstick}} {{wii-cc|up|rstick}} {{wii-cc|left|rstick}} {{wii-cc|a}} {{wii-cc|x}} {{wii-cc|a}}
+|{{3ds|A}} {{3ds|X}} {{3ds|A}} {{3ds|X}} {{3ds|L}} {{3ds|Y}} {{3ds|L}}
+|{{Switch|up|rstick}} {{Switch|left|rstick}} {{Switch|up|rstick}} {{Switch|left|rstick}} {{Switch|a}} {{Switch|x}} {{Switch|a}}
+|-
+!Goron Lullaby
+|{{N64|A}} {{N64|Right|C}} {{N64|Left|C}} {{N64|A}} {{N64|Right|C}} {{N64|Left|C}} {{N64|Right|C}} {{N64|A}}
+|{{gc|a}} {{gc|right|cstick}} {{gc|left|cstick}} {{gc|a}} {{gc|right|cstick}} {{gc|left|cstick}} {{gc|right|cstick}} {{gc|a}}
+|{{wii-cc|a}} {{wii-cc|right|rstick}} {{wii-cc|left|rstick}} {{wii-cc|a}} {{wii-cc|right|rstick}} {{wii-cc|left|rstick}} {{wii-cc|right|rstick}} {{wii-cc|a}}
+|{{3ds|L}} {{3ds|Y}} {{3ds|X}} {{3ds|L}} {{3ds|Y}} {{3ds|X}} {{3ds|Y}} {{3ds|L}}
+|{{Switch|a}} {{Switch|right|rstick}} {{Switch|left|rstick}} {{Switch|a}} {{Switch|right|rstick}} {{Switch|left|rstick}} {{Switch|right|rstick}} {{Switch|a}}
+|-
+!New Wave Bossa Nova
+|{{N64|Left|C}} {{N64|Up|C}} {{N64|Left|C}} {{N64|Right|C}} {{N64|Down|C}} {{N64|Left|C}} {{N64|Right|C}}
+|{{gc|left|cstick}} {{gc|up|cstick}} {{gc|left|cstick}} {{gc|right|cstick}} {{gc|down|cstick}} {{gc|left|cstick}} {{gc|right|cstick}}
+|{{wii-cc|left|rstick}} {{wii-cc|up|rstick}} {{wii-cc|left|rstick}} {{wii-cc|right|rstick}} {{wii-cc|down|rstick}} {{wii-cc|left|rstick}} {{wii-cc|right|rstick}}
+|{{3ds|X}} {{3ds|A}} {{3ds|X}} {{3ds|Y}} {{3ds|R}} {{3ds|X}} {{3ds|Y}}
+|{{Switch|left|rstick}} {{Switch|up|rstick}} {{Switch|left|rstick}} {{Switch|right|rstick}} {{Switch|down|rstick}} {{Switch|left|rstick}} {{Switch|right|rstick}}
+|-
+!Elegy of Emptiness
+|{{N64|Right|C}} {{N64|Left|C}} {{N64|Right|C}} {{N64|Down|C}} {{N64|Right|C}} {{N64|Up|C}} {{N64|Left|C}}
+|{{gc|right|cstick}} {{gc|left|cstick}} {{gc|right|cstick}} {{gc|down|cstick}} {{gc|right|cstick}} {{gc|up|cstick}} {{gc|left|cstick}}
+|{{wii-cc|right|rstick}} {{wii-cc|left|rstick}} {{wii-cc|right|rstick}} {{wii-cc|down|rstick}} {{wii-cc|right|rstick}} {{wii-cc|up|rstick}} {{wii-cc|left|rstick}}
+|{{3ds|Y}} {{3ds|X}} {{3ds|Y}} {{3ds|R}} {{3ds|Y}} {{3ds|A}} {{3ds|X}}
+|{{Switch|right|rstick}} {{Switch|left|rstick}} {{Switch|right|rstick}} {{Switch|down|rstick}} {{Switch|right|rstick}} {{Switch|up|rstick}} {{Switch|left|rstick}}
+|-
+!Oath to Order
+|{{N64|Right|C}} {{N64|Down|C}} {{N64|A}} {{N64|Down|C}} {{N64|Right|C}} {{N64|Up|C}}
+|{{gc|right|cstick}} {{gc|down|cstick}} {{gc|a}} {{gc|down|cstick}} {{gc|right|cstick}} {{gc|up|cstick}}
+|{{wii-cc|right|rstick}} {{wii-cc|down|rstick}} {{wii-cc|a}} {{wii-cc|down|rstick}} {{wii-cc|right|rstick}} {{wii-cc|up|rstick}}
+|{{3ds|Y}} {{3ds|R}} {{3ds|L}} {{3ds|R}} {{3ds|Y}} {{3ds|A}}
+|{{Switch|right|rstick}} {{Switch|down|rstick}} {{Switch|a}} {{Switch|down|rstick}} {{Switch|right|rstick}} {{Switch|up|rstick}}
+|-
+!Scarecrow's Song
+|colspan="5"|You make it up; find a scarecrow and you can make your own song!
+|}
+
+{{Footer Nav|game=The Legend of Zelda: Majora's Mask|prevpage=Items and Equipment|nextpage=Masks}}

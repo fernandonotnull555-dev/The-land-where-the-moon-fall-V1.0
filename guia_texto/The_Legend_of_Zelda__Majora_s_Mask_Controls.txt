@@ -1,0 +1,133 @@
+{{Header Nav|game=The Legend of Zelda: Majora's Mask}}
+
+These are the controls for ''The Legend of Zelda: Majora's Mask''. When played on the Wii U via the [[Virtual Console (Wii U)|Virtual Console]] or on the Nintendo Switch via [[Nintendo Classics]], you can remap the controls in the System Settings unless you are using a horizontal Joy-Con. The Nintendo Switch controls listed here reflect the GameCube-layout.
+
+==General==
+{| {{controlstable}}
+! rowspan=2|Nintendo 64 
+! rowspan=2|Nintendo GameCube 
+! rowspan=2|Virtual Console (Wii)
+! rowspan=2|Nintendo 3DS 
+! rowspan=2|Virtual Console (Wii U)
+! colspan=2|Nintendo Classics (Nintendo Switch)
+! rowspan=2 style="width:30%" | Action
+|-
+! Standard controller
+! Joy-Con sideways
+|-
+| {{n64|Neutral|Control}} || {{gc|neutral|control}} || {{wii-cc|neutral|lstick}} || {{3ds|Neutral|Cpad}} || {{wiiu|neutral|lstick}} ||{{switch|Neutral|Lstick}} || {{switch|Neutral|Control}}
+|{{desc}}Move<br><nowiki>*</nowiki>You will automatically jump if you run off the edge of a height or gap.
+|-
+|{{n64|A}}||{{gc|a}} ||{{wii-cc|a}} ||{{3ds|A}} || {{wiiu|a}} ||{{switch|A}} || {{switch|Right}}
+| {{desc}}Action Icon
+|-
+| {{n64|B}} || {{gc|B}} || {{wii-cc|B}} || {{3ds|B}} || {{wiiu|b}} || {{switch|B}} || {{switch|Bottom}}
+| {{desc}} Swing sword
+|-
+| {{n64|Left|C}}{{n64|Down|C}}{{n64|Right|C}} || {{gc|Left|Cstick}}{{gc|Down|Cstick}}{{gc|Right|Cstick}} / {{gc|Y}}{{gc|Z}}{{gc|X}} || {{wii-cc|Left|Rstick}}{{wii-cc|Down|Rstick}}{{Wii-cc|Right|Rstick}} / {{wii-cc|Y}}{{wii-cc|Zl}}/{{wii-cc|Zr}}{{wii-cc|X}} || {{3ds|X}}{{3ds|Y}} / Touch the item subscreen || {{wiiu|Left|Rstick}}{{wiiu|Down|Rstick}}{{wiiu|Right|Rstick}} / {{wiiu|Y}}{{wiiu|R}}{{wiiu|X}} || {{switch|Left|Rstick}}{{switch|Down|Rstick}}{{switch|Right|Rstick}} / {{switch|Y}}{{switch|R}}{{switch|X}} || {{switch|Minus}}/{{switch|Plus}}{{Plus}}{{switch|Left}}{{switch|Bottom}}{{switch|Right}}
+| {{desc}}Use Items / Put on mask
+|-
+| rowspan="2" | {{n64|Up|C}}|| rowspan="2" | {{gc|Up|Cstick}}|| rowspan="2" | {{wii-cc|Up|Rstick}}||Tap the View/Pictograph Box Icon 
+| rowspan="2" |{{wiiu|Up|Rstick}}|| rowspan="2" | {{switch|Up|Rstick}}|| rowspan="2" | {{switch|Minus}}/{{switch|Plus}}{{Plus}}{{switch|Top}}
+| {{desc}}Change perspective
+|-
+|{{3ds|Right|Dpad}}||{{desc}}Talk to Tatl
+|-
+|{{n64|Neutral|Control}}
+|{{gc|neutral|control}}
+|{{wii-cc|neutral|lstick}}
+|{{3ds|Neutral|Cpad}} or {{3ds|gyro}} / {{3ds|Neutral|CpadPro}}
+| {{wiiu|neutral|lstick}}
+| {{switch|Neutral|Lstick}}
+| {{switch|Neutral|Control}}||{{desc}}Look around
+|-
+| {{n64|Z}}|| {{gc|L}}|| {{wii-cc|L}}|| {{3ds|L}}|| {{wiiu|ZL}}|| {{switch|ZL}}||{{switch|SL}}
+| {{desc}}Targeting / Face forward<br><nowiki>*</nowiki>Link will keep an enemy in his sights while targeting.
+|-
+| {{n64|R}}|| {{gc|R}}|| {{wii-cc|R}}|| {{3ds|R}}|| {{wiiu|ZR}}|| {{switch|ZR}}||{{switch|SR}}
+| {{desc}} Raise shield
+|-
+|{{n64|Neutral|Control}}
+|{{gc|neutral|control}}
+|{{wii-cc|neutral|lstick}}
+|{{3ds|Neutral|Cpad}}
+| {{wiiu|neutral|lstick}}
+|{{switch|Neutral|Lstick}}
+|{{switch|Neutral|Control}}||{{desc}}Change shield orientation
+|-
+| {{n64|L}}|| {{gc|Neutral|Dpad}}|| {{wii-cc|Neutral|Dpad}}|| {{n/a}}|| {{wiiu|L}}|| {{switch|neutral|Dpad}}||{{switch|Minus}}/{{switch|Plus}}{{Plus}}{{switch|press|Control}}
+| {{desc}} Show or hide the map
+|-
+| {{n64|Start}}|| {{gc|Start}}|| {{wii-cc|Plus}}|| {{ds|Stylus}}|| {{wiiu|Plus}}|| {{switch|Plus}}||{{switch|Minus}}/{{switch|Plus}}{{Plus}}{{switch|L}}/{{switch|R}}
+| {{desc}} Access subscreens
+|-
+|{{n64|B}}
+|{{gc|B}}
+|{{wii-cc|B}}
+|{{3ds|Start}}
+|{{wiiu|b}}
+|{{switch|B}}
+|{{switch|Bottom}}
+| {{desc}} Save
+|}
+
+=== Advanced controls ===
+Horizontal Attack - '''Sword''' / '''Target''' + '''Move (Left/Right)''' + '''Sword'''
+
+Vertical Attack - '''Move''' + '''Sword''' / '''Target''' + '''Sword'''
+
+Thrust Attack - '''Target''' + '''Move (Up)''' + '''Sword'''
+
+Spin Attack - Hold & release '''Sword''' / Rotate '''Move''' in a circle + '''Sword'''
+
+Roll - '''Move''' + '''Action'''
+
+Jump Attack - '''Target''' + '''Action'''
+
+Side Hop - '''Target''' + '''Move (Left/Right)''' + '''Action'''
+
+Backflip - '''Target''' + '''Move (Down)''' + '''Action'''
+
+Converse with someone far away - Target and press '''Action'''
+
+== Ocarina ==
+{| {{controlstable}}
+! rowspan=2|Nintendo 64
+! rowspan=2|Nintendo GameCube
+! rowspan=2|Virtual Console (Wii)
+! rowspan=2|Nintendo 3DS
+! rowspan=2|Virtual Console (Wii U)
+! colspan=2|Nintendo Classics (Nintendo Switch)
+! rowspan=2 style="width:30%" | Action
+|-
+! Standard controller
+! Joy-Con sideways
+|-
+| {{n64|UpDown|Control}}|| {{gc|UpDown|Control}}|| {{wii-cc|UpDown|Lstick}}|| {{3ds|UpDown|Cpad}}|| {{wiiu|UpDown|Lstick}}|| {{switch|UpDown|Lstick}}||{{switch|UpDown|Control}}
+| {{Desc}} Change pitch by whole step
+|-
+| {{n64|LeftRight|Control}}|| {{gc|LeftRight|Control}}|| {{wii-cc|LeftRight|Lstick}}|| {{3ds|LeftRight|Cpad}}|| {{wiiu|LeftRight|Lstick}}|| {{switch|LeftRight|Lstick}}||{{switch|LeftRight|Control}}
+| {{Desc}} Change vibrato/tremolo
+|-
+| {{n64|A}} || {{gc|A}} || {{wii-cc|A}} || {{3ds|L}} || {{wiiu|A}} || {{switch|A}} || {{switch|Right}}
+| {{Desc}} D
+|-
+| {{n64|Down|C}} || {{gc|Down|Cstick}} / {{gc|Z}} || {{wii-cc|Down|Rstick}} / {{wii-cc|zl}}/{{wii-cc|zr}} || {{3ds|R}} || {{wiiu|Down|Rstick}} / {{wiiu|R}} || {{switch|Down|Rstick}} / {{switch|R}} || {{switch|Minus}}/{{switch|Plus}}{{Plus}}{{switch|Bottom}}
+| {{Desc}} F
+|-
+| {{n64|Right|C}} || {{gc|Right|Cstick}} / {{gc|X}} || {{wii-cc|Right|Rstick}} / {{wii-cc|x}} || {{3ds|Y}} || {{wiiu|Right|Rstick}} / {{wiiu|X}} || {{switch|Right|Rstick}} / {{switch|X}} || {{switch|Minus}}/{{switch|Plus}}{{Plus}}{{switch|Right}}
+| {{Desc}} A
+|-
+| {{n64|Left|C}} || {{gc|Left|Cstick}} / {{gc|Y}} || {{wii-cc|Left|Rstick}} / {{wii-cc|y}} || {{3ds|X}} || {{wiiu|Left|Rstick}} / {{wiiu|Y}} || {{switch|Left|Rstick}} / {{switch|Y}} ||{{switch|Minus}}/{{switch|Plus}}{{Plus}}{{switch|Left}}
+| {{Desc}} B
+|-
+| {{n64|Up|C}} || {{gc|Up|Cstick}} || {{wii-cc|Up|Rstick}} || {{3ds|A}} || {{wiiu|Up|Rstick}} || {{switch|Up|Rstick}} || {{switch|Minus}}/{{switch|Plus}}{{Plus}}{{switch|Top}} || {{Desc}} High D
+|-
+| {{n64|Z}} || {{gc|L}} || {{wii-cc|L}} || {{3ds|Down|Dpad}} || {{wiiu|ZL}} || {{switch|ZL}} || {{switch|SL}}
+| {{Desc}} Half step lower
+|-
+| {{n64|R}} || {{gc|R}} || {{wii-cc|R}} || {{3ds|Up|Dpad}} || {{wiiu|ZR}} || {{switch|ZR}} || {{switch|SR}}
+| {{Desc}} Half step higher
+|}
+
+{{Footer Nav|game=The Legend of Zelda: Majora's Mask|nextpage=The Clock System}}

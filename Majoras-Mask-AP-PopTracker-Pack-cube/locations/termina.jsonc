@@ -1,0 +1,265 @@
+[
+  {
+    "name": "Termina Field",
+    "chest_unopened_img": "images/icons/chest.png",
+    "chest_opened_img": "images/icons/check_32.png",
+    "children": [
+      {
+        "name": "Termina Field Grass Chest",
+        "sections": [
+          {
+            "name": "Grass Chest"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "overworld",
+            "x": 1065,
+            "y": 653
+          }
+        ]
+      },
+      {
+        "name": "Termina Field Stump",
+        "sections": [
+          {
+            "name": "Stump Chest",
+            "access_rules": [
+              "easy_logic, $baby_can_plant_beans, hookshot",
+              "normal_logic, $can_plant_beans",
+              "normal_logic, hookshot"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "overworld",
+            "x": 988,
+            "y": 639
+          }
+        ]
+      },
+      {
+        "name": "Grass Grotto",
+        "sections": [
+          {
+            "name": "Chest"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "overworld",
+            "x": 1025,
+            "y": 635
+          }
+        ]
+      },
+      {
+        "name": "Pillar Grotto",
+        "sections": [
+          {
+            "name": "Chest"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "overworld",
+            "x": 1052,
+            "y": 548
+          }
+        ]
+      },
+      {
+        "name": "Termina Field Pond",
+        "sections": [
+          {
+            "name": "Underwater Chest",
+            "access_rules": ["zora"]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "overworld",
+            "x": 808,
+            "y": 606
+          }
+        ]
+      },
+      {
+        "name": "Peahat Grotto",
+        "sections": [
+          {
+            "name": "Defeat Peahat (Daytime Only)",
+            "access_rules": ["$baby_can_smack_hard", "normal_logic"]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "overworld",
+            "x": 857,
+            "y": 629
+          }
+        ]
+      },
+      {
+        "name": "Dodongo Grotto",
+        "sections": [
+          {
+            "name": "Dodongo Chest",
+            "access_rules": ["$baby_can_smack_hard", "normal_logic"]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "overworld",
+            "x": 879,
+            "y": 509
+          }
+        ]
+      },
+      {
+        "name": "Kamaro",
+        "sections": [
+          {
+            "name": "Healing Kamaro (Midnight - 6 AM)",
+            "chest_unopened_img": "images/characters/kamaro.png",
+            "access_rules": ["$can_play_healing"]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "overworld",
+            "x": 892,
+            "y": 497
+          }
+        ]
+      },
+      {
+        "name": "Bio Baba Grotto",
+        "chest_unopened_img": "images/equipment/heart_piece.png",
+        "sections": [
+          {
+            "name": "Right Beehive Heart Piece",
+            "access_rules": [
+              "easy_logic, $baby_has_explosives, goron, zora, $baby_has_projectiles",
+              "normal_logic, $has_explosives, zora",
+              "normal_logic, goron, zora"
+            ]
+          }
+        ],
+        "map_locations":[
+          {
+            "map": "overworld",
+            "x": 800,
+            "y": 553
+          }
+        ]
+      },
+      {
+        "name": "Astral Observatory",
+        "sections": [
+          {
+            "name": "Moon's Tear",
+            "chest_unopened_img": "images/items/moon_tear.png",
+            "access_rules": [
+              "easy_logic, $baby_has_projectiles",
+              "normal_logic, $has_projectiles",
+              "normal_logic, deku"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "overworld",
+            "x": 1117,
+            "y": 594
+          }
+        ]
+      },
+      {
+        "name": "Business Scrub Grotto",
+        "sections": [
+          {
+            "name": "Purchase Heart Piece",
+            "chest_unopened_img": "images/equipment/heart_piece.png",
+            "access_rules": [
+              "easy_logic, $baby_has_projectiles, wallet",
+              "normal_logic, $has_projectiles, ocarina, wallet"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "overworld",
+            "x": 1080,
+            "y": 590
+          }
+        ]
+      },
+      {
+        "name": "Termina Gossip Stones",
+        "chest_unopened_img": "images/icons/gossip_stone.png",
+        "sections": [
+          {
+            "name": "Reward",
+            "access_rules": [
+              "easy_logic, deku, $can_play_sonata, goron, $can_play_lullaby, zora, $can_play_bossa_nova",
+              "normal_logic, deku, $can_play_sonata, $has_explosives",
+              "normal_logic, deku, $can_play_sonata, goron",
+              "normal_logic, goron, $can_play_lullaby",
+              "normal_logic, zora, $can_play_bossa_nova, $has_explosives",
+              "normal_logic, zora, $can_play_bossa_nova, goron"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "overworld", // North
+            "x": 982,
+            "y": 494
+          },
+          {
+            "map": "overworld", // South
+            "x": 904,
+            "y": 647
+          },
+          {
+            "map": "overworld", // East
+            "x": 1121,
+            "y": 578
+          },
+          {
+            "map": "overworld", // West
+            "x": 866,
+            "y": 529
+          }
+        ]
+      },
+      {
+        "name": "Hollowed Log Bombable Grotto",
+        "access_rules": ["easy_logic, $baby_has_explosives", "normal_logic, $has_explosives"],
+        "map_locations": [
+          {
+            "map": "overworld",
+            "x": 956,
+            "y": 655
+          }
+        ],
+        "sections": [
+          {
+            "name": "Left Cow",
+            "chest_unopened_img": "images/icons/cow.png",
+            "visibility_rules": ["cowsanity"],
+            "access_rules": ["$can_play_eponas"]
+          },
+          {
+            "name": "Right Cow",
+            "chest_unopened_img": "images/icons/cow.png",
+            "visibility_rules": ["cowsanity"],
+            "access_rules": ["$can_play_eponas"]
+          }
+        ]
+      }
+    ]
+  }
+]

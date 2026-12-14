@@ -1,0 +1,608 @@
+//Create items to display them in pack settings. Codes are used in /layouts/settings.jsonc for linking.
+[
+  //Game Options
+  {
+    "name": "Logic Difficulty",
+    "type": "progressive",
+    "allow_disabled": false,
+    "initial_stage_idx": 1,
+    "stages": [
+      {
+        "name": "Easy Logic",
+        "img": "images/pack_settings/easy.png",
+        "codes": "easy_logic, logic_difficulty",
+        "inherit_codes": false
+      },
+      {
+        "name": "Normal Logic",
+        "img": "images/pack_settings/normal.png",
+        "codes": "normal_logic",
+        "inherit_codes": false
+      }
+    ]
+  },
+  {
+    "name": "Remains for Moon",
+    "type": "consumable",
+    "img": "images/pack_settings/remains_for_moon.png",
+    "codes": "moon_remains_required",
+    "min_quantity": 0,
+    "max_quantity": 4,
+    "initial_quantity": 4,
+    "overlay_font_size": 40,
+    "overlay_align": "center"
+  },
+  {
+    "name": "Remains for Majora",
+    "type": "consumable",
+    "img": "images/pack_settings/remains_for_majora.png",
+    "codes": "majora_remains_required",
+    "min_quantity": 0,
+    "max_quantity": 4,
+    "initial_quantity": 4,
+    "overlay_font_size": 40,
+    "overlay_align": "center"
+  },
+
+  //Shuffles
+  {
+    "name": "Shuffle Regional Maps",
+    "type": "progressive",
+    "allow_disabled": false,
+    "initial_stage_idx": 1,
+    "stages": [
+      {
+        "name": "Vanilla",
+        "img": "images/pack_settings/shuffles/shuffle_regional_maps_vanilla.png",
+        "codes": "shuffle_regional_maps_vanilla, shuffle_regional_maps",
+        "inherit_codes": false
+      },
+      {
+        "name": "Starting",
+        "img": "images/pack_settings/shuffles/shuffle_regional_maps_starting.png",
+        "codes": "shuffle_regional_maps_starting",
+        "inherit_codes": false
+      },
+      {
+        "name": "Anywhere",
+        "img": "images/pack_settings/shuffles/shuffle_regional_maps_anywhere.png",
+        "codes": "shuffle_regional_maps_anywhere",
+        "inherit_codes": false
+      }
+    ]
+  },
+  {
+    "name": "Curiosity Shop Trades",
+    "type": "toggle",
+    "img": "images/pack_settings/shuffles/curiosity_shop_trades_on.png",
+    "disabled_img": "images/pack_settings/shuffles/curiosity_shop_trades_off.png",
+    "codes": "curiosity_shop_trades"
+  },
+  {
+    "name": "Intro Checks",
+    "type": "toggle",
+    "img": "images/pack_settings/shuffles/intro_checks_on.png",
+    "disabled_img": "images/pack_settings/shuffles/intro_checks_off.png",
+    "codes": "intro_checks"
+  },
+  {
+    "name": "Shuffle Spiderhouse Rewards",
+    "type": "progressive",
+    "allow_disabled": false,
+    "initial_stage_idx": 0,
+    "stages": [
+      {
+        "name": "Disabled",
+        "img": "images/pack_settings/shuffles/shuffle_spiderhouse_reward_disabled.png",
+        "img_mods": "@disabled",
+        "codes": "shuffle_spiderhouse_reward, shuffle_spiderhouse_reward_disabled",
+        "inherit_codes": false
+      },
+      {
+        "name": "Vanilla",
+        "img": "images/pack_settings/shuffles/shuffle_spiderhouse_reward_vanilla.png",
+        "codes": "shuffle_spiderhouse_reward_vanilla",
+        "inherit_codes": false
+      },
+      {
+        "name": "Enabled",
+        "img": "images/pack_settings/shuffles/shuffle_spiderhouse_reward_enabled.png",
+        "codes": "shuffle_spiderhouse_reward_enabled",
+        "inherit_codes": false
+      }
+    ]
+  },
+  {
+    "name": "Shuffle Great Fairy Rewards",
+    "type": "progressive",
+    "allow_disabled": false,
+    "initial_stage_idx": 0,
+    "stages": [
+      {
+        "name": "Disabled",
+        "img": "images/pack_settings/shuffles/shuffle_great_fairy_rewards_disabled.png",
+        "img_mods": "@disabled",
+        "codes": "shuffle_great_fairy_rewards, shuffle_great_fairy_rewards_disabled",
+        "inherit_codes": false
+      },
+      {
+        "name": "Vanilla",
+        "img": "images/pack_settings/shuffles/shuffle_great_fairy_rewards_vanilla.png",
+        "codes": "shuffle_great_fairy_rewards_vanilla",
+        "inherit_codes": false
+      },
+      {
+        "name": "Enabled",
+        "img": "images/pack_settings/shuffles/shuffle_great_fairy_rewards_enabled.png",
+        "codes": "shuffle_great_fairy_rewards_enabled",
+        "inherit_codes": false
+      }
+    ]
+  },
+
+  //Sanities
+  {
+    "name": "Skullsanity",
+    "type": "progressive",
+    "allow_disabled": false,
+    "initial_stage_idx": 0,
+    "stages": [
+      {
+        "name": "Vanilla",
+        "img": "images/pack_settings/sanities/skullsanity_vanilla.png",
+        "codes": "skullsanity_0, skullsanity",
+        "inherit_codes": false
+      },
+      {
+        "name": "Anything",
+        "img": "images/pack_settings/sanities/skullsanity_anything.png",
+        "codes": "skullsanity_1",
+        "inherit_codes": false
+      },
+      {
+        "name": "Ignore",
+        "img": "images/pack_settings/sanities/skullsanity_ignore.png",
+        "img_mods": "@disabled",
+        "codes": "skullsanity_2",
+        "inherit_codes": false
+      }
+    ]
+  },
+  {
+    "name": "Required Skull Tokens",
+    "type": "consumable",
+    "img": "images/pack_settings/sanities/required_skull_tokens.png",
+    "codes": "required_skull_tokens",
+    "min_quantity": 0,
+    "max_quantity": 30,
+    "initial_quantity": 30,
+    "overlay_font_size": 40,
+    "overlay_align": "center"
+  },
+  {
+    "name": "Shopsanity",
+    "type": "progressive",
+    "allow_disabled": false,
+    "initial_stage_idx": 0,
+    "stages": [
+      {
+        "name": "Vanilla",
+        "img": "images/pack_settings/sanities/shopsanity_vanilla.png",
+        "codes": "shopsanity_vanilla, shopsanity",
+        "inherit_codes": false
+      },
+      {
+        "name": "Anything",
+        "img": "images/pack_settings/sanities/shopsanity_enabled.png",
+        "codes": "shopsanity_enabled",
+        "inherit_codes": false
+      },
+      {
+        "name": "Ignore",
+        "img": "images/pack_settings/sanities/shopsanity_advanced.png",
+        "codes": "shopsanity_advanced",
+        "inherit_codes": false
+      }
+    ]
+  },
+  {
+    "name": "Scrubsanity",
+    "type": "toggle",
+    "img": "images/pack_settings/sanities/scrubsanity_on.png",
+    "disabled_img": "images/pack_settings/sanities/scrubsanity_off.png",
+    "codes": "scrubsanity"
+  },
+  {
+    "name": "Cowsanity",
+    "type": "toggle",
+    "img": "images/pack_settings/sanities/cowsanity_on.png",
+    "disabled_img": "images/pack_settings/sanities/cowsanity_off.png",
+    "codes": "cowsanity"
+  },
+  {
+    "name": "Frogsanity",
+    "type": "toggle",
+    "img": "images/pack_settings/sanities/frogsanity_on.png",
+    "disabled_img": "images/pack_settings/sanities/frogsanity_off.png",
+    "codes": "frogsanity"
+  },
+
+  //Dungeons
+  {
+    "name": "Shuffle Small Keys",
+    "type": "progressive",
+    "allow_disabled": false,
+    "initial_stage_idx": 1,
+    "stages": [
+      {
+        "name": "Start With",
+        "img": "images/pack_settings/dungeons/shuffle_small_keys_start_with.png",
+        "codes": "shuffle_small_keys, shuffle_small_keys_start_with",
+        "inherit_codes": false
+      },
+      {
+        "name": "Vanilla",
+        "img": "images/pack_settings/dungeons/shuffle_small_keys_vanilla.png",
+        "codes": "shuffle_small_keys_vanilla",
+        "inherit_codes": false
+      },
+      {
+        "name": "Own Dungeon",
+        "img": "images/pack_settings/dungeons/shuffle_small_keys_own_dungeon.png",
+        "codes": "shuffle_small_keys_own_dungeon",
+        "inherit_codes": false
+      },
+      {
+        "name": "Any Dungeon",
+        "img": "images/pack_settings/dungeons/shuffle_small_keys_any_dungeon.png",
+        "codes": "shuffle_small_keys_any_dungeon",
+        "inherit_codes": false
+      },
+      {
+        "name": "Local",
+        "img": "images/pack_settings/dungeons/shuffle_small_keys_local.png",
+        "codes": "shuffle_small_keys_local",
+        "inherit_codes": false
+      },
+      {
+        "name": "Keysanity",
+        "img": "images/pack_settings/dungeons/shuffle_small_keys_keysanity.png",
+        "codes": "shuffle_small_keys_keysanity",
+        "inherit_codes": false
+      }
+    ]
+  },
+  {
+    "name": "Shuffle Boss Keys",
+    "type": "progressive",
+    "allow_disabled": false,
+    "initial_stage_idx": 1,
+    "stages": [
+      {
+        "name": "Start With",
+        "img": "images/pack_settings/dungeons/shuffle_boss_keys_start_with.png",
+        "codes": "shuffle_boss_keys, shuffle_boss_keys_start_with",
+        "inherit_codes": false
+      },
+      {
+        "name": "Vanilla",
+        "img": "images/pack_settings/dungeons/shuffle_boss_keys_vanilla.png",
+        "codes": "shuffle_boss_keys_vanilla",
+        "inherit_codes": false
+      },
+      {
+        "name": "Own Dungeon",
+        "img": "images/pack_settings/dungeons/shuffle_boss_keys_own_dungeon.png",
+        "codes": "shuffle_boss_keys_own_dungeon",
+        "inherit_codes": false
+      },
+      {
+        "name": "Any Dungeon",
+        "img": "images/pack_settings/dungeons/shuffle_boss_keys_any_dungeon.png",
+        "codes": "shuffle_boss_keys_any_dungeon",
+        "inherit_codes": false
+      },
+      {
+        "name": "Local",
+        "img": "images/pack_settings/dungeons/shuffle_boss_keys_local.png",
+        "codes": "shuffle_boss_keys_local",
+        "inherit_codes": false
+      },
+      {
+        "name": "Bosskeysanity",
+        "img": "images/pack_settings/dungeons/shuffle_boss_keys_bosskeysanity.png",
+        "codes": "shuffle_boss_keys_bosskeysanity",
+        "inherit_codes": false
+      }
+    ]
+  },
+  {
+    "name": "Shuffle Stray Fairies",
+    "type": "progressive",
+    "allow_disabled": false,
+    "initial_stage_idx": 0,
+    "stages": [
+      {
+        "name": "Disabled",
+        "img": "images/pack_settings/dungeons/shuffle_stray_fairies_disabled.png",
+        "img_mods": "@disabled",
+        "codes": "shuffle_stray_fairies, shuffle_stray_fairies_disabled",
+        "inherit_codes": false
+      },
+      {
+        "name": "Vanilla",
+        "img": "images/pack_settings/dungeons/shuffle_stray_fairies_vanilla.png",
+        "codes": "shuffle_stray_fairies_vanilla",
+        "inherit_codes": false
+      },
+      {
+        "name": "Own Dungeon",
+        "img": "images/pack_settings/dungeons/shuffle_stray_fairies_own_dungeon.png",
+        "codes": "shuffle_stray_fairies_own_dungeon",
+        "inherit_codes": false
+      },
+      {
+        "name": "Any Dungeon",
+        "img": "images/pack_settings/dungeons/shuffle_stray_fairies_any_dungeon.png",
+        "codes": "shuffle_stray_fairies_any_dungeon",
+        "inherit_codes": false
+      },
+      {
+        "name": "Local",
+        "img": "images/pack_settings/dungeons/shuffle_stray_fairies_local.png",
+        "codes": "shuffle_stray_fairies_local",
+        "inherit_codes": false
+      },
+      {
+        "name": "Fairysanity",
+        "img": "images/pack_settings/dungeons/shuffle_stray_fairies_fairysanity.png",
+        "codes": "shuffle_stray_fairies_fairysanity",
+        "inherit_codes": false
+      }
+    ]
+  },
+  {
+    "name": "Required Stray Fairies",
+    "type": "consumable",
+    "img": "images/pack_settings/dungeons/required_stray_fairies.png",
+    "codes": "required_stray_fairies",
+    "min_quantity": 0,
+    "max_quantity": 15,
+    "initial_quantity": 15,
+    "overlay_font_size": 40,
+    "overlay_align": "center"
+  },
+  {
+    "name": "Shuffle Maps and Compasses",
+    "type": "progressive",
+    "allow_disabled": false,
+    "initial_stage_idx": 1,
+    "stages": [
+      {
+        "name": "Start With",
+        "img": "images/pack_settings/dungeons/shuffle_maps_and_compasses_start_with.png",
+        "codes": "shuffle_maps_and_compasses, shuffle_maps_and_compasses_start_with",
+        "inherit_codes": false
+      },
+      {
+        "name": "Vanilla",
+        "img": "images/pack_settings/dungeons/shuffle_maps_and_compasses_vanilla.png",
+        "codes": "shuffle_maps_and_compasses_vanilla",
+        "inherit_codes": false
+      },
+      {
+        "name": "Own Dungeon",
+        "img": "images/pack_settings/dungeons/shuffle_maps_and_compasses_own_dungeon.png",
+        "codes": "shuffle_maps_and_compasses_own_dungeon",
+        "inherit_codes": false
+      },
+      {
+        "name": "Any Dungeon",
+        "img": "images/pack_settings/dungeons/shuffle_maps_and_compasses_any_dungeon.png",
+        "codes": "shuffle_maps_and_compasses_any_dungeon",
+        "inherit_codes": false
+      },
+      {
+        "name": "Local",
+        "img": "images/pack_settings/dungeons/shuffle_maps_and_compasses_local.png",
+        "codes": "shuffle_maps_and_compasses_local",
+        "inherit_codes": false
+      },
+      {
+        "name": "Keysanity",
+        "img": "images/pack_settings/dungeons/shuffle_maps_and_compasses_keysanity.png",
+        "codes": "shuffle_maps_and_compasses_keysanity",
+        "inherit_codes": false
+      }
+    ]
+  },
+  {
+    "name": "Boss Warps With Remains",
+    "type": "toggle",
+    "img": "images/pack_settings/boss_warps_with_remains_on.png",
+    "disabled_img": "images/pack_settings/boss_warps_with_remains_off.png",
+    "disabled_img_mods": "none",
+    "codes": "boss_warps_with_remains"
+  },
+
+  //Inventory
+  //{
+  //  "name": "Start with Song of Soaring",
+  //  "type": "toggle",
+  //  "img": "images/pack_settings/inventory/start_with_soaring_on.png",
+  //  "disabled_img": "images/pack_settings/inventory/start_with_soaring_off.png",
+  //  "codes": "start_with_soaring"
+  //},
+  //{
+  //  "name": "Starting heart quarters",
+  //  "type": "consumable",
+  //  "img": "images/pack_settings/inventory/starting_heart_quarters.png",
+  //  "codes": "starting_hearts",
+  //  "min_quantity": 4,
+  //  "max_quantity": 12,
+  //  "initial_quantity": 12,
+  //  "overlay_font_size": 40
+  //},
+  //{
+  //  "name": "Starting hearts are containers or pieces",
+  //  "type": "progressive",
+  //  "allow_disabled": false,
+  //  "initial_stage_idx": 0,
+  //  "codes": "starting_hearts_containers_or_pieces",
+  //  "stages": [
+  //    {
+  //      "name": "Containers",
+  //      "img": "images/pack_settings/shuffles/starting_heart_containers_or_pieces_containers.png",
+  //      "codes": "starting_hearts_containers_or_pieces_containers",
+  //      "inherit_codes": false
+  //    },
+  //    {
+  //      "name": "Pieces",
+  //      "img": "images/pack_settings/shuffles/starting_heart_containers_or_pieces_pieces.png",
+  //      "codes": "starting_hearts_containers_or_pieces_pieces",
+  //      "inherit_codes": false
+  //    }
+  //  ]
+  //},
+  {
+    "name": "Start with consumables",
+    "type": "toggle",
+    "img": "images/pack_settings/inventory/start_with_consumables_on.png",
+    "disabled_img": "images/pack_settings/inventory/start_with_consumables_off.png",
+    "initial_active_state": true,
+    "codes": "start_with_consumables"
+  },
+  {
+    "name": "Infinite Magic Behavior",
+    "type": "progressive",
+    "allow_disabled": false,
+    "initial_stage_idx": 0,
+    "stages": [
+      {
+        "name": "Vanilla",
+        "img": "images/pack_settings/inventory/infinite_magic_behavior_vanilla.png",
+        "codes": "infinite_magic_behavior, infinite_magic_behavior_vanilla",
+        "inherit_codes": false
+      },
+      {
+        "name": "Consume",
+        "img": "images/pack_settings/inventory/infinite_magic_behavior_consume.png",
+        "codes": "infinite_magic_behavior, infinite_magic_behavior_consume",
+        "inherit_codes": false
+      },
+      {
+        "name": "Upgrade",
+        "img": "images/pack_settings/inventory/infinite_magic_behavior_upgrade.png",
+        "codes": "infinite_magic_behavior, infinite_magic_behavior_upgrade",
+        "inherit_codes": false
+      }
+    ]
+  },
+  {
+    "name": "Start with inverted time",
+    "type": "toggle",
+    "img": "images/pack_settings/inventory/start_with_inverted_time_on.png",
+    "disabled_img": "images/pack_settings/inventory/start_with_inverted_time_off.png",
+    "disabled_img_mods": "none",
+    "initial_active_state": false,
+    "codes": "start_with_inverted_time"
+  },
+  {
+    "name": "Receive filled wallets",
+    "type": "toggle",
+    "img": "images/pack_settings/inventory/receive_filled_wallets_on.png",
+    "disabled_img": "images/pack_settings/inventory/receive_filled_wallets_off.png",
+    //"disabled_img_mods": "none",
+    "initial_active_state": true,
+    "codes": "receive_filled_wallets"
+  },
+
+  //Miscellaneous
+  {
+    "name": "Magic is a Trap",
+    "type": "toggle",
+    "img": "images/pack_settings/miscellaneous/magic_is_a_trap_on.png",
+    "disabled_img": "images/pack_settings/miscellaneous/magic_is_a_trap_off.png",
+    "disabled_img_mods": "none",
+    "initial_active_state": true,
+    "codes": "magic_is_a_trap"
+  },
+  {
+    "name": "Skip Digging",
+    "type": "toggle",
+    "img": "images/pack_settings/miscellaneous/skip_digging_on.png",
+    "disabled_img": "images/pack_settings/miscellaneous/skip_digging_off.png",
+    "initial_active_state": false,
+    "codes": "skip_digging"
+  },
+  {
+    "name": "Damage Multiplier",
+    "type": "progressive",
+    "allow_disabled": false,
+    "initial_stage_idx": 1,
+    "stages": [
+      {
+        "name": "Half",
+        "img": "images/pack_settings/miscellaneous/dmg_mult_half.png",
+        "codes": "dmg_mult_half, damage_multiplier",
+        "inherit_codes": false
+      },
+      {
+        "name": "Normal",
+        "img": "images/pack_settings/miscellaneous/dmg_mult_normal.png",
+        "codes": "dmg_mult_normal",
+        "inherit_codes": false
+      },
+      {
+        "name": "Double",
+        "img": "images/pack_settings/miscellaneous/dmg_mult_double.png",
+        "codes": "dmg_mult_double",
+        "inherit_codes": false
+      },
+      {
+        "name": "Quadruple",
+        "img": "images/pack_settings/miscellaneous/dmg_mult_quad.png",
+        "codes": "dmg_mult_quad",
+        "inherit_codes": false
+      },
+      {
+        "name": "One-Hit KO",
+        "img": "images/pack_settings/miscellaneous/dmg_mult_ohko.png",
+        "codes": "dmg_mult_ohko",
+        "inherit_codes": false
+      }
+    ]
+  },
+  {
+    "name": "Death Behavior",
+    "type": "progressive",
+    "allow_disabled": false,
+    "initial_stage_idx": 0,
+    "stages": [
+      {
+        "name": "Vanilla",
+        "img": "images/pack_settings/miscellaneous/death_behavior_vanilla.png",
+        "codes": "death_behavior_vanilla, death_behavior",
+        "inherit_codes": false
+      },
+      {
+        "name": "Fast",
+        "img": "images/pack_settings/miscellaneous/death_behavior_fast.png",
+        "codes": "death_behavior_fast",
+        "inherit_codes": false
+      },
+      {
+        "name": "Instant",
+        "img": "images/pack_settings/miscellaneous/death_behavior_instant.png",
+        "codes": "death_behavior_instant",
+        "inherit_codes": false
+      },
+      {
+        "name": "Moon Crash",
+        "img": "images/pack_settings/miscellaneous/death_behavior_moon_crash.png",
+        "codes": "death_behavior_moon_crash",
+        "inherit_codes": false
+      }
+    ]
+  }
+]

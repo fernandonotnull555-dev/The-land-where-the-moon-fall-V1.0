@@ -1,0 +1,16 @@
+{{Header Nav|game=The Legend of Zelda: Majora's Mask}}
+==Requirements==
+* A paper item (i.e., Deed or Letter)
+* Room Key (Optional)
+
+==Rewards==
+* Piece of Heart
+
+==What to do==
+Begin by going into the Bomber's Hideout and use the telescope to get the '''Moon's Tear''', then trade the Pearl for the Land Title Deed.  On the first day between 2:00 PM and 4:00 PM, enter the Stock Pot Inn and speak with Anju as Normal Link.  Don't speak to her earlier than this, otherwise she won't give you the reservation. She'll ask you if you have a reservation. Respond "Yes" and she'll look at her book. Apparently your name is in there! She gives you the Room Key, which allows you to enter the Stock Pot Inn after 8:00 PM.  If you stick around until 4:00, you can watch Link-goro attempt to use his reservation.
+
+Deku Link can also enter the inn from the second floor, using a nearby deku flower.  When you fly onto the balcony, the door allows access to the inn (but not the rooms on the first or second days).  
+
+Enter the Inn on Midnight of any day and go to the toilet (Located underneath the stairs on the first floor). A hand will come out asking for paper. Hand over a deed (or a letter) and he'll use it for his... business.  Afterwards, he'll throw a Piece of Heart out of the toilet.
+
+{{Footer Nav|game=The Legend of Zelda: Majora&#39;s Mask|prevpage=Join the Bombers Gang|nextpage=The Sadness of Guru-Guru}}

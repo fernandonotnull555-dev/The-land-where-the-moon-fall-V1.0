@@ -1,0 +1,559 @@
+{
+  "mapa": "termina_nerrel.png",
+  "ancho": 1823,
+  "alto": 1080,
+  "lugares": {
+    "ciudad_reloj": {
+      "x": 957,
+      "y": 545
+    },
+    "torre_reloj": {
+      "x": 957,
+      "y": 530
+    },
+    "reloj_sur": {
+      "x": 957,
+      "y": 578
+    },
+    "cima_torre_reloj": {
+      "x": 957,
+      "y": 530
+    },
+    "plataforma_torre_reloj": {
+      "x": 957,
+      "y": 578
+    },
+    "deku_negociante_reloj": {
+      "x": 957,
+      "y": 578
+    },
+    "buzon_reloj": {
+      "x": 957,
+      "y": 578
+    },
+    "estatua_buho_reloj": {
+      "x": 957,
+      "y": 578
+    },
+    "reloj_norte": {
+      "x": 934,
+      "y": 513
+    },
+    "fuente_hada_reloj": {
+      "x": 934,
+      "y": 513
+    },
+    "parque_deku": {
+      "x": 934,
+      "y": 513
+    },
+    "arbol_norte": {
+      "x": 934,
+      "y": 513
+    },
+    "arbustos_keaton": {
+      "x": 934,
+      "y": 513
+    },
+    "puesto_tingle_reloj": {
+      "x": 934,
+      "y": 513
+    },
+    "bomberos_norte": {
+      "x": 934,
+      "y": 513
+    },
+    "anciana_bombas_norte": {
+      "x": 934,
+      "y": 513
+    },
+    "reloj_este": {
+      "x": 999,
+      "y": 544
+    },
+    "escondite_bomberos": {
+      "x": 999,
+      "y": 544
+    },
+    "residencia_alcalde": {
+      "x": 999,
+      "y": 544
+    },
+    "posada_olla": {
+      "x": 999,
+      "y": 544
+    },
+    "bar_leche": {
+      "x": 999,
+      "y": 544
+    },
+    "galeria_tiro_reloj": {
+      "x": 999,
+      "y": 544
+    },
+    "juego_honey_darling": {
+      "x": 999,
+      "y": 544
+    },
+    "juego_cofres": {
+      "x": 999,
+      "y": 544
+    },
+    "reloj_oeste": {
+      "x": 910,
+      "y": 540
+    },
+    "tienda_bombas": {
+      "x": 910,
+      "y": 540
+    },
+    "puesto_comercial": {
+      "x": 910,
+      "y": 540
+    },
+    "tienda_curiosidades": {
+      "x": 910,
+      "y": 540
+    },
+    "oficina_postal": {
+      "x": 910,
+      "y": 540
+    },
+    "escuela_esgrima": {
+      "x": 910,
+      "y": 540
+    },
+    "banco": {
+      "x": 910,
+      "y": 540
+    },
+    "loteria": {
+      "x": 910,
+      "y": 540
+    },
+    "hermanas_rosa": {
+      "x": 910,
+      "y": 540
+    },
+    "piscina_lavanderia": {
+      "x": 912,
+      "y": 571
+    },
+    "escondite_kafei": {
+      "x": 912,
+      "y": 571
+    },
+    "observatorio": {
+      "x": 1117,
+      "y": 594
+    },
+    "campo_termina": {
+      "x": 880,
+      "y": 600
+    },
+    "roca_kamaro": {
+      "x": 892,
+      "y": 497
+    },
+    "gruta_dodongo": {
+      "x": 879,
+      "y": 509
+    },
+    "gruta_peahat": {
+      "x": 857,
+      "y": 629
+    },
+    "gruta_bio_baba": {
+      "x": 800,
+      "y": 553
+    },
+    "gruta_deku_campo": {
+      "x": 1080,
+      "y": 590
+    },
+    "gruta_vacas_campo": {
+      "x": 956,
+      "y": 655
+    },
+    "gruta_chismosas_norte": {
+      "x": 982,
+      "y": 494
+    },
+    "gruta_chismosas_sur": {
+      "x": 904,
+      "y": 647
+    },
+    "gruta_chismosas_este": {
+      "x": 1121,
+      "y": 578
+    },
+    "gruta_chismosas_oeste": {
+      "x": 866,
+      "y": 529
+    },
+    "camino_leche": {
+      "x": 818,
+      "y": 670
+    },
+    "pista_gorman": {
+      "x": 832,
+      "y": 695
+    },
+    "rancho_romani": {
+      "x": 753,
+      "y": 649
+    },
+    "granero_romani": {
+      "x": 747,
+      "y": 625
+    },
+    "gallinero": {
+      "x": 677,
+      "y": 638
+    },
+    "carrera_perros": {
+      "x": 669,
+      "y": 664
+    },
+    "camino_pantano": {
+      "x": 976,
+      "y": 695
+    },
+    "arbol_camino_pantano": {
+      "x": 976,
+      "y": 695
+    },
+    "galeria_tiro_pantano": {
+      "x": 1068,
+      "y": 702
+    },
+    "centro_turistico": {
+      "x": 979,
+      "y": 771
+    },
+    "deku_negociante_pantano": {
+      "x": 998,
+      "y": 762
+    },
+    "tienda_pociones": {
+      "x": 1177,
+      "y": 751
+    },
+    "bosque_misterioso": {
+      "x": 1172,
+      "y": 717
+    },
+    "koume_bosque": {
+      "x": 1213,
+      "y": 723
+    },
+    "palacio_deku": {
+      "x": 850,
+      "y": 967
+    },
+    "jardin_palacio_deku": {
+      "x": 879,
+      "y": 982
+    },
+    "gruta_judias": {
+      "x": 831,
+      "y": 943
+    },
+    "losa_cancion_vuelo": {
+      "x": 953,
+      "y": 858
+    },
+    "santuario_deku": {
+      "x": 885,
+      "y": 1018
+    },
+    "casa_aranas_pantano": {
+      "x": 921,
+      "y": 827
+    },
+    "bosque_catarata": {
+      "x": 1022,
+      "y": 784
+    },
+    "fuente_hada_catarata": {
+      "x": 1022,
+      "y": 784
+    },
+    "templo_bosque_catarata": {
+      "x": 1052,
+      "y": 784
+    },
+    "sala_dinolfos_catarata": {
+      "x": 1052,
+      "y": 784
+    },
+    "jefe_odolwa": {
+      "x": 1052,
+      "y": 784
+    },
+    "camino_pueblo_montana": {
+      "x": 955,
+      "y": 420
+    },
+    "pueblo_montana": {
+      "x": 962,
+      "y": 344
+    },
+    "herreria": {
+      "x": 983,
+      "y": 332
+    },
+    "tumba_darmani": {
+      "x": 991,
+      "y": 256
+    },
+    "goron_hambriento": {
+      "x": 934,
+      "y": 326
+    },
+    "camino_pico_nevado": {
+      "x": 931,
+      "y": 259
+    },
+    "pico_nevado": {
+      "x": 956,
+      "y": 167
+    },
+    "fuente_hada_pico": {
+      "x": 956,
+      "y": 167
+    },
+    "templo_pico_nevado": {
+      "x": 959,
+      "y": 136
+    },
+    "sala_wizzrobe_nevado": {
+      "x": 959,
+      "y": 136
+    },
+    "jefe_goht": {
+      "x": 959,
+      "y": 136
+    },
+    "islas_gemelas": {
+      "x": 1212,
+      "y": 215
+    },
+    "pista_goron": {
+      "x": 1173,
+      "y": 238
+    },
+    "aldea_goron": {
+      "x": 1390,
+      "y": 161
+    },
+    "deku_negociante_goron": {
+      "x": 1390,
+      "y": 161
+    },
+    "santuario_goron": {
+      "x": 1333,
+      "y": 164
+    },
+    "cueva_lente": {
+      "x": 1511,
+      "y": 169
+    },
+    "goron_polvora": {
+      "x": 1342,
+      "y": 121
+    },
+    "costa_gran_bahia": {
+      "x": 501,
+      "y": 594
+    },
+    "cabana_pescador": {
+      "x": 544,
+      "y": 616
+    },
+    "laboratorio_marino": {
+      "x": 362,
+      "y": 587
+    },
+    "isla_pescador": {
+      "x": 467,
+      "y": 491
+    },
+    "pared_rocosa_bahia": {
+      "x": 559,
+      "y": 491
+    },
+    "fortaleza_pirata": {
+      "x": 522,
+      "y": 376
+    },
+    "sala_lider_pirata": {
+      "x": 522,
+      "y": 376
+    },
+    "alcantarillas_pirata": {
+      "x": 521,
+      "y": 423
+    },
+    "casa_aranas_oceano": {
+      "x": 554,
+      "y": 599
+    },
+    "chimenea_aranas_oceano": {
+      "x": 554,
+      "y": 599
+    },
+    "roca_pinaculo": {
+      "x": 204,
+      "y": 487
+    },
+    "templo_gran_bahia": {
+      "x": 162,
+      "y": 639
+    },
+    "sala_wart": {
+      "x": 162,
+      "y": 639
+    },
+    "jefe_gyorg": {
+      "x": 162,
+      "y": 639
+    },
+    "cabo_zora": {
+      "x": 513,
+      "y": 759
+    },
+    "sala_zora": {
+      "x": 362,
+      "y": 762
+    },
+    "cuarto_lulu": {
+      "x": 362,
+      "y": 762
+    },
+    "cuarto_evan": {
+      "x": 362,
+      "y": 762
+    },
+    "cascada_castores": {
+      "x": 732,
+      "y": 768
+    },
+    "estanque_like_like": {
+      "x": 715,
+      "y": 740
+    },
+    "fuente_hada_cabo": {
+      "x": 480,
+      "y": 833
+    },
+    "juego_vasijas_zora": {
+      "x": 549,
+      "y": 697
+    },
+    "camino_ikana": {
+      "x": 1161,
+      "y": 537
+    },
+    "soldado_piedra": {
+      "x": 1220,
+      "y": 556
+    },
+    "cementerio_ikana": {
+      "x": 1239,
+      "y": 479
+    },
+    "cementerio_alto": {
+      "x": 1264,
+      "y": 433
+    },
+    "canon_ikana": {
+      "x": 1429,
+      "y": 495
+    },
+    "cueva_manantial": {
+      "x": 1460,
+      "y": 455
+    },
+    "casa_musica": {
+      "x": 1488,
+      "y": 511
+    },
+    "casa_espiritus": {
+      "x": 1504,
+      "y": 484
+    },
+    "fuente_hada_ikana": {
+      "x": 1515,
+      "y": 531
+    },
+    "pozo_ikana": {
+      "x": 1443,
+      "y": 471
+    },
+    "pozo_cofre_final": {
+      "x": 1443,
+      "y": 471
+    },
+    "castillo_ikana": {
+      "x": 1472,
+      "y": 564
+    },
+    "tejado_castillo_ikana": {
+      "x": 1472,
+      "y": 564
+    },
+    "escondite_sakon": {
+      "x": 1405,
+      "y": 637
+    },
+    "santuario_secreto": {
+      "x": 1387,
+      "y": 473
+    },
+    "torre_piedra": {
+      "x": 1630,
+      "y": 525
+    },
+    "templo_torre_piedra": {
+      "x": 1680,
+      "y": 500
+    },
+    "sala_maestro_garo": {
+      "x": 1680,
+      "y": 500
+    },
+    "templo_torre_invertida": {
+      "x": 1680,
+      "y": 525
+    },
+    "sala_eyegore_invertida": {
+      "x": 1680,
+      "y": 525
+    },
+    "jefe_twinmold": {
+      "x": 1680,
+      "y": 525
+    },
+    "luna": {
+      "x": 260,
+      "y": 210
+    },
+    "luna_prueba_deku": {
+      "x": 260,
+      "y": 240
+    },
+    "luna_prueba_goron": {
+      "x": 260,
+      "y": 180
+    },
+    "luna_prueba_zora": {
+      "x": 230,
+      "y": 210
+    },
+    "luna_prueba_link": {
+      "x": 290,
+      "y": 210
+    }
+  }
+}

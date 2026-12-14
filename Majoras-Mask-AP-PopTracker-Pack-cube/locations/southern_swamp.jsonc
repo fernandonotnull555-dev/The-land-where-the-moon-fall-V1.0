@@ -1,0 +1,428 @@
+[
+  {
+    "name": "Southern Swamp",
+    "chest_unopened_img": "images/icons/chest.png",
+    "chest_opened_img": "images/icons/check_32.png",
+    "overlay_background": "#000000",
+    "children": [
+      {
+        "name": "Road to Swamp",
+        "sections": [
+          {
+            "name": "Tree HP",
+              "chest_unopened_img": "images/equipment/heart_piece.png",
+            "access_rules": [
+              "easy_logic, $baby_has_projectiles",
+              "normal_logic, $has_projectiles"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "overworld",
+            "x": 976,
+            "y": 695
+          }
+        ]
+      },
+      {
+        "name": "Road to Swamp Grotto",
+        "sections": [
+          {
+            "name": "Chest"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "overworld",
+            "x": 954,
+            "y": 707
+          }
+        ]
+      },
+      {
+        "name": "Swamp Shooting Gallery",
+        "chest_unopened_img": "images/icons/archery.png",
+        "sections": [
+          {
+            "name": "Score 2120 Points",
+            "access_rules": ["bow"]
+          },
+          {
+            "name": "Score 2180 Points",
+            "access_rules": ["bow"]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "overworld",
+            "x": 1068,
+            "y": 702
+          }
+        ]
+      },
+      {
+        "name": "Tingle Southern Swamp",
+        //"visibility_rules": [
+        //  "shuffle_regional_maps_vanilla",
+        //  "shuffle_regional_maps_anywhere"
+        //],
+        "sections": [
+          {
+            "name": "Woodfall Map Purchase",
+            "chest_unopened_img": "images/equipment/rmap_woodfall.png",
+            "access_rules": [
+              "easy_logic, $baby_has_projectiles",
+              "normal_logic, $has_projectiles"
+            ]
+          },
+          {
+            "name": "Snowhead Map Purchase",
+            "ref": "Groups/Snowhead Map Purchase/Snowhead Map Purchase "
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "overworld",
+            "x": 977,
+            "y": 711
+          }
+        ]
+      },
+      {
+        "name": "Swamp Business Scrub",
+        "sections": [
+          {
+            "name": "Deed Trade (as Human)",
+            "chest_unopened_img": "images/characters/scrub_merchant.png",
+            "access_rules": ["landdeed"]
+          },
+          {
+            "name": "Deku Scrub Purchase",
+            "chest_unopened_img": "images/characters/scrub_merchant.png",
+            "visibility_rules": ["scrubsanity"],
+            "access_rules": [
+              "easy_logic, deku, $can_plant_beans",
+              "normal_logic, deku, magicbeans",
+              "normal_logic, landdeed, moontear, magicbeans"
+            ]
+          },
+          {
+            "name": "Freestanding Heart Piece",
+            "chest_unopened_img": "images/equipment/heart_piece.png",
+            "access_rules": ["deku, landdeed"]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "overworld",
+            "x": 998,
+            "y": 762
+          }
+        ]
+      },
+      {
+        "name": "Swamp Tourist Center",
+        "sections": [
+          {
+            "name": "Healing Koume",
+            "chest_unopened_img": "images/items/pictobox.png",
+            "access_rules": ["normal_logic, $bottles"]
+          },
+          {
+            "name": "Boat Archery",
+            "chest_unopened_img": "images/icons/archery.png",
+            "access_rules": [
+              "easy_logic, $baby_clear_woodfall, redpotion, chateau, bow",
+              "normal_logic, $clear_woodfall, $bottles, bow"
+            ]
+          },
+          {
+            "name": "Winning Picture (Tingle or Deku King)",
+            "chest_unopened_img": "images/items/pictobox.png",
+            "access_rules": [
+              "easy_logic, $baby_deku_palace, pictobox",
+              "normal_logic, pictobox"
+            ]
+          },
+          {
+            "name": "Good Picture (Big Octo)",
+            "chest_unopened_img": "images/items/pictobox.png",
+            "access_rules": [
+              "easy_logic, $baby_deku_palace, pictobox",
+              "normal_logic, pictobox"
+            ]
+          },
+          {
+            "name": "Okay Picture (Anything else)",
+            "chest_unopened_img": "images/items/pictobox.png",
+            "access_rules": [
+              "easy_logic, $baby_deku_palace, pictobox",
+              "normal_logic, pictobox"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "overworld",
+            "x": 979,
+            "y": 771
+          }
+        ]
+      },
+      {
+        "name": "Kotake Item",
+        "sections": [
+          {
+            "name": "Kotake Item",
+            "chest_unopened_img": "images/items/red_potion.png"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "overworld",
+            "x": 1213,
+            "y": 723
+          },
+          {
+            "map": "woods_of_mystery",
+            "x": 374,
+            "y": 198
+          }
+        ]
+      },
+      {
+        "name": "Witch Shop",
+        "sections": [
+          {
+            "name": "Item 1",
+            "chest_unopened_img": "images/items/blue_potion.png",
+            "item_count": 500,
+            "access_rules": ["maskofscents, $bottles, $can_afford|$can_afford|Southern Swamp/Southern Swamp Witch Shop/Item 1"],
+            "visibility_rules": [
+              "shopsanity_enabled",
+              "shopsanity_advanced"
+            ]
+          },
+          {
+            "name": "Item 2",
+            "chest_unopened_img": "images/items/green_potion.png",
+            "item_count": 500,
+            "access_rules": ["$can_afford|Southern Swamp/Southern Swamp Witch Shop/Item 2"],
+            "visibility_rules": [
+              "shopsanity_enabled",
+              "shopsanity_advanced"
+            ]
+          },
+          {
+            "name": "Item 3",
+            "chest_unopened_img": "images/items/red_potion.png",
+            "item_count": 500,
+            "access_rules": ["$can_afford|Southern Swamp/Southern Swamp Witch Shop/Item 3"],
+            "visibility_rules": [
+              "shopsanity_enabled",
+              "shopsanity_advanced"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "overworld",
+            "x": 1177,
+            "y": 751
+          }
+        ]
+      },
+      {
+        "name": "Woods of Mystery Day 2 Grotto",
+        "sections": [
+          {
+            "name": "Chest"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "overworld",
+            "x": 1172,
+            "y": 717
+          },
+          {
+            "map": "woods_of_mystery",
+            "x": 461,
+            "y": 461
+          }
+        ]
+      },
+      {
+        "name": "Southern Swamp Frog",
+        "sections": [
+          {
+            "name": "Frog",
+            "chest_unopened_img": "images/frogs/frog_blue.png",
+            "visibility_rules": ["frogsanity"],
+            "access_rules": ["dongero"]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "overworld",
+            "x": 1118,
+            "y": 924
+          }
+        ]
+      },
+      {
+        "name": "Deku King's Chamber",
+        "access_rules": ["easy_logic, $baby_deku_palace", "normal_logic, $deku_palace"],
+        "sections": [
+          {
+            "name": "Monkey Song",
+              "chest_unopened_img": "images/equipment/song_sonata_no_text.png",
+            "access_rules": [
+              "easy_logic, ocarina, $baby_can_plant_beans, deku, $baby_has_projectiles",
+              "normal_logic, ocarina, $can_plant_beans, deku"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "overworld",
+            "x": 850,
+            "y": 967
+          }
+        ]
+      },
+      {
+        "name": "Left Inner Palace Garden",
+        "access_rules": ["easy_logic, $baby_deku_palace", "normal_logic, $deku_palace"],
+        "sections": [
+          {
+            "name": "Heart Piece",
+            "access_rules": ["deku"],
+            "chest_unopened_img": "images/equipment/heart_piece.png"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "overworld",
+            "x": 879,
+            "y": 982
+          }
+        ]
+      },
+      {
+        "name": "Deku Palace Bean Grotto",
+        "access_rules": ["easy_logic, $baby_deku_palace", "normal_logic, $deku_palace"],
+        "sections": [
+          {
+            "name": "Chest",
+            "access_rules": [
+              "easy_logic, $baby_can_plant_beans, hookshot",
+              "normal_logic, $can_plant_beans",
+              "normal_logic, hookshot"
+            ]
+          },
+          {
+            "name": "Bean Seller",
+            "chest_unopened_img": "images/characters/bean_seller.png",
+            "access_rules": ["deku"]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "overworld",
+            "x": 831,
+            "y": 943
+          }
+        ]
+      },
+      {
+        "name": "Southern Swamp Song Tablet",
+        "access_rules": ["easy_logic, $baby_south_swamp", "normal_logic, $south_swamp"],
+        "sections": [
+          {
+            "name": "Song of Soaring Tablet",
+              "chest_unopened_img": "images/equipment/song_soaring_no_text.png",
+            "access_rules": ["deku"]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "overworld",
+            "x": 953,
+            "y": 858
+          }
+        ]
+      },
+      {
+        "name": "Southern Swamp Grotto",
+        "access_rules": ["easy_logic, $baby_south_swamp", "normal_logic, $south_swamp"],
+        "sections": [
+          {
+            "name": "Chest",
+            "access_rules": ["deku"]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "overworld",
+            "x": 889,
+            "y": 814
+          }
+        ]
+      },
+      {
+        "name": "Woodfall",
+        "access_rules": ["easy_logic, $baby_woodfall", "normal_logic, $woodfall"],
+        "sections": [
+          {
+            "name": "Owl Statue Chest"
+          },
+          {
+            "name": "Bridge Chest"
+          },
+          {
+            "name": "Entrance Chest"
+          },
+          {
+            "name": "Great Fairy Reward",
+            "chest_unopened_img": "images/equipment/fairy_wf.png",
+            "access_rules": ["$checkRequirements|required_stray_fairies|fairy_wf"],
+            "visibility_rules": [
+              "shuffle_great_fairy_rewards_vanilla",
+              "shuffle_great_fairy_rewards_enabled"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "overworld",
+            "x": 1022,
+            "y": 784
+          }
+        ]
+      },
+      {
+        "name": "Deku Shrine",
+        "sections": [
+          {
+            "name": "Butler Race",
+            "chest_unopened_img": "images/characters/butler.png",
+            "access_rules": [
+              "easy_logic, $baby_clear_woodfall, $baby_has_bottle",
+              "normal_logic, $clear_woodfall, $bottles, sword",
+              "normal_logic, $clear_woodfall, $bottles, fairysword"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "overworld",
+            "x": 885,
+            "y": 1018
+          }
+        ]
+      }
+    ]      
+  }
+]

@@ -1,0 +1,335 @@
+[
+  {
+    "name": "Ikana",
+    "chest_unopened_img": "images/icons/chest.png",
+    "chest_opened_img": "images/icons/check_32.png",
+    "children": [
+      {
+        "name": "Road to Ikana Pillar Chest",
+        "sections": [
+          {
+            "name": "Chest",
+            "access_rules": ["hookshot"]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "overworld",
+            "x": 1161,
+            "y": 537
+          }
+        ]
+      },
+      {
+        "name": "Road to Ikana Rock Grotto",
+        "sections": [
+          {
+            "name": "Chest",
+            "access_rules": ["goron"]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "overworld",
+            "x": 1196,
+            "y": 549
+          }
+        ]
+      },
+      {
+        "name": "Road to Ikana Stone Soldier",
+        "sections": [
+          {
+            "name": "Stone Soldier",
+            "chest_unopened_img": "images/characters/shiro.png",
+            "access_rules": [
+              "easy_logic, $can_play_eponas, $baby_has_bottle, $can_use_lens",
+              "normal_logic, $can_play_eponas, $bottles, $can_use_lens"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "overworld",
+            "x": 1220,
+            "y": 556
+          }
+        ]
+      },
+      {
+        "name": "Upper Graveyard",
+        "access_rules": ["$graveyard"],
+        "sections": [
+          {
+            "name": "Bombable Grotto Chest",
+            "access_rules": [
+              "easy_logic, $baby_has_explosives",
+              "normal_logic, $has_explosives"
+            ]
+          },
+          {
+            "name": "Captain Keeta Chest",
+            "chest_unopened_img": "images/masks/captains.png",
+            "access_rules": [
+              "easy_logic, $can_play_sonata, $baby_can_smack_hard, bow",
+              "normal_logic, $can_play_sonata, goron",
+              "normal_logic, $can_play_sonata, $can_smack_hard, bow"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "overworld",
+            "x": 1264,
+            "y": 433
+          }
+        ]
+      },
+      {
+        "name": "Lower Graveyard",
+        "access_rules": ["$graveyard"],
+        "sections": [
+          {
+            "name": "Day 1 Bats Chest",
+            "access_rules": [
+              "easy_logic, captainhat, $baby_can_smack_hard, magic",
+              "normal_logic, captainhat, $can_smack"
+            ]
+          },
+          {
+            "name": "Day 1 Iron Knuckle Song",
+            "chest_unopened_img": "images/equipment/song_storms_no_text.png",
+            "access_rules": [
+              "easy_logic, captainhat, $baby_can_smack_hard, $can_use_fire_arrows",
+              "normal_logic, captainhat, sword",
+              "normal_logic, captainhat, fairysword",
+              "normal_logic, captainhat, goron"
+            ]
+          },
+          {
+            "name": "Day 2 Dampe Bats",
+            "chest_unopened_img": "images/characters/dampe.png",
+            "access_rules": [
+              "easy_logic, $baby_has_projectiles, $baby_can_smack, $baby_has_explosives",
+              "normal_logic, $has_projectiles"
+            ]
+          },
+          {
+            "name": "Day 2 Iron Knuckle Chest",
+            "access_rules": [
+              "easy_logic, captainhat, $baby_can_smack_hard, $baby_has_explosives, $can_use_lens",
+              "normal_logic, captainhat, $has_explosives, $can_use_lens, sword",
+              "normal_logic, captainhat, $has_explosives, $can_use_lens, fairysword",
+              "normal_logic, captainhat, $has_explosives, $can_use_lens, goron"
+            ]
+          },
+          {
+            "name": "Day 3 Dampe Big Poe Chest",
+            "access_rules": [
+              "easy_logic, captainhat, bow",
+              "normal_logic, captainhat, bow",
+              "normal_logic, captainhat, zora"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "overworld",
+            "x": 1239,
+            "y": 479
+          }
+        ]
+      },
+      {
+        "name": "Near Secret Shrine Entrance",
+        "access_rules": [
+          "easy_logic, $baby_ikana_canyon",
+          "normal_logic, $lower_ikana_canyon"
+        ],
+        "sections": [
+          {
+            "name": "Grotto Chest"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "overworld",
+            "x": 1388,
+            "y": 485
+          }
+        ]
+      },
+      {
+        "name": "Near Thief's Hideout Entrance",
+        "access_rules": [
+          "easy_logic, $baby_ikana_canyon",
+          "normal_logic, $lower_ikana_canyon"
+        ],
+        "sections": [
+          {
+            "name": "Deed Trade (as Zora)",
+            "chest_unopened_img": "images/characters/scrub_merchant.png",
+            "access_rules": [
+              "easy_logic, $can_use_ice_arrows, hookshot, gibdo, garo, zora, oceandeed",
+              "normal_logic, zora, oceandeed"
+            ]
+          },
+          {
+            "name": "Scrub Purchase",
+            "chest_unopened_img": "images/characters/scrub_merchant.png",
+            "visibility_rules": ["scrubsanity"],
+            "access_rules": [
+              "easy_logic, $baby_has_bottle, adultswallet",
+              "normal_logic, $bottles, adultswallet"
+            ]
+          },
+          {
+            "name": "Scrub Trade Freestanding HP",
+            "chest_unopened_img": "images/equipment/heart_piece.png",
+            "access_rules": ["deku, zora, oceandeed"]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "overworld",
+            "x": 1405,
+            "y": 637
+          }
+        ]
+      },
+      {
+        "name": "Tingle Ikana Canyon",
+        "access_rules": [
+          "easy_logic, $baby_ikana_canyon",
+          "normal_logic, $upper_ikana_canyon"
+        ],
+        "sections": [
+          {
+            "name": "Clock Town Map Purchase",
+            "ref": "Groups/Clock Town Map Purchase/Clock Town Map Purchase "
+          },
+          {
+            "ref": "Groups/Stone Tower Map Purchase/Stone Tower Map Purchase"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "overworld",
+            "x": 1429,
+            "y": 495
+          }
+        ]
+      },
+      {
+        "name": "Spirit House",
+        "access_rules": [
+          "easy_logic, $baby_ikana_canyon",
+          "normal_logic, $upper_ikana_canyon"
+        ],
+        "sections": [
+          {
+            "name": "Poe Sisters",
+            "chest_unopened_img": "images/characters/soulkeeper.png",
+            "access_rules": [
+              "easy_logic, $can_use_ice_arrows, $baby_has_projectiles, shield, $baby_can_smack",
+              "normal_logic"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "overworld",
+            "x": 1504,
+            "y": 484
+          }
+        ]
+      },
+      {
+        "name": "Music Box",
+        "access_rules": [
+          "easy_logic, $baby_ikana_canyon",
+          "normal_logic, $upper_ikana_canyon"
+        ],
+        "sections": [
+          {
+            "name": "Healing Pamela's Father",
+            "chest_unopened_img": "images/masks/gibdo.png",
+            "access_rules": [
+              "easy_logic, $can_play_healing, $can_play_storms, $baby_has_explosives, stonemask",
+              "normal_logic, $can_play_healing, $can_play_storms"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "overworld",
+            "x": 1488,
+            "y": 511
+          }
+        ]
+      },
+      {
+        "name": "Great Fairy House",
+        "access_rules": [
+          "easy_logic, $baby_ikana_canyon",
+          "normal_logic, $upper_ikana_canyon"
+        ],
+        "sections": [
+          {
+            "name": "Great Fairy Reward",
+            "chest_unopened_img": "images/equipment/fairy_st.png",
+            "visibility_rules": [
+              "shuffle_great_fairy_rewards_vanilla",
+              "shuffle_great_fairy_rewards_enabled"
+            ],
+            "access_rules": ["$checkRequirements|required_stray_fairies|fairy_st"]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "overworld",
+            "x": 1515,
+            "y": 531
+          }
+        ]
+      },
+      {
+        "name": "Inverted Stone Tower",
+        "access_rules": [
+          "easy_logic, $baby_inverted_stone_tower",
+          "normal_logic, $inverted_stone_tower"
+        ],
+        "sections": [
+          {
+            "name": "Left Chest",
+            "access_rules": [
+              "easy_logic, $baby_can_plant_beans",
+              "normal_logic, $can_plant_beans"
+            ]
+          },
+          {
+            "name": "Middle Chest",
+            "access_rules": [
+              "easy_logic, $baby_can_plant_beans",
+              "normal_logic, $can_plant_beans"
+            ]
+          },
+          {
+            "name": "Right Chest",
+            "access_rules": [
+              "easy_logic, $baby_can_plant_beans",
+              "normal_logic, $can_plant_beans"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "overworld",
+            "x": 1630,
+            "y": 525
+          }
+        ]
+      }
+    ]
+  }
+]

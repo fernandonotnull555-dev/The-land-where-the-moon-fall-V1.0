@@ -1,0 +1,199 @@
+[
+  {
+    "name": "Pirates' Fortress Moat",
+    "children": [
+      {
+        "name": "Underwater Log Chest",
+        "sections": [
+          {
+            "name": "Chest",
+            "ref": "Dungeons/Pirates' Fortress Moat/Underwater Log Chest"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pirates_fortress",
+            "x": 423,
+            "y": 336
+          }
+        ]
+      },
+      {
+        "name": "Underwater Near Entrance Chest",
+        "sections": [
+          {
+            "name": "Chest",
+            "ref": "Dungeons/Pirates' Fortress Moat/Underwater Near Entrance Chest"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pirates_fortress",
+            "x": 175,
+            "y": 582
+          }
+        ]
+      },
+      {
+        "name": "Underwater Corner Chest",
+        "sections": [
+          {
+            "name": "Chest",
+            "ref": "Dungeons/Pirates' Fortress Moat/Underwater Corner Chest"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pirates_fortress",
+            "x": 652,
+            "y": 805
+          }
+        ]
+      },
+      {
+        "name": "Cage HP",
+        "sections": [
+          {
+            "name": "Heart Piece",
+            "ref": "Dungeons/Pirates' Fortress Sewers/Cage HP"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pirates_fortress",
+            "x": 1753,
+            "y": 243
+          }
+        ]
+      },
+      {
+        "name": "Maze Chest",
+        "sections": [
+          {
+            "name": "Chest",
+            "ref": "Dungeons/Pirates' Fortress Sewers/Maze Chest"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pirates_fortress",
+            "x": 1584,
+            "y": 716
+          }
+        ]
+      },
+      {
+        "name": "Underwater Lower Chest",
+        "sections": [
+          {
+            "name": "Chest",
+            "ref": "Dungeons/Pirates' Fortress Sewers/Underwater Lower Chest"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pirates_fortress",
+            "x": 1820,
+            "y": 72
+          }
+        ]
+      },
+      {
+        "name": "Underwater Upper Chest",
+        "sections": [
+          {
+            "name": "Chest",
+            "ref": "Dungeons/Pirates' Fortress Sewers/Underwater Upper Chest"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pirates_fortress",
+            "x": 1717,
+            "y": 104
+          }
+        ]
+      },
+      {
+        "name": "Tank Chest",
+        "sections": [
+          {
+            "name": "Chest",
+            "ref": "Dungeons/Pirates' Fortress/Tank Chest"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pirates_fortress",
+            "x": 875,
+            "y": 1465
+          }
+        ]
+      },
+      {
+        "name": "Guarded Chest",
+        "sections": [
+          {
+            "name": "Chest",
+            "ref": "Dungeons/Pirates' Fortress/Guarded Chest"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pirates_fortress",
+            "x": 1243,
+            "y": 1129
+          }
+        ]
+      },
+      {
+        "name": "Hub Lower Chest",
+        "sections": [
+          {
+            "name": "Chest",
+            "ref": "Dungeons/Pirates' Fortress/Hub Lower Chest"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pirates_fortress",
+            "x": 1103,
+            "y": 585
+          }
+        ]
+      },
+      {
+        "name": "Hub Upper Chest",
+        "sections": [
+          {
+            "name": "Chest",
+            "ref": "Dungeons/Pirates' Fortress/Hub Upper Chest"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pirates_fortress",
+            "x": 962,
+            "y": 771
+          }
+        ]
+      },
+      {
+        "name": "Leader's Room Chest",
+        "sections": [
+          {
+            "name": "Chest",
+            "ref": "Dungeons/Pirates' Fortress/Leader's Room Chest"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "pirates_fortress",
+            "x": 271,
+            "y": 1172
+          }
+        ]
+      }
+    ]
+  }
+]

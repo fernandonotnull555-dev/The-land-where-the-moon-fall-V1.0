@@ -1,0 +1,59 @@
+CREDITOS Y FUENTES
+==================
+
+Majora's Mask AP PopTracker Pack
+--------------------------------
+Pack de PopTracker creado originalmente por Seto10987 (Seto) y mantenido por
+G4M3R L1F3. De este repositorio se reutilizan recursos incluidos en el pack,
+como mapas, imágenes e iconos, además de datos de ubicaciones.
+
+Repositorio:
+https://github.com/G4M3RL1F3/Majoras-Mask-AP-PopTracker-Pack
+Licencia del pack: MIT. El archivo LICENSE original está incluido en
+Majoras-Mask-AP-PopTracker-Pack-cube/LICENSE.
+
+
+OoTMM — Ocarina of Time + Majora's Mask Combo Randomizer
+--------------------------------------------------------
+Proyecto de Nax y colaboradores. Se consultó como referencia para datos y
+lógica relacionados con Majora's Mask que se encuentran en la carpeta mm/.
+
+Repositorio:
+https://github.com/OoTMM/OoTMM
+Licencia del repositorio: MIT.
+
+
+Guías de The Legend of Zelda: Majora's Mask
+-------------------------------------------
+Las guías de texto reunidas en la carpeta guia_texto/ se extrajeron de páginas
+de Zelda Dungeon Wiki y de su guía de Majora's Mask. El contenido de esas
+páginas pertenece a sus respectivos autores y colaboradores; aquí se usa como
+referencia para esta guía visual.
+
+Zelda Dungeon Wiki:
+https://www.zeldadungeon.net/wiki/
+Guía de Majora's Mask:
+https://www.zeldadungeon.net/majoras-mask-walkthrough/
+
+
+The Legend of Zelda: Majora's Mask
+----------------------------------
+El juego, sus personajes, nombres, música, marcas y demás propiedad
+intelectual de The Legend of Zelda: Majora's Mask pertenecen a Nintendo y a
+los titulares correspondientes.
+
+Este proyecto es una guía visual hecha por fans, de carácter no comercial y
+sin fines de lucro. No es oficial ni está afiliada, patrocinada o respaldada
+por Nintendo, Zelda Dungeon, OoTMM ni los autores de los repositorios citados.
+
+Esta echa meramente por amor al arte y por hobby con la intencion de aprendizaje y ayudar a los videojugadores.
+
+Los créditos y licencias anteriores corresponden a sus respectivos proyectos
+y recursos. Este archivo no implica que los autores de esos proyectos hayan
+creado o respalden esta aplicación.
+
+
+Autores
+----------------------------------------------------
+FJ - Estafy
+BI - Tutra845

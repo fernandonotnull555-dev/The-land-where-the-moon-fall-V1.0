@@ -1,0 +1,391 @@
+{
+  "zona": "Termina",
+  "lugares": [
+    {
+      "id": "ciudad_reloj",
+      "nombre": "Ciudad Reloj",
+      "x": 50.2,
+      "y": 53
+    },
+    {
+      "id": "torre_reloj",
+      "nombre": "Torre del Reloj",
+      "x": 51.4,
+      "y": 49.3
+    },
+    {
+      "id": "plataforma_torre_reloj",
+      "nombre": "Plataforma de la Torre del Reloj",
+      "x": 52.1,
+      "y": 48.8
+    },
+    {
+      "id": "reloj_norte",
+      "nombre": "Ciudad Reloj · Norte",
+      "x": 46,
+      "y": 46.6
+    },
+    {
+      "id": "reloj_sur",
+      "nombre": "Ciudad Reloj · Sur",
+      "x": 50,
+      "y": 55.8
+    },
+    {
+      "id": "reloj_oeste",
+      "nombre": "Ciudad Reloj · Oeste",
+      "x": 46.5,
+      "y": 51.7
+    },
+    {
+      "id": "reloj_este",
+      "nombre": "Ciudad Reloj · Este",
+      "x": 54,
+      "y": 51.5
+    },
+    {
+      "id": "piscina_lavanderia",
+      "nombre": "Piscina de lavandería",
+      "x": 47.5,
+      "y": 57.4
+    },
+    {
+      "id": "escondite_bomberos",
+      "nombre": "Escondite de los Bomberos",
+      "x": 49.4,
+      "y": 49.2
+    },
+    {
+      "id": "fuente_gran_hada",
+      "nombre": "Fuente de la Gran Hada",
+      "x": 48.8,
+      "y": 46.6
+    },
+    {
+      "id": "tienda_bombas",
+      "nombre": "Tienda de bombas",
+      "x": 46,
+      "y": 50
+    },
+    {
+      "id": "puesto_comercial",
+      "nombre": "Puesto comercial",
+      "x": 46,
+      "y": 52
+    },
+    {
+      "id": "tienda_curiosidades",
+      "nombre": "Tienda de curiosidades",
+      "x": 46,
+      "y": 54
+    },
+    {
+      "id": "oficina_postal",
+      "nombre": "Oficina postal",
+      "x": 47.4,
+      "y": 55
+    },
+    {
+      "id": "buzon_norte",
+      "nombre": "Buzón · norte",
+      "x": 48.7,
+      "y": 47.2
+    },
+    {
+      "id": "buzon_sur",
+      "nombre": "Buzón · sur",
+      "x": 50.7,
+      "y": 55
+    },
+    {
+      "id": "buzon_este",
+      "nombre": "Buzón · este",
+      "x": 55,
+      "y": 52.2
+    },
+    {
+      "id": "escuela_espadachin",
+      "nombre": "Escuela de esgrima",
+      "x": 45,
+      "y": 52
+    },
+    {
+      "id": "banco",
+      "nombre": "Banco",
+      "x": 47.2,
+      "y": 53
+    },
+    {
+      "id": "loteria",
+      "nombre": "Tienda de lotería",
+      "x": 48.5,
+      "y": 50
+    },
+    {
+      "id": "residencia_alcalde",
+      "nombre": "Residencia del alcalde",
+      "x": 54.6,
+      "y": 48.6
+    },
+    {
+      "id": "bar_leche",
+      "nombre": "Bar de leche",
+      "x": 56,
+      "y": 51.5
+    },
+    {
+      "id": "galeria_arqueria",
+      "nombre": "Galería de tiro",
+      "x": 55,
+      "y": 50
+    },
+    {
+      "id": "juego_cofres",
+      "nombre": "Tienda del juego de cofres",
+      "x": 54.5,
+      "y": 53
+    },
+    {
+      "id": "juego_honey_darling",
+      "nombre": "Juego de Honey y Darling",
+      "x": 56,
+      "y": 53
+    },
+    {
+      "id": "posada_olla",
+      "nombre": "Posada Olla",
+      "x": 54,
+      "y": 55
+    },
+    {
+      "id": "habitacion_abuela",
+      "nombre": "Habitación de la abuela",
+      "x": 55,
+      "y": 56
+    },
+    {
+      "id": "parque_deku",
+      "nombre": "Parque deku",
+      "x": 49,
+      "y": 47.5
+    },
+    {
+      "id": "puesto_tingle",
+      "nombre": "Puesto de Tingle",
+      "x": 51,
+      "y": 46.5
+    },
+    {
+      "id": "escondite_kafei",
+      "nombre": "Escondite de Kafei",
+      "x": 48.5,
+      "y": 57
+    },
+    {
+      "id": "estatua_buho",
+      "nombre": "Estatua del búho",
+      "x": 50.5,
+      "y": 56
+    }
+  ],
+  "referencias": [
+    {
+      "id": "campo_termina",
+      "nombre": "Campo de Termina",
+      "x": 37.63,
+      "y": 51.07
+    },
+    {
+      "id": "observatorio",
+      "nombre": "Observatorio Astral",
+      "x": 61,
+      "y": 52.5
+    },
+    {
+      "id": "camino_leche",
+      "nombre": "Camino de la Leche",
+      "x": 29,
+      "y": 49
+    },
+    {
+      "id": "rancho_romani",
+      "nombre": "Rancho Romani",
+      "x": 19,
+      "y": 58
+    },
+    {
+      "id": "pista_gorman",
+      "nombre": "Pista de los Gorman",
+      "x": 25.5,
+      "y": 53
+    },
+    {
+      "id": "pantano_sur",
+      "nombre": "Pantano del Sur",
+      "x": 43,
+      "y": 72.5
+    },
+    {
+      "id": "centro_turistico",
+      "nombre": "Centro turístico del pantano",
+      "x": 43.5,
+      "y": 68.5
+    },
+    {
+      "id": "bosque_misterioso",
+      "nombre": "Bosque Misterioso",
+      "x": 38.5,
+      "y": 64
+    },
+    {
+      "id": "palacio_deku",
+      "nombre": "Palacio Deku",
+      "x": 53.5,
+      "y": 91
+    },
+    {
+      "id": "santuario_deku",
+      "nombre": "Santuario Deku",
+      "x": 55,
+      "y": 94
+    },
+    {
+      "id": "bosque_caida",
+      "nombre": "Bosque Catarata",
+      "x": 50.5,
+      "y": 83
+    },
+    {
+      "id": "templo_bosque_caida",
+      "nombre": "Templo del Bosque Catarata",
+      "x": 48.5,
+      "y": 86
+    },
+    {
+      "id": "pueblo_montana",
+      "nombre": "Pueblo de la Montaña",
+      "x": 57,
+      "y": 25
+    },
+    {
+      "id": "camino_pueblo_montana",
+      "nombre": "Camino al Pueblo de la Montaña",
+      "x": 58.5,
+      "y": 34
+    },
+    {
+      "id": "pico_nieve",
+      "nombre": "Pico Nevado",
+      "x": 54,
+      "y": 7
+    },
+    {
+      "id": "aldea_goron",
+      "nombre": "Aldea Goron",
+      "x": 72,
+      "y": 13
+    },
+    {
+      "id": "islas_gemelas",
+      "nombre": "Islas Gemelas",
+      "x": 67,
+      "y": 21.5
+    },
+    {
+      "id": "camino_pico_nieve",
+      "nombre": "Camino al Pico Nevado",
+      "x": 65.5,
+      "y": 25
+    },
+    {
+      "id": "costa_gran_bahia",
+      "nombre": "Costa de la Gran Bahía",
+      "x": 22,
+      "y": 55
+    },
+    {
+      "id": "cabo_zora",
+      "nombre": "Cabo Zora",
+      "x": 18.5,
+      "y": 68
+    },
+    {
+      "id": "sala_zora",
+      "nombre": "Sala Zora",
+      "x": 13,
+      "y": 65
+    },
+    {
+      "id": "roca_pinnacle",
+      "nombre": "Roca Pinnacle",
+      "x": 9,
+      "y": 56
+    },
+    {
+      "id": "templo_gran_bahia",
+      "nombre": "Templo de la Gran Bahía",
+      "x": 5,
+      "y": 42
+    },
+    {
+      "id": "camino_ikana",
+      "nombre": "Camino a Ikana",
+      "x": 72.5,
+      "y": 45
+    },
+    {
+      "id": "cementerio_ikana",
+      "nombre": "Cementerio de Ikana",
+      "x": 75,
+      "y": 50
+    },
+    {
+      "id": "valle_ikana",
+      "nombre": "Valle de Ikana",
+      "x": 83,
+      "y": 39
+    },
+    {
+      "id": "castillo_ikana",
+      "nombre": "Castillo Antiguo de Ikana",
+      "x": 88,
+      "y": 43
+    },
+    {
+      "id": "torre_piedra",
+      "nombre": "Torre de Piedra",
+      "x": 89,
+      "y": 56
+    },
+    {
+      "id": "templo_torre_piedra",
+      "nombre": "Templo de la Torre de Piedra",
+      "x": 96,
+      "y": 61
+    },
+    {
+      "id": "fortaleza_pirata",
+      "nombre": "Fortaleza Pirata",
+      "x": 10,
+      "y": 61
+    },
+    {
+      "id": "casa_arana_oceano",
+      "nombre": "Casa de las Arañas del Océano",
+      "x": 24.5,
+      "y": 60
+    },
+    {
+      "id": "pozo_bajo",
+      "nombre": "Pozo de Ikana",
+      "x": 81,
+      "y": 48
+    },
+    {
+      "id": "santuario_secreto",
+      "nombre": "Santuario Secreto",
+      "x": 87.5,
+      "y": 49
+    }
+  ]
+}

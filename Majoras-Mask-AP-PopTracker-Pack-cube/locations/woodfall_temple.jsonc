@@ -1,0 +1,389 @@
+[
+  {
+    "name": "Woodfall Temple",
+    "children": [
+      {
+        "name": "Entrance Chest",
+        "sections": [
+          {
+            "name": "Chest",
+            "ref": "Dungeons/Woodfall Temple/Entrance Chest SF"
+          }
+    
+        ],
+        "map_locations": [
+          {
+            "map": "woodfall_temple",
+            "x": 826,
+            "y": 1100
+          }
+        ]
+      },
+      {
+        "name": "Switch Chest",
+        "sections": [
+          {
+            "name": "Chest",
+            "ref": "Dungeons/Woodfall Temple/Switch Chest SF"
+          }
+    
+        ],
+        "map_locations": [
+          {
+            "map": "woodfall_temple",
+            "x": 724,
+            "y": 816
+          }
+        ]
+      },
+      {
+        "name": "Ledge Chest",
+        "sections": [
+          {
+            "name": "Chest",
+            "ref": "Dungeons/Woodfall Temple/Ledge Chest"
+          }
+    
+        ],
+        "map_locations": [
+          {
+            "map": "woodfall_temple",
+            "x": 965,
+            "y": 607
+          }
+        ]
+      },
+      {
+        "name": "Turtle Chest",
+        "sections": [
+          {
+            "name": "Chest",
+            "ref": "Dungeons/Woodfall Temple/Turtle Chestt"
+          }
+    
+        ],
+        "map_locations": [
+          {
+            "map": "woodfall_temple",
+            "x": 1149,
+            "y": 734
+          }
+        ]
+      },
+      {
+        "name": "Dinolfos Chest",
+        "sections": [
+          {
+            "name": "Chest",
+            "ref": "Dungeons/Woodfall Temple/Dinolfos Chest"
+          }
+    
+        ],
+        "map_locations": [
+          {
+            "map": "woodfall_temple",
+            "x": 966,
+            "y": 1018
+          }
+        ]
+      },
+      {
+        "name": "Boss Key Chest",
+        "sections": [
+          {
+            "name": "Chest",
+            "ref": "Dungeons/Woodfall Temple/Gekko Chest"
+          }
+    
+        ],
+        "map_locations": [
+          {
+            "map": "woodfall_temple",
+            "x": 966,
+            "y": 351
+          }
+        ]
+      },
+      {
+        "name": "Dragonfly Chest",
+        "sections": [
+          {
+            "name": "Chest",
+            "ref": "Dungeons/Woodfall Temple/Dragonfly Chest"
+          }
+    
+        ],
+        "map_locations": [
+          {
+            "map": "woodfall_temple",
+            "x": 507,
+            "y": 973
+          }
+        ]
+      },
+      {
+        "name": "Black Boe Room Chest",
+        "sections": [
+          {
+            "name": "Chest",
+            "ref": "Dungeons/Woodfall Temple/Dark Room Chest SF"
+          }
+    
+        ],
+        "map_locations": [
+          {
+            "map": "woodfall_temple",
+            "x": 69,
+            "y": 291
+          }
+        ]
+      },
+      {
+        "name": "Entrance Freestanding SF",
+        "sections": [
+          {
+            "name": "Stray Fairy",
+            "ref": "Dungeons/Woodfall Temple/Entrance Freestanding SF"
+          }
+    
+        ],
+        "map_locations": [
+          {
+            "map": "woodfall_temple",
+            "x": 701,
+            "y": 1123
+          }
+        ]
+      },
+      {
+        "name": "Wooden Flower Deku Baba SF",
+        "sections": [
+          {
+            "name": "Stray Fairy",
+            "ref": "Dungeons/Woodfall Temple/Deku Baba SF"
+          }
+    
+        ],
+        "map_locations": [
+          {
+            "map": "woodfall_temple",
+            "x": 592,
+            "y": 755
+          }
+        ]
+      },
+      {
+        "name": "Wooden Flower Bubble SF",
+        "sections": [
+          {
+            "name": "Stray Fairy",
+            "ref": "Dungeons/Woodfall Temple/Main Room Bubble SF"
+          }
+    
+        ],
+        "map_locations": [
+          {
+            "map": "woodfall_temple",
+            "x": 680,
+            "y": 609
+          }
+        ]
+      },
+      {
+        "name": "Wooden Flower Pot SF",
+        "sections": [
+          {
+            "name": "Stray Fairy",
+            "ref": "Dungeons/Woodfall Temple/Pot SF"
+          }
+    
+        ],
+        "map_locations": [
+          {
+            "map": "woodfall_temple",
+            "x": 854,
+            "y": 867
+          }
+        ]
+      },
+      {
+        "name": "Platform Hive SF",
+        "sections": [
+          {
+            "name": "Stray Fairy",
+            "ref": "Dungeons/Woodfall Temple/Platform Hive SF"
+          }
+    
+        ],
+        "map_locations": [
+          {
+            "map": "woodfall_temple",
+            "x": 904,
+            "y": 600
+          }
+        ]
+      },
+      {
+        "name": "Skulltula SF",
+        "sections": [
+          {
+            "name": "Stray Fairy",
+            "ref": "Dungeons/Woodfall Temple/Skulltula SF"
+          }
+    
+        ],
+        "map_locations": [
+          {
+            "map": "woodfall_temple",
+            "x": 442,
+            "y": 601
+          }
+        ]
+      },
+      {
+        "name": "Bridge Room Bubble SF",
+        "sections": [
+          {
+            "name": "Stray Fairy",
+            "ref": "Dungeons/Woodfall Temple/Bridge Room Bubble SF"
+          }
+    
+        ],
+        "map_locations": [
+          {
+            "map": "woodfall_temple",
+            "x": 508,
+            "y": 736
+          }
+        ]
+      },
+      {
+        "name": "Bridge Room Hive SF",
+        "sections": [
+          {
+            "name": "Stray Fairy",
+            "ref": "Dungeons/Woodfall Temple/Bridge Room Hive SF"
+          }
+    
+        ],
+        "map_locations": [
+          {
+            "map": "woodfall_temple",
+            "x": 304,
+            "y": 712
+          }
+        ]
+      },
+      {
+        "name": "Pre-Boss Upper Right Bubble SF",
+        "sections": [
+          {
+            "name": "Stray Fairy",
+            "ref": "Dungeons/Woodfall Temple/Pre-Boss Upper Right Bubble SF"
+          }
+    
+        ],
+        "map_locations": [
+          {
+            "map": "woodfall_temple",
+            "x": 773,
+            "y": 569
+          }
+        ]
+      },
+      {
+        "name": "Pre-Boss Lower Right Bubble SF",
+        "sections": [
+          {
+            "name": "Stray Fairy",
+            "ref": "Dungeons/Woodfall Temple/Pre-Boss Lower Right Bubble SF"
+          }
+    
+        ],
+        "map_locations": [
+          {
+            "map": "woodfall_temple",
+            "x": 835,
+            "y": 540
+          }
+        ]
+      },
+      {
+        "name": "Pre-Boss Upper Left Bubble SF",
+        "sections": [
+          {
+            "name": "Stray Fairy",
+            "ref": "Dungeons/Woodfall Temple/Pre-Boss Upper Left Bubble SF"
+          }
+    
+        ],
+        "map_locations": [
+          {
+            "map": "woodfall_temple",
+            "x": 582,
+            "y": 483
+          }
+        ]
+      },
+      {
+        "name": "Pre-Boss Pillar Bubble SF",
+        "sections": [
+          {
+            "name": "Stray Fairy",
+            "ref": "Dungeons/Woodfall Temple/Pre-Boss Pillar Bubble SF"
+          }
+    
+        ],
+        "map_locations": [
+          {
+            "map": "woodfall_temple",
+            "x": 681,
+            "y": 414
+          }
+        ]
+      },
+      {
+        "name": "Miniboss Frog",
+        "sections": [
+          {
+            "name": "Stray Fairy",
+            "ref": "Dungeons/Woodfall Temple/Miniboss Frog"
+          }
+    
+        ],
+        "map_locations": [
+          {
+            "map": "woodfall_temple",
+            "x": 965,
+            "y": 491
+          }
+        ]
+      },
+      {
+        "name": "Odolwa",
+        "sections": [
+          {
+            "name": "Heart Container",
+            "ref": "Dungeons/Woodfall Temple/Heart Container"
+          },
+          {
+            "name": "Odolwa's Remains",
+            "ref": "Dungeons/Woodfall Temple/Odolwa's Remains"
+          },
+          {
+            "name": "Oath to Order",
+            "ref": "Dungeons/Woodfall Temple/Oath to Order"
+          }
+    
+        ],
+        "map_locations": [
+          {
+            "map": "woodfall_temple",
+            "x": 722,
+            "y": 104
+          }
+        ]
+      }
+    ]
+  }
+]
